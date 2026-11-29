@@ -1,7 +1,7 @@
 {
-  "title": "Solana price: Tokenized Treasury market reaches USD 1.88 billion",
-  "description": "Solana price: Tokenized Treasury market reaches USD 1.88 billion",
-  "why_it_matters": "",
+  "title": "Solana tokenized Treasury funds reach $1.88 billion",
+  "description": "Independent readings of RWA.xyz place Solana fourth among networks for tokenized Treasury funds, despite a decline in distributed value over the preceding month.",
+  "why_it_matters": "Comparing annual expansion with shorter-term changes helps issuers assess network adoption without confusing outstanding fund balances with trading activity or demand for SOL.",
   "pubDate": "2026-11-29",
   "category": "news",
   "tags": [
@@ -10,14 +10,19 @@
     "News Watch"
   ],
   "keyTakeaways": [
-    "Solana price: Tokenized Treasury market reaches USD 1.88 billion",
-    ""
+    "Solana reported roughly 3.5-fold annual growth on November 28.",
+    "Solana Hub recorded 43 assets and an 18.4% monthly decline.",
+    "OnchainBeat placed Solana fourth behind three competing networks."
   ],
-  "body": "Solana price: Tokenized Treasury market reaches USD 1.88 billion",
+  "body": "Solana reported on November 28 that the value of tokenized US Treasury products on its network had increased roughly three and a half times over a year. Separate reporting by Solana Hub and OnchainBeat examined RWA.xyz data and placed the network fourth in this asset category.\n\nSolana Hub recorded approximately $1.88 billion in distributed value across 43 assets on November 28. Its reading was 18.4% lower than thirty days earlier, showing that the annual expansion was not uninterrupted. OnchainBeat reported that BNB Chain, Ethereum and Stellar remained ahead of Solana. It also noted that the historical starting balance could not be independently checked without logging into the data platform. The figures describe outstanding tokenized assets, not a measure of demand for the native cryptocurrency.",
   "sources": [
     {
-      "name": "ad-hoc-news.de",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSEhsbE1rQlVBZGphVTh3Y052b3VHYXpNQ2lFNUhJYzJZOElPMUZwaG8yd19Ea1k4X1E5eTlVZWlvV3NlcHNJa2R3NE9QNk5uLU81MEs2Y2taUzJ1S1BER2w2UzFTOHVEdExlODhvZEtPZmkxRDNKN0RpaVZkTzNsVnVKVnFTdFNxLThNMXZvcHFTQmZySElNTTZqYnpUUUM0bFJibGlZcGNWdXhEWjdWTDFiVXhzY3IwX0ttRnFqSjJCRDQ?oc=5"
+      "name": "Solana Hub",
+      "url": "https://solanahub.de/en/news/us-treasuries-solana-rwa-xyz/"
+    },
+    {
+      "name": "OnchainBeat",
+      "url": "https://onchainbeat.com/news/2026/11/solana-s-tokenized-treasuries-hit-1-9b-fourth-by-chain/"
     }
   ],
   "newsWatch": {
@@ -29,5 +34,60 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "verified",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-11-29T14:19:51.284Z",
+    "independentReporting": true,
+    "sources": [
+      {
+        "url": "https://solanahub.de/en/news/us-treasuries-solana-rwa-xyz/",
+        "publishedAt": "2026-11-28",
+        "checkedAt": "2026-11-29T14:19:51.284Z",
+        "kind": "news",
+        "access": "full-text"
+      },
+      {
+        "url": "https://onchainbeat.com/news/2026/11/solana-s-tokenized-treasuries-hit-1-9b-fourth-by-chain/",
+        "publishedAt": "2026-11-28",
+        "checkedAt": "2026-11-29T14:19:51.284Z",
+        "kind": "news",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "Solana reported roughly 3.5-fold annual growth on November 28.",
+        "sourceUrl": "https://onchainbeat.com/news/2026/11/solana-s-tokenized-treasuries-hit-1-9b-fourth-by-chain/",
+        "anchor": "grown 3.5 times in a year"
+      },
+      {
+        "claim": "Solana Hub recorded approximately $1.88 billion in distributed Treasury value.",
+        "sourceUrl": "https://solanahub.de/en/news/us-treasuries-solana-rwa-xyz/",
+        "anchor": "1,877,712,449.56 US dollars"
+      },
+      {
+        "claim": "The network table listed 43 assets on November 28.",
+        "sourceUrl": "https://solanahub.de/en/news/us-treasuries-solana-rwa-xyz/",
+        "anchor": "The row lists 43 assets"
+      },
+      {
+        "claim": "Distributed Treasury value declined 18.4 percent over thirty days.",
+        "sourceUrl": "https://solanahub.de/en/news/us-treasuries-solana-rwa-xyz/",
+        "anchor": "18.4 percent below that level"
+      },
+      {
+        "claim": "Solana ranked fourth behind BNB Chain, Ethereum and Stellar.",
+        "sourceUrl": "https://onchainbeat.com/news/2026/11/solana-s-tokenized-treasuries-hit-1-9b-fourth-by-chain/",
+        "anchor": "Solana fourth, behind BNB Chain, Ethereum and Stellar"
+      },
+      {
+        "claim": "OnchainBeat could not independently verify the historical starting balance.",
+        "sourceUrl": "https://onchainbeat.com/news/2026/11/solana-s-tokenized-treasuries-hit-1-9b-fourth-by-chain/",
+        "anchor": "could not check that starting level"
+      }
+    ]
   }
 }
