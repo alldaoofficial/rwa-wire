@@ -29,5 +29,11 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "duplicate",
+    "method": "source-enrichment-v1",
+    "reviewedAt": "2026-11-29T21:11:01.341Z",
+    "reason": "TokenPost full text (https://www.tokenpost.com/news/investing/64616) repeats the $4 billion milestone without a new dated market observation. RWA Wire already covered the milestone on November 19, identifying November 11 as the first crossing: https://therwawire.com/news/tokenized-equities-cross-4-billion-as-new-issuance-offsets-market-declines/. The new report is general brokerage context rather than a distinct milestone."
   }
 }
