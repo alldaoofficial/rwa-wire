@@ -7379,5 +7379,64 @@
       ]
     },
     "sourceSha256": "c68c7f1b7f7899f761617c0e226c05e8432ec2b6525c553fab6e74018c5cb477"
+  },
+  "solana-tokenized-treasury-funds-reach-1-88-billion": {
+    "key": "solana-tokenized-treasury-funds-reach-1-88-billion",
+    "path": "/news/solana-tokenized-treasury-funds-reach-1-88-billion/",
+    "date": "2026-11-29",
+    "kind": "news",
+    "sources": [
+      [
+        "Solana Hub",
+        "https://solanahub.de/en/news/us-treasuries-solana-rwa-xyz/"
+      ],
+      [
+        "OnchainBeat",
+        "https://onchainbeat.com/news/2026/11/solana-s-tokenized-treasuries-hit-1-9b-fourth-by-chain/"
+      ]
+    ],
+    "de": {
+      "title": "Tokenisierte US-Staatsanleihenfonds auf Solana erreichen 1,88 Milliarden US-Dollar",
+      "description": "Unabhängige Auswertungen von RWA.xyz sehen Solana bei tokenisierten US-Staatsanleihenfonds auf Rang vier der Netzwerke, obwohl der verteilte Wert im vorangegangenen Monat zurückging.",
+      "sections": [
+        [
+          "Solana erreicht Rang vier unter den Netzwerken",
+          "Solana berichtete am 28. November, dass sich der Wert tokenisierter US-Staatsanleihenprodukte auf seinem Netzwerk binnen eines Jahres ungefähr verdreieinhalbfacht habe. Getrennte Berichte von Solana Hub und OnchainBeat werteten Daten von RWA.xyz aus und ordneten das Netzwerk in dieser Anlagekategorie auf Rang vier ein."
+        ],
+        [
+          "Monatsrückgang relativiert das Jahreswachstum",
+          "Solana Hub erfasste am 28. November einen verteilten Wert von rund 1,88 Milliarden US-Dollar über 43 Vermögenswerte. Dieser Wert lag 18,4 % unter dem Stand von 30 Tagen zuvor, sodass die Expansion im Jahresvergleich nicht durchgängig verlief. OnchainBeat berichtete, dass BNB Chain, Ethereum und Stellar weiterhin vor Solana lagen. Der Bericht wies zudem darauf hin, dass sich der historische Ausgangsbestand ohne Anmeldung bei der Datenplattform nicht unabhängig überprüfen ließ. Die Zahlen beschreiben ausstehende tokenisierte Vermögenswerte und sind kein Maß für die Nachfrage nach der nativen Kryptowährung."
+        ]
+      ]
+    },
+    "es": {
+      "title": "Los fondos tokenizados de bonos del Tesoro de EE. UU. en Solana alcanzan los 1.880 millones de dólares",
+      "description": "Lecturas independientes de RWA.xyz sitúan a Solana en el cuarto puesto entre las redes por fondos tokenizados de bonos del Tesoro de EE. UU., pese al descenso del valor distribuido durante el mes anterior.",
+      "sections": [
+        [
+          "Solana ocupa el cuarto puesto entre las redes",
+          "Solana informó el 28 de noviembre de que el valor de los productos tokenizados de bonos del Tesoro de Estados Unidos en su red se había multiplicado aproximadamente por 3,5 en un año. Informaciones separadas de Solana Hub y OnchainBeat analizaron datos de RWA.xyz y situaron a la red en el cuarto puesto dentro de esta categoría de activos."
+        ],
+        [
+          "El descenso mensual matiza el crecimiento anual",
+          "Solana Hub registró el 28 de noviembre aproximadamente 1.880 millones de dólares de valor distribuido entre 43 activos. Su lectura fue un 18,4 % inferior a la de 30 días antes, lo que muestra que la expansión anual no fue ininterrumpida. OnchainBeat informó de que BNB Chain, Ethereum y Stellar seguían por delante de Solana. También señaló que el saldo histórico inicial no podía comprobarse de forma independiente sin iniciar sesión en la plataforma de datos. Las cifras describen activos tokenizados en circulación, no una medida de la demanda de la criptomoneda nativa."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Les fonds tokenisés de bons du Trésor américain sur Solana atteignent 1,88 milliard de dollars",
+      "description": "Des relevés indépendants de RWA.xyz placent Solana au quatrième rang des réseaux pour les fonds tokenisés de bons du Trésor américain, malgré une baisse de la valeur distribuée au cours du mois précédent.",
+      "sections": [
+        [
+          "Solana se classe au quatrième rang des réseaux",
+          "Solana a indiqué le 28 novembre que la valeur des produits tokenisés du Trésor américain sur son réseau avait été multipliée par environ 3,5 en un an. Des articles distincts de Solana Hub et d’OnchainBeat ont examiné les données de RWA.xyz et placé le réseau au quatrième rang dans cette catégorie d’actifs."
+        ],
+        [
+          "Le recul mensuel nuance la croissance annuelle",
+          "Solana Hub a recensé le 28 novembre environ 1,88 milliard de dollars de valeur distribuée sur 43 actifs. Ce relevé était inférieur de 18,4 % à celui enregistré 30 jours auparavant, ce qui montre que l’expansion annuelle n’a pas été continue. OnchainBeat a indiqué que BNB Chain, Ethereum et Stellar restaient devant Solana. Le média a également précisé que le solde historique de départ ne pouvait pas être vérifié de manière indépendante sans se connecter à la plateforme de données. Ces chiffres décrivent des actifs tokenisés en circulation et ne mesurent pas la demande pour la cryptomonnaie native."
+        ]
+      ]
+    },
+    "sourceSha256": "cbd3d382dbe20c01d157653623d63edf7ac2416c6ecc97ad72e16e2de09f7517"
   }
 }
