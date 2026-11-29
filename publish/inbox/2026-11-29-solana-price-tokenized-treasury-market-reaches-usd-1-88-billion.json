@@ -32,7 +32,7 @@
     "discoveredAt": "2026-11-29T12:37:14.401800+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
-    "contentStatus": "needs-source-enrichment",
+    "contentStatus": "source-reviewed",
     "discoveryMode": "watchlist-research"
   },
   "sourceReview": {
@@ -88,6 +88,7 @@
         "sourceUrl": "https://onchainbeat.com/news/2026/11/solana-s-tokenized-treasuries-hit-1-9b-fourth-by-chain/",
         "anchor": "could not check that starting level"
       }
-    ]
+    ],
+    "contentSha256": "e1fc174a7301b18304ab9eb88a0a481ab3cd2edc6bc7196a585e70b9c3707418"
   }
 }
