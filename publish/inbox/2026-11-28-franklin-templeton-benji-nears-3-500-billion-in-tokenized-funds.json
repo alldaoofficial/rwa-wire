@@ -29,5 +29,11 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "held",
+    "method": "source-enrichment-v1",
+    "reviewedAt": "2026-11-29T05:16:46Z",
+    "reason": "The original Bit2Me report was not located in full text. Franklin Templeton's April release confirms $1.98bn as of April 29; Alea reports $3.25bn on November 11, and The Migration's November 28 dataset uses a different fund universe. None establishes the reported $3.5bn aggregate on the discovery date. Retry after six hours."
   }
 }
