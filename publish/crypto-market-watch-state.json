@@ -21,14 +21,14 @@
     "CBMi7AFBVV95cUxOd2RhQ3lIWVBkNjRaQ1ZucjBhNkItQ21qZi1NMFhuRE1Kd0FPMWhsb0F6eWVLVkpRVDZtSHJoQWdCQ0RacUNkdEJLQ1dHLVdHYzN4MkpUdU1od1FUcm8ybmdUdFEzb25BYTl0WUtJQy1oQ21nSnRybXBUbFExQmpmZDN2b3g2dTRZMjRHWE9FVlZ5UldzMVhMb0ZiWktmcjJHOElUYndGbG5XQS10dm5oLTlQQkphTEFTYUZubTVRbUpyV0pWV3VuV2ZESVpyOHdvSG9ieW5Bck9sTDFHUVhHZWY0WGJXYW9yelBHcA",
     "CBMimgFBVV95cUxQNkxCamRQeFVYRTlpZTRpT2t3YVRheEZLQ1FncEtLRmo1OFNWbFRTQzlhUFNVVXM2OS01RVFkZHQtcWRfaENOcVg3NHl1ZXdYWHVmTGdhU2RVZzQ1eDc3R1VXbGhJSTI3RGZ1Sm95VnlySEozOW1JV0J5ejdlR3RYSFF3bDEyWVRUeGpoZGNNMkpCelItNXR5VXln"
   ],
-  "lastRun": "2026-11-29T21:51:02.674535+00:00",
+  "lastRun": "2026-11-30T03:34:39.458827+00:00",
   "lastDiagnostics": {
-    "rawItems": 86,
-    "uniqueItems": 64,
+    "rawItems": 105,
+    "uniqueItems": 77,
     "qualified": 0,
-    "blocked": 2,
-    "untrusted": 21,
-    "lowSignal": 41
+    "blocked": 3,
+    "untrusted": 26,
+    "lowSignal": 48
   },
   "lastResult": "no-qualified-story",
   "lastCandidate": "publish/inbox/2026-11-26-spot-bitcoin-etfs-are-on-track-for-their-biggest-monthly-outflow-on-record.json"
