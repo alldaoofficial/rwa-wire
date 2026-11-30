@@ -29,5 +29,11 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "high-trust-headline"
+  },
+  "sourceReview": {
+    "status": "held",
+    "method": "source-enrichment-v1",
+    "reviewedAt": "2026-11-30T07:16:16Z",
+    "reason": "The November 30 Korea Herald report could not be retrieved in full from either mobile or desktop URL. The October 1 FSC primary release confirms earlier regulatory proposals but does not establish the fresh brokerage developments. Retry after six hours."
   }
 }
