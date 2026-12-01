@@ -1,7 +1,7 @@
 {
   "title": "Uphold acquires Germany's DLT Finance to expand tokenized securities in Europe",
-  "description": "Uphold acquires Germany's DLT Finance to expand tokenized securities in Europe",
-  "why_it_matters": "",
+  "description": "The completed acquisition adds German securities permissions and crypto authorization to Uphold's infrastructure for financial institutions seeking access to blockchain-based investment products.",
+  "why_it_matters": "Combining brokerage and custody infrastructure could reduce the number of separate providers that European financial institutions need when developing tokenized investment services.",
   "pubDate": "2026-12-01",
   "category": "news",
   "tags": [
@@ -10,14 +10,15 @@
     "News Watch"
   ],
   "keyTakeaways": [
-    "Uphold acquires Germany's DLT Finance to expand tokenized securities in Europe",
-    ""
+    "The acquisition has closed.",
+    "DLT Finance brings securities and crypto permissions.",
+    "The combined offering targets institutional distribution."
   ],
-  "body": "Uphold acquires Germany's DLT Finance to expand tokenized securities in Europe",
+  "body": "Uphold announced on December 1 that it had completed its purchase of German financial services provider DLT Finance. According to the company's release, the acquired business brings nine investment firm licenses under MiFID as well as authorization under MiCA. DLT Finance also has experience processing more than $10 billion in annual trading activity.\n\nThe transaction extends Uphold's institutional offering beyond its existing custody and liquidity infrastructure. DLT Finance provides services covering customer registration, order handling, settlement and regulatory reporting. The combined business intends to help financial institutions distribute blockchain-based investments through their own platforms. The announcement describes an infrastructure acquisition rather than the debut of a specific tokenized security.",
   "sources": [
     {
-      "name": "The Block",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVUUyRW1RQ3NsamlSMHRsNUoyTU9Xcmg3enJPLXg3bENRa0c3ZVdwcy1WeFE1TldxWlQwU0JZbDZBaTNrNFh6Rk02ejR6aHoxZDg5bVo5UURpdzNWOUFVcUlSUEdCU3VPS0hTUHdud05SbTN1LXg4UERSRlhBVnA2cm8ydjluU1VkMTFySXgweWdYQ2JUMlFTWmVqTFJibnlkWHYyZ09WMi1xcFgzYW4wQQ?oc=5"
+      "name": "Uphold announcement via FinanceWire (Benzinga)",
+      "url": "https://www.benzinga.com/content/63738214/uphold-acquires-dlt-finance-give-banks-and-brokers-regulated-path-bring-any-asset-onchain"
     }
   ],
   "newsWatch": {
@@ -29,5 +30,42 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "high-trust-headline"
+  },
+  "sourceReview": {
+    "status": "verified",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-01T16:19:48.639Z",
+    "sources": [
+      {
+        "url": "https://www.benzinga.com/content/63738214/uphold-acquires-dlt-finance-give-banks-and-brokers-regulated-path-bring-any-asset-onchain",
+        "publishedAt": "2026-12-01",
+        "checkedAt": "2026-12-01T16:19:48.639Z",
+        "kind": "primary",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "Uphold announced completion of the DLT Finance acquisition on December 1.",
+        "sourceUrl": "https://www.benzinga.com/content/63738214/uphold-acquires-dlt-finance-give-banks-and-brokers-regulated-path-bring-any-asset-onchain",
+        "anchor": "completed the acquisition of DLT Finance"
+      },
+      {
+        "claim": "The acquired firm brings nine MiFID investment firm licenses.",
+        "sourceUrl": "https://www.benzinga.com/content/63738214/uphold-acquires-dlt-finance-give-banks-and-brokers-regulated-path-bring-any-asset-onchain",
+        "anchor": "nine MiFID investment-firm licences"
+      },
+      {
+        "claim": "DLT Finance has facilitated annual trading exceeding ten billion dollars.",
+        "sourceUrl": "https://www.benzinga.com/content/63738214/uphold-acquires-dlt-finance-give-banks-and-brokers-regulated-path-bring-any-asset-onchain",
+        "anchor": "over $10 billion in trading volume annually"
+      },
+      {
+        "claim": "The acquired platform includes settlement and regulatory reporting services.",
+        "sourceUrl": "https://www.benzinga.com/content/63738214/uphold-acquires-dlt-finance-give-banks-and-brokers-regulated-path-bring-any-asset-onchain",
+        "anchor": "settlement and regulatory reporting"
+      }
+    ]
   }
 }
