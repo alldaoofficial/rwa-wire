@@ -28,7 +28,7 @@
     "discoveredAt": "2026-12-01T16:07:18.370099+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
-    "contentStatus": "needs-source-enrichment",
+    "contentStatus": "source-reviewed",
     "discoveryMode": "high-trust-headline"
   },
   "sourceReview": {
@@ -66,6 +66,7 @@
         "sourceUrl": "https://www.benzinga.com/content/63738214/uphold-acquires-dlt-finance-give-banks-and-brokers-regulated-path-bring-any-asset-onchain",
         "anchor": "settlement and regulatory reporting"
       }
-    ]
+    ],
+    "contentSha256": "b770b54ab329ef7e71ca2a7c911b6e551263e21fddf5a3a7531994bc014bd585"
   }
 }
