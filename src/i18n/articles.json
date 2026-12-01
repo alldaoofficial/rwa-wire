@@ -7438,5 +7438,60 @@
       ]
     },
     "sourceSha256": "cbd3d382dbe20c01d157653623d63edf7ac2416c6ecc97ad72e16e2de09f7517"
+  },
+  "uphold-acquires-germany-s-dlt-finance-to-expand-tokenized-securities-in-europe": {
+    "key": "uphold-acquires-germany-s-dlt-finance-to-expand-tokenized-securities-in-europe",
+    "path": "/news/uphold-acquires-germany-s-dlt-finance-to-expand-tokenized-securities-in-europe/",
+    "date": "2026-12-01",
+    "kind": "news",
+    "sources": [
+      [
+        "Uphold announcement via FinanceWire (Benzinga)",
+        "https://www.benzinga.com/content/63738214/uphold-acquires-dlt-finance-give-banks-and-brokers-regulated-path-bring-any-asset-onchain"
+      ]
+    ],
+    "de": {
+      "title": "Uphold übernimmt die deutsche DLT Finance, um tokenisierte Wertpapiere in Europa auszubauen",
+      "description": "Die abgeschlossene Übernahme ergänzt Upholds Infrastruktur für Finanzinstitute, die Zugang zu blockchainbasierten Anlageprodukten suchen, um deutsche Wertpapierzulassungen und eine Kryptoautorisierung.",
+      "sections": [
+        [
+          "Abschluss bringt MiFID-Lizenzen und MiCA-Autorisierung",
+          "Uphold gab am 1. Dezember bekannt, die Übernahme des deutschen Finanzdienstleisters DLT Finance abgeschlossen zu haben. Laut Mitteilung des Unternehmens bringt das übernommene Geschäft neun Wertpapierfirmenlizenzen nach MiFID sowie eine Autorisierung nach MiCA mit. DLT Finance verfügt zudem über Erfahrung mit der Abwicklung eines jährlichen Handelsvolumens von mehr als 10 Milliarden US-Dollar."
+        ],
+        [
+          "Ausbau der institutionellen Infrastruktur, kein neues Wertpapierprodukt",
+          "Die Transaktion erweitert Upholds institutionelles Angebot über die bestehende Verwahrungs- und Liquiditätsinfrastruktur hinaus. DLT Finance erbringt Dienstleistungen für Kundenregistrierung, Auftragsbearbeitung, Abwicklung und regulatorische Berichterstattung. Das kombinierte Unternehmen beabsichtigt, Finanzinstituten den Vertrieb blockchainbasierter Anlagen über ihre eigenen Plattformen zu ermöglichen. Die Ankündigung beschreibt den Erwerb von Infrastruktur und nicht die Einführung eines bestimmten tokenisierten Wertpapiers."
+        ]
+      ]
+    },
+    "es": {
+      "title": "Uphold adquiere la alemana DLT Finance para ampliar los valores tokenizados en Europa",
+      "description": "La adquisición ya completada incorpora permisos alemanes de servicios de inversión y autorización para criptoactivos a la infraestructura de Uphold dirigida a instituciones financieras que buscan acceso a productos de inversión basados en blockchain.",
+      "sections": [
+        [
+          "La operación aporta licencias MiFID y autorización MiCA",
+          "Uphold anunció el 1 de diciembre que había completado la compra del proveedor alemán de servicios financieros DLT Finance. Según el comunicado de la empresa, el negocio adquirido aporta nueve licencias de empresa de inversión bajo MiFID, además de autorización conforme a MiCA. DLT Finance también cuenta con experiencia en el procesamiento de más de 10.000 millones de dólares de actividad de negociación anual."
+        ],
+        [
+          "Ampliación de la infraestructura institucional, no un nuevo valor",
+          "La operación amplía la oferta institucional de Uphold más allá de su infraestructura existente de custodia y liquidez. DLT Finance presta servicios de registro de clientes, gestión de órdenes, liquidación e información regulatoria. La empresa combinada pretende ayudar a las instituciones financieras a distribuir inversiones basadas en blockchain a través de sus propias plataformas. El anuncio describe una adquisición de infraestructura, no el lanzamiento de un valor tokenizado concreto."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Uphold acquiert l’allemand DLT Finance pour développer les titres tokenisés en Europe",
+      "description": "L’acquisition finalisée ajoute des agréments allemands dans les services d’investissement et une autorisation sur les crypto-actifs à l’infrastructure d’Uphold destinée aux institutions financières recherchant un accès à des produits d’investissement fondés sur la blockchain.",
+      "sections": [
+        [
+          "L’opération apporte des licences MiFID et une autorisation MiCA",
+          "Uphold a annoncé le 1er décembre avoir finalisé l’acquisition du prestataire allemand de services financiers DLT Finance. Selon le communiqué de l’entreprise, l’activité acquise apporte neuf licences d’entreprise d’investissement au titre de MiFID ainsi qu’une autorisation au titre de MiCA. DLT Finance possède également une expérience dans le traitement de plus de 10 milliards de dollars d’activité de négociation annuelle."
+        ],
+        [
+          "Extension de l’infrastructure institutionnelle, et non lancement d’un nouveau titre",
+          "La transaction étend l’offre institutionnelle d’Uphold au-delà de son infrastructure existante de conservation et de liquidité. DLT Finance fournit des services couvrant l’enregistrement des clients, le traitement des ordres, le règlement et le reporting réglementaire. L’entreprise issue du rapprochement entend aider les institutions financières à distribuer des investissements fondés sur la blockchain par l’intermédiaire de leurs propres plateformes. L’annonce décrit une acquisition d’infrastructure, et non le lancement d’un titre tokenisé particulier."
+        ]
+      ]
+    },
+    "sourceSha256": "8c83e99259a4d0a9bd4febf36c2900bfdb2f4bf9062e79ee448b9435431f79e2"
   }
 }
