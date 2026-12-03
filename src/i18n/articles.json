@@ -7493,5 +7493,115 @@
       ]
     },
     "sourceSha256": "8c83e99259a4d0a9bd4febf36c2900bfdb2f4bf9062e79ee448b9435431f79e2"
+  },
+  "ondo-prime-opens-direct-token-issuance-and-redemption-to-eligible-investors": {
+    "key": "ondo-prime-opens-direct-token-issuance-and-redemption-to-eligible-investors",
+    "path": "/news/ondo-prime-opens-direct-token-issuance-and-redemption-to-eligible-investors/",
+    "date": "2026-12-03",
+    "kind": "news",
+    "sources": [
+      [
+        "Ondo Finance",
+        "https://ondo.finance/blog/introducing-ondo-prime"
+      ]
+    ],
+    "de": {
+      "title": "Ondo Prime öffnet die direkte Ausgabe und Rückgabe von Token für zugelassene Anleger",
+      "description": "Die Plattform verbindet verifizierte Wallet-Nutzer mit Transaktionen auf Emittentenebene für Aktien- und ETF-Token; die Kurse orientieren sich an den herkömmlichen Aktienmärkten.",
+      "sections": [
+        [
+          "Direkte Transaktionen mit dem Emittenten",
+          "Ondo Finance kündigte Ondo Prime am 2. Dezember als Erweiterung seiner bestehenden Emissionsschnittstelle an. Zugelassene Nutzer können Aktien- und ETF-Token über den Emittenten beziehen oder zurückgeben, anstatt ausschließlich auf den Sekundärhandel angewiesen zu sein. Das Unternehmen verlangt eine Identitätsprüfung, bevor Nutzer Vermögenswerte auswählen und Kurse erhalten, die sich an herkömmlichen Börsen orientieren."
+        ],
+        [
+          "Abwicklung, Verwahrung und fortbestehende Risiken",
+          "Nach Angaben von Ondo werden bei der Ausgabe Stablecoins gegen Token getauscht und über die Blockchain abgewickelt, während registrierte US-Verwahrungsbroker die zugrunde liegenden Aktien halten. Bei der Rückgabe fließt der Erlös an die verbundene Wallet. Dieses Modell trennt die Schaffung eines neuen Token-Angebots vom Handel mit bereits bestehenden Einheiten. Es schafft weder eine uneingeschränkte Zugangsberechtigung noch beseitigt es die mit Verwahrung, Ausführung und Marktexponierung verbundenen Risiken."
+        ]
+      ]
+    },
+    "es": {
+      "title": "Ondo Prime abre la emisión y el reembolso directos de tokens a inversores elegibles",
+      "description": "La plataforma conecta a usuarios de monederos verificados con operaciones a nivel del emisor en tokens de acciones y ETF, con cotizaciones basadas en los mercados bursátiles convencionales.",
+      "sections": [
+        [
+          "Operaciones directas con el emisor",
+          "Ondo Finance anunció Ondo Prime el 2 de diciembre como una ampliación de su interfaz de emisión existente. Los usuarios elegibles pueden obtener o devolver tokens de acciones y ETF a través del emisor, en lugar de depender exclusivamente de la negociación secundaria. La empresa exige una verificación de identidad antes de que los usuarios seleccionen activos y reciban cotizaciones basadas en las bolsas convencionales."
+        ],
+        [
+          "Liquidación, custodia y riesgos que siguen vigentes",
+          "Según Ondo, en la emisión se intercambian stablecoins por tokens mediante liquidación en blockchain, mientras que corredores custodios estadounidenses registrados mantienen las acciones subyacentes. El reembolso envía los fondos al monedero conectado. Este mecanismo separa la creación de nueva oferta de tokens de la negociación de unidades ya existentes. No establece una elegibilidad sin restricciones ni elimina los riesgos asociados con la custodia, la ejecución y la exposición al mercado."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Ondo Prime ouvre l’émission et le rachat directs de tokens aux investisseurs éligibles",
+      "description": "La plateforme relie des utilisateurs de portefeuilles vérifiés à des transactions au niveau de l’émetteur sur des tokens d’actions et d’ETF, avec des cotations fondées sur les marchés d’actions traditionnels.",
+      "sections": [
+        [
+          "Des transactions directes avec l’émetteur",
+          "Ondo Finance a annoncé Ondo Prime le 2 décembre, élargissant ainsi son interface d’émission existante. Les utilisateurs éligibles peuvent obtenir ou restituer des tokens d’actions et d’ETF auprès de l’émetteur, au lieu de dépendre exclusivement du marché secondaire. L’entreprise impose une vérification d’identité avant que les utilisateurs puissent sélectionner des actifs et recevoir des cotations fondées sur les bourses traditionnelles."
+        ],
+        [
+          "Règlement, conservation et risques persistants",
+          "Selon Ondo, l’émission échange des stablecoins contre des tokens au moyen d’un règlement sur blockchain, tandis que des courtiers-conservateurs américains enregistrés détiennent les actions sous-jacentes. Le rachat envoie le produit au portefeuille connecté. Ce dispositif sépare la création d’une nouvelle offre de tokens de la négociation des unités existantes. Il n’instaure pas une éligibilité sans restriction et n’élimine pas les risques liés à la conservation, à l’exécution et à l’exposition au marché."
+        ]
+      ]
+    },
+    "sourceSha256": "22fa4c469d97ff259d5b8a4545cb64f21ae005478880f8cf87336fb6a285e4b9"
+  },
+  "sec-chair-seeks-wider-tokenized-securities-rules-beyond-temporary-exemption": {
+    "key": "sec-chair-seeks-wider-tokenized-securities-rules-beyond-temporary-exemption",
+    "path": "/news/sec-chair-seeks-wider-tokenized-securities-rules-beyond-temporary-exemption/",
+    "date": "2026-12-03",
+    "kind": "news",
+    "sources": [
+      [
+        "SEC",
+        "https://www.sec.gov/newsroom/speeches-statements/atkins-opening-remarks-investor-advisory-committee-meeting-120326"
+      ]
+    ],
+    "de": {
+      "title": "SEC-Vorsitzender strebt über die vorübergehende Ausnahme hinausgehende Regeln für tokenisierte Wertpapiere an",
+      "description": "Paul Atkins erwartet, dass die Mitarbeiter in den kommenden Monaten eine formelle Regelsetzung prüfen und dabei Erfahrungen mit der bestehenden Ausnahme sowie Gespräche mit Emittenten berücksichtigen.",
+      "sections": [
+        [
+          "Formelle Regelsetzung soll geprüft werden",
+          "SEC-Vorsitzender Paul Atkins erläuterte am 3. Dezember in vorab aufgezeichneten Ausführungen vor dem Investor Advisory Committee seine bevorzugte Richtung für die Wertpapierregulierung. Er erwartet, dass die Mitarbeiter der Behörde in den kommenden Monaten eine formelle Regelsetzung prüfen, statt die bestehende Innovation Exemption als dauerhafte Lösung zu behandeln. Die Abteilung für Handel und Märkte steht bereits mit Emittenten und Marktteilnehmern im Austausch."
+        ],
+        [
+          "Erwartung ist weder Beschluss noch Zeitplan",
+          "Atkins möchte, dass die Erfahrungen aus dieser Arbeit in die Prüfung zusätzlicher Wertpapiere und Handelsstrukturen einfließen. Seine Äußerungen geben seine eigenen Ansichten wieder und stellen keine bindende Entscheidung der Kommission dar. Für Betreiber blockchainbasierter Märkte ist diese Unterscheidung entscheidend: Die Erwartung regulatorischer Arbeit ist weder eine Genehmigung noch ein Zeitplan für die Einführung."
+        ]
+      ]
+    },
+    "es": {
+      "title": "El presidente de la SEC busca normas más amplias para los valores tokenizados que superen la exención temporal",
+      "description": "Paul Atkins espera que el personal examine una reglamentación formal en los próximos meses, basándose en la experiencia con la exención vigente y en el diálogo con los emisores.",
+      "sections": [
+        [
+          "Se estudiará una reglamentación formal",
+          "El presidente de la SEC, Paul Atkins, expuso el 3 de diciembre, mediante observaciones pregrabadas ante el Comité Asesor de Inversores, la orientación que prefiere para la regulación de valores. Espera que el personal de la agencia examine una reglamentación formal durante los próximos meses, en lugar de tratar la actual exención de innovación como una solución permanente. La división de negociación y mercados ya está en contacto con emisores y participantes del mercado."
+        ],
+        [
+          "Una expectativa no es una decisión ni un calendario",
+          "Atkins quiere que las lecciones de ese trabajo sirvan para estudiar valores y estructuras de negociación adicionales. Sus observaciones representan sus propios puntos de vista, no una decisión vinculante de la Comisión. Para los operadores que desarrollan mercados basados en blockchain, la distinción es importante: esperar trabajo regulatorio no equivale a una aprobación ni a un calendario de adopción."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Le président de la SEC souhaite des règles plus larges pour les titres tokenisés au-delà de l’exemption temporaire",
+      "description": "Paul Atkins s’attend à ce que les services examinent une procédure réglementaire formelle dans les prochains mois, en s’appuyant sur l’expérience de l’exemption actuelle et sur les échanges avec les émetteurs.",
+      "sections": [
+        [
+          "Une procédure réglementaire formelle doit être examinée",
+          "Le président de la SEC, Paul Atkins, a exposé le 3 décembre, dans des remarques préenregistrées adressées à l’Investor Advisory Committee, l’orientation qu’il privilégie pour la réglementation des titres. Il s’attend à ce que les services de l’agence examinent une procédure réglementaire formelle dans les prochains mois, plutôt que de considérer l’actuelle Innovation Exemption comme une solution permanente. La division chargée des marchés et des opérations échange déjà avec les émetteurs et les acteurs du marché."
+        ],
+        [
+          "Une attente ne constitue ni une décision ni un calendrier",
+          "Atkins souhaite que les enseignements tirés de ce travail éclairent l’examen de titres et de structures de négociation supplémentaires. Ses remarques représentent son propre point de vue et non une décision contraignante de la Commission. Pour les opérateurs qui développent des marchés fondés sur la blockchain, la distinction est importante : l’attente de travaux réglementaires ne constitue ni une approbation ni un calendrier d’adoption."
+        ]
+      ]
+    },
+    "sourceSha256": "34d818e9d8cfb7df0c42d071663fa6a5c32c94f1d0855e2025976edc124470a2"
   }
 }
