@@ -27,7 +27,7 @@
     "discoveredAt": "2026-12-03T18:07:17.965114+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
-    "contentStatus": "needs-source-enrichment",
+    "contentStatus": "source-reviewed",
     "discoveryMode": "high-trust-headline"
   },
   "sourceReview": {
@@ -65,6 +65,7 @@
         "anchor": "my own as Chairman",
         "sourceUrl": "https://www.sec.gov/newsroom/speeches-statements/atkins-opening-remarks-investor-advisory-committee-meeting-120326"
       }
-    ]
+    ],
+    "contentSha256": "8fa57fba1a8995394f0e74fd2e1bc9a8a6da5103f40d39c2e32caa3de9fdf6d7"
   }
 }
