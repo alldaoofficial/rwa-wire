@@ -1,7 +1,7 @@
 {
-  "title": "Ondo Finance Launches Ondo Prime, Giving Qualified Investors Primary Market Access to Tokenized Stocks",
-  "description": "Ondo Finance Launches Ondo Prime, Giving Qualified Investors Primary Market Access to Tokenized Stocks",
-  "why_it_matters": "",
+  "title": "Ondo Prime opens direct token issuance and redemption to eligible investors",
+  "description": "The platform connects verified wallet users to issuer-level transactions in stock and ETF tokens, with quotes informed by conventional equity markets.",
+  "why_it_matters": "Direct issuance offers an alternative to secondary venues, making the relationship between token supply, underlying asset custody and execution costs more important for market participants.",
   "pubDate": "2026-12-03",
   "category": "news",
   "tags": [
@@ -10,14 +10,14 @@
     "News Watch"
   ],
   "keyTakeaways": [
-    "Ondo Finance Launches Ondo Prime, Giving Qualified Investors Primary Market Access to Tokenized Stocks",
-    ""
+    "Eligible users can transact directly with the issuer.",
+    "Underlying shares remain with custodial brokers."
   ],
-  "body": "Ondo Finance Launches Ondo Prime, Giving Qualified Investors Primary Market Access to Tokenized Stocks",
+  "body": "Ondo Finance announced Ondo Prime on December 2, expanding its existing issuance interface. Eligible users can obtain or return stock and ETF tokens through the issuer rather than relying exclusively on secondary trading. The company requires identity checks before users select assets and receive quotes informed by conventional exchanges. According to Ondo, issuance exchanges stablecoins for tokens through blockchain settlement, while registered US custodial brokers hold the underlying shares. Redemption sends proceeds to the connected wallet. This arrangement separates the creation of new token supply from trading existing units. It does not establish unrestricted eligibility or eliminate the risks associated with custody, execution and market exposure.",
   "sources": [
     {
-      "name": "Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfN1JvNTU0cDBZTFY5OHJmVlZhdE0yYTg2M2pFTTQ1b1FWdld2cDE4bDZ5NjBBOUluTGZnYXk0RU5VdXUtbnd2alFhN1FnOERLY3BqZEpLcVM?oc=5"
+      "name": "Ondo Finance",
+      "url": "https://ondo.finance/blog/introducing-ondo-prime"
     }
   ],
   "newsWatch": {
@@ -29,5 +29,42 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "verified",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-03T21:14:48.690Z",
+    "sources": [
+      {
+        "url": "https://ondo.finance/blog/introducing-ondo-prime",
+        "publishedAt": "2026-12-02",
+        "checkedAt": "2026-12-03T21:14:48.690Z",
+        "kind": "primary",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "Investors must verify their identity before selecting assets.",
+        "anchor": "complete identity verification",
+        "sourceUrl": "https://ondo.finance/blog/introducing-ondo-prime"
+      },
+      {
+        "claim": "Quotes reflect pricing and liquidity on conventional equity exchanges.",
+        "anchor": "including NYSE and Nasdaq",
+        "sourceUrl": "https://ondo.finance/blog/introducing-ondo-prime"
+      },
+      {
+        "claim": "Stablecoin payments and newly issued tokens settle on blockchain infrastructure.",
+        "anchor": "stablecoin payment and token issuance settle onchain",
+        "sourceUrl": "https://ondo.finance/blog/introducing-ondo-prime"
+      },
+      {
+        "claim": "Underlying shares are held by registered US custodial brokers.",
+        "anchor": "U.S.-registered custodial broker-dealers",
+        "sourceUrl": "https://ondo.finance/blog/introducing-ondo-prime"
+      }
+    ]
   }
 }
