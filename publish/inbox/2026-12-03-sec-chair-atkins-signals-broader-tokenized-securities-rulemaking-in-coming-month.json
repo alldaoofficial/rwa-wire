@@ -1,7 +1,7 @@
 {
-  "title": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
-  "description": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
-  "why_it_matters": "",
+  "title": "SEC chair seeks wider tokenized securities rules beyond temporary exemption",
+  "description": "Paul Atkins expects staff to examine formal rulemaking in the coming months, drawing on experience with the existing exemption and issuer engagement.",
+  "why_it_matters": "A durable framework could change how trading venues design compliance systems and determine which instruments they can support beyond the current limited pathway.",
   "pubDate": "2026-12-03",
   "category": "news",
   "tags": [
@@ -10,14 +10,14 @@
     "News Watch"
   ],
   "keyTakeaways": [
-    "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
-    ""
+    "The chair expects consideration of formal rules, not immediate adoption.",
+    "Existing exemption experience will inform possible wider coverage."
   ],
-  "body": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
+  "body": "SEC Chair Paul Atkins used prerecorded remarks to the Investor Advisory Committee on December 3 to outline his preferred direction for securities regulation. He expects agency staff to examine formal rulemaking over the coming months, rather than treating the existing Innovation Exemption as a permanent solution. The trading and markets division is already communicating with issuers and market participants. Atkins wants lessons from that work to inform consideration of additional securities and trading structures. His remarks represent his own views, not a binding Commission decision. For operators building blockchain-based markets, the distinction matters: an expectation of regulatory work is not an approval or a timetable for adoption.",
   "sources": [
     {
-      "name": "The Block",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcHZhSVYxTnNEZUpjOWd1a0tWTjloczdjOUpRejB5dVFwSUVGZlhPYmNKNUV1R1IzRW1BQmFEeU1qTkc1T2p3NXEwWTJGZTRkMzJETnFROHJJaURxMEs4dl9vZGFWYkFxc2FOZWt6eUt5ODBfQVdmWlE2WVJkNUFxbmg2emlnM09xM0RzbFU3STFJWVBGT2JyVnVSZXdwY0hCZGNmeEhQVVRWLThWR2gweDRjVU1TMEFmMGtIbzlCQmgzdlR0amxSQktIamM0QWpPbWF5Yy1R?oc=5"
+      "name": "SEC",
+      "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-opening-remarks-investor-advisory-committee-meeting-120326"
     }
   ],
   "newsWatch": {
@@ -29,5 +29,42 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "high-trust-headline"
+  },
+  "sourceReview": {
+    "status": "verified",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-03T21:14:46.090Z",
+    "sources": [
+      {
+        "url": "https://www.sec.gov/newsroom/speeches-statements/atkins-opening-remarks-investor-advisory-committee-meeting-120326",
+        "publishedAt": "2026-12-03",
+        "checkedAt": "2026-12-03T21:14:46.090Z",
+        "kind": "primary",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "Atkins delivered prerecorded remarks to the advisory committee on December 3.",
+        "anchor": "albeit pre-recorded",
+        "sourceUrl": "https://www.sec.gov/newsroom/speeches-statements/atkins-opening-remarks-investor-advisory-committee-meeting-120326"
+      },
+      {
+        "claim": "The trading and markets division continues to consult issuers and market participants.",
+        "anchor": "engage with market participants and issuers",
+        "sourceUrl": "https://www.sec.gov/newsroom/speeches-statements/atkins-opening-remarks-investor-advisory-committee-meeting-120326"
+      },
+      {
+        "claim": "Atkins expects staff to consider formal rulemaking in the coming months.",
+        "anchor": "notice-and-comment rulemaking in the coming months",
+        "sourceUrl": "https://www.sec.gov/newsroom/speeches-statements/atkins-opening-remarks-investor-advisory-committee-meeting-120326"
+      },
+      {
+        "claim": "The chairman distinguished his views from those of the Commission.",
+        "anchor": "my own as Chairman",
+        "sourceUrl": "https://www.sec.gov/newsroom/speeches-statements/atkins-opening-remarks-investor-advisory-committee-meeting-120326"
+      }
+    ]
   }
 }
