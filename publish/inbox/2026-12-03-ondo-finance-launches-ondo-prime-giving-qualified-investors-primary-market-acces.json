@@ -27,7 +27,7 @@
     "discoveredAt": "2026-12-03T13:37:16.905233+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
-    "contentStatus": "needs-source-enrichment",
+    "contentStatus": "source-reviewed",
     "discoveryMode": "watchlist-research"
   },
   "sourceReview": {
@@ -65,6 +65,7 @@
         "anchor": "U.S.-registered custodial broker-dealers",
         "sourceUrl": "https://ondo.finance/blog/introducing-ondo-prime"
       }
-    ]
+    ],
+    "contentSha256": "b4f1a3ad09437fb16c10cf48071608f35bed12191880a2a7ec7bebc54987cff2"
   }
 }
