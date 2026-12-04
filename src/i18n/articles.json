@@ -7603,5 +7603,60 @@
       ]
     },
     "sourceSha256": "34d818e9d8cfb7df0c42d071663fa6a5c32c94f1d0855e2025976edc124470a2"
+  },
+  "tradeweb-ceo-expects-tokenized-treasury-trading-to-develop-within-years": {
+    "key": "tradeweb-ceo-expects-tokenized-treasury-trading-to-develop-within-years",
+    "path": "/news/tradeweb-ceo-expects-tokenized-treasury-trading-to-develop-within-years/",
+    "date": "2026-12-03",
+    "kind": "news",
+    "sources": [
+      [
+        "Tradeweb",
+        "https://www.tradeweb.com/newsroom/media-center/insights/blog/2026-annual-client-letter/"
+      ]
+    ],
+    "de": {
+      "title": "Tradeweb-Chef erwartet Entwicklung des Handels mit tokenisierten US-Staatsanleihen innerhalb weniger Jahre",
+      "description": "Billy Hults Kundenbrief vom Dezember verweist auf frühere Transaktionen mit US-Staatsanleihen und Repos und bezeichnet skalierbare institutionelle Abläufe als nächste Herausforderung.",
+      "sections": [
+        [
+          "Schnellerer Übergang als beim elektronischen Handel erwartet",
+          "Tradeweb-Vorstandschef Billy Hult erwartet, dass der Übergang zum Handel mit tokenisierten US-Staatsanleihen schneller verläuft als der historische Wechsel vom telefonischen Handel zu elektronischen Plattformen. In seinem jährlichen Kundenbrief vom 2. Dezember erklärte Hult, das Unternehmen habe bereits Transaktionen mit tokenisierten US-Staatsanleihen und Pensionsgeschäften ermöglicht. Er verwies außerdem auf eine Echtzeittransaktion im Canton Network."
+        ],
+        [
+          "Skalierung bleibt die nächste Herausforderung",
+          "Nach Hults Einschätzung besteht die nächste Herausforderung darin, einzelne Demonstrationen in wiederholbare Prozesse zu überführen, die größere Aktivitäten bewältigen können. Eine schnellere Übertragung von Barmitteln und Wertpapieren könnte die Kapitalnutzung verbessern. Seine Prognose ist eine Einschätzung des Managements, kein bestätigter Umsetzungszeitplan und kein Beleg dafür, dass der herkömmliche Handel mit US-Staatsanleihen bereits umgestellt wurde."
+        ]
+      ]
+    },
+    "es": {
+      "title": "El consejero delegado de Tradeweb espera que la negociación de bonos del Tesoro tokenizados se desarrolle en cuestión de años",
+      "description": "La carta de diciembre de Billy Hult a los clientes menciona operaciones anteriores con bonos del Tesoro y repos, e identifica como próximo reto unos procesos institucionales escalables.",
+      "sections": [
+        [
+          "Se prevé una transición más rápida que la del comercio electrónico",
+          "El consejero delegado de Tradeweb, Billy Hult, espera que la transición hacia la negociación de bonos del Tesoro estadounidense tokenizados avance más rápido que el cambio histórico de las operaciones telefónicas a las plataformas electrónicas. En su carta anual a los clientes del 2 de diciembre, Hult afirmó que la empresa ya había facilitado operaciones con bonos del Tesoro tokenizados y acuerdos de recompra. También citó una transacción en tiempo real en Canton Network."
+        ],
+        [
+          "La ampliación de escala sigue siendo el próximo reto",
+          "En opinión de Hult, el siguiente desafío consiste en convertir demostraciones individuales en procesos repetibles capaces de gestionar una actividad mayor. Un movimiento más rápido del efectivo y los valores podría mejorar la utilización del capital. Su previsión es una valoración de la dirección, no un plazo de implementación confirmado ni una prueba de que la negociación convencional de bonos del Tesoro ya se haya trasladado a este modelo."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Le directeur général de Tradeweb prévoit le développement de la négociation de bons du Trésor tokenisés en quelques années",
+      "description": "La lettre de décembre de Billy Hult aux clients évoque de précédentes transactions sur des bons du Trésor et des opérations de pension, et présente les processus institutionnels évolutifs comme le prochain défi.",
+      "sections": [
+        [
+          "Une transition attendue plus rapide que celle vers le trading électronique",
+          "Le directeur général de Tradeweb, Billy Hult, s’attend à ce que la transition vers la négociation de titres du Trésor américain tokenisés soit plus rapide que le passage historique des transactions téléphoniques aux plateformes électroniques. Dans sa lettre annuelle aux clients du 2 décembre, Hult a indiqué que l’entreprise avait déjà facilité des transactions portant sur des titres du Trésor tokenisés et des opérations de pension. Il a également cité une transaction en temps réel sur Canton Network."
+        ],
+        [
+          "Le passage à l’échelle reste le prochain défi",
+          "Selon Hult, le prochain défi consiste à transformer des démonstrations isolées en processus reproductibles capables de traiter une activité plus importante. Un transfert plus rapide des liquidités et des titres pourrait améliorer l’utilisation du capital. Sa prévision constitue une appréciation de la direction, et non un calendrier de mise en œuvre confirmé ni la preuve que la négociation traditionnelle des titres du Trésor a déjà migré."
+        ]
+      ]
+    },
+    "sourceSha256": "347e946609e428f2bb852aeafac460f7477bf61f3e4d67a89d69521d48689f0b"
   }
 }
