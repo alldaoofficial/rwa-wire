@@ -1,7 +1,7 @@
 {
-  "title": "Shift to Tokenized Treasury Trading in Years, Not Decades",
-  "description": "Shift to Tokenized Treasury Trading in Years, Not Decades",
-  "why_it_matters": "",
+  "title": "Tradeweb CEO expects tokenized Treasury trading to develop within years",
+  "description": "Billy Hult's December client letter points to prior Treasury and repo transactions and identifies scalable institutional workflows as the next challenge.",
+  "why_it_matters": "For institutional desks, the economic case depends on whether faster settlement and collateral reuse can translate into dependable everyday financing operations.",
   "pubDate": "2026-12-03",
   "category": "news",
   "tags": [
@@ -10,14 +10,14 @@
     "News Watch"
   ],
   "keyTakeaways": [
-    "Shift to Tokenized Treasury Trading in Years, Not Decades",
-    ""
+    "Hult anticipates a faster transition than the historical move to electronic trading.",
+    "Tradeweb identifies scaling beyond demonstrations as a priority."
   ],
-  "body": "Shift to Tokenized Treasury Trading in Years, Not Decades",
+  "body": "Tradeweb chief executive Billy Hult expects the transition toward tokenized US government bond trading to unfold faster than the historical migration from telephone dealing to electronic platforms. In his December 2 annual client letter, Hult said the company had already facilitated transactions involving tokenized Treasuries and repurchase agreements. He also cited a real-time transaction on Canton Network. The next challenge, in his assessment, is turning individual demonstrations into repeatable processes capable of handling larger activity. Faster movement of cash and securities could improve capital utilization. His forecast is a management assessment, not a confirmed implementation deadline or evidence that conventional Treasury trading has already migrated.",
   "sources": [
     {
-      "name": "Markets Media",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYVBGU3oxb3R5ZDJXOWxHTnZXanhDZ1BtYko3NnR2dmdjWF9KMGotOHRYeUxQZnpCd2VpWUF1YlpMbEZfcUpYdEtHd3UxX3M1bVpGTjBKN3IzdjJwcmhKTTJRb1VKdno0dGZjVjRmTXAxT0NnX1Y1Rk5KbTQzdGR1TXRYc3gxdlJRem1uOTRBM0hadm03WmNwenRGbnJZVURz?oc=5"
+      "name": "Tradeweb",
+      "url": "https://www.tradeweb.com/newsroom/media-center/insights/blog/2026-annual-client-letter/"
     }
   ],
   "newsWatch": {
@@ -31,9 +31,40 @@
     "discoveryMode": "watchlist-research"
   },
   "sourceReview": {
-    "status": "held",
+    "status": "verified",
     "method": "source-enrichment-v1",
-    "reviewedAt": "2026-12-03T12:14:31.321Z",
-    "reason": "Google News discovery URL inaccessible; exact-title and publisher searches did not locate the dated original report or two independent full-text reports supporting the forecast."
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-04T05:12:18.698Z",
+    "sources": [
+      {
+        "url": "https://www.tradeweb.com/newsroom/media-center/insights/blog/2026-annual-client-letter/",
+        "publishedAt": "2026-12-02",
+        "checkedAt": "2026-12-04T05:12:18.698Z",
+        "kind": "primary",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "Hult forecasts a transition measured in years rather than decades.",
+        "anchor": "measured in years rather than decades",
+        "sourceUrl": "https://www.tradeweb.com/newsroom/media-center/insights/blog/2026-annual-client-letter/"
+      },
+      {
+        "claim": "Tradeweb reports facilitating tokenized Treasury and repo trades.",
+        "anchor": "U.S. Treasuries and repo",
+        "sourceUrl": "https://www.tradeweb.com/newsroom/media-center/insights/blog/2026-annual-client-letter/"
+      },
+      {
+        "claim": "Tradeweb cites a real-time transaction on Canton Network.",
+        "anchor": "real-time transaction on the Canton Network",
+        "sourceUrl": "https://www.tradeweb.com/newsroom/media-center/insights/blog/2026-annual-client-letter/"
+      },
+      {
+        "claim": "Hult identifies scaling beyond individual demonstrations as a priority.",
+        "anchor": "transactions at scale",
+        "sourceUrl": "https://www.tradeweb.com/newsroom/media-center/insights/blog/2026-annual-client-letter/"
+      }
+    ]
   }
 }
