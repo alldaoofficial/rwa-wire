@@ -27,7 +27,7 @@
     "discoveredAt": "2026-12-03T12:07:20.930713+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
-    "contentStatus": "needs-source-enrichment",
+    "contentStatus": "source-reviewed",
     "discoveryMode": "watchlist-research"
   },
   "sourceReview": {
@@ -65,6 +65,7 @@
         "anchor": "transactions at scale",
         "sourceUrl": "https://www.tradeweb.com/newsroom/media-center/insights/blog/2026-annual-client-letter/"
       }
-    ]
+    ],
+    "contentSha256": "1c49cd1a11906a87b094162fa80916a2ff574d44973d4bfead3bd1af1a5a7b48"
   }
 }
