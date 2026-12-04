@@ -21,13 +21,13 @@
     "CBMi7AFBVV95cUxOd2RhQ3lIWVBkNjRaQ1ZucjBhNkItQ21qZi1NMFhuRE1Kd0FPMWhsb0F6eWVLVkpRVDZtSHJoQWdCQ0RacUNkdEJLQ1dHLVdHYzN4MkpUdU1od1FUcm8ybmdUdFEzb25BYTl0WUtJQy1oQ21nSnRybXBUbFExQmpmZDN2b3g2dTRZMjRHWE9FVlZ5UldzMVhMb0ZiWktmcjJHOElUYndGbG5XQS10dm5oLTlQQkphTEFTYUZubTVRbUpyV0pWV3VuV2ZESVpyOHdvSG9ieW5Bck9sTDFHUVhHZWY0WGJXYW9yelBHcA",
     "CBMimgFBVV95cUxQNkxCamRQeFVYRTlpZTRpT2t3YVRheEZLQ1FncEtLRmo1OFNWbFRTQzlhUFNVVXM2OS01RVFkZHQtcWRfaENOcVg3NHl1ZXdYWHVmTGdhU2RVZzQ1eDc3R1VXbGhJSTI3RGZ1Sm95VnlySEozOW1JV0J5ejdlR3RYSFF3bDEyWVRUeGpoZGNNMkpCelItNXR5VXln"
   ],
-  "lastRun": "2026-12-04T06:11:37.916333+00:00",
+  "lastRun": "2026-12-04T15:07:19.405255+00:00",
   "lastDiagnostics": {
-    "rawItems": 162,
-    "uniqueItems": 111,
+    "rawItems": 131,
+    "uniqueItems": 98,
     "qualified": 0,
-    "blocked": 7,
-    "untrusted": 50,
+    "blocked": 3,
+    "untrusted": 41,
     "lowSignal": 54
   },
   "lastResult": "no-qualified-story",
