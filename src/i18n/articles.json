@@ -7658,5 +7658,139 @@
       ]
     },
     "sourceSha256": "347e946609e428f2bb852aeafac460f7477bf61f3e4d67a89d69521d48689f0b"
+  },
+  "walmart-and-eli-lilly-lift-okxice-objections-to-38": {
+    "key": "walmart-and-eli-lilly-lift-okxice-objections-to-38",
+    "path": "/news/walmart-and-eli-lilly-lift-okxice-objections-to-38/",
+    "date": "2026-10-28",
+    "kind": "news",
+    "sources": [
+      [
+        "OKXICE Public Notice — October 28, 2026",
+        "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.28.pdf"
+      ],
+      [
+        "CoinDesk",
+        "https://www.coindesk.com/business/2026/10/29/walmart-eli-lilly-join-growing-pushback-against-okx-ice-tokenized-stock-plans"
+      ]
+    ],
+    "de": {
+      "title": "Walmart und Eli Lilly erhöhen die Zahl der OKXICE-Einwände auf 38",
+      "description": "Die OKXICE-Mitteilung vom 28. Oktober ergänzt fünf Emittenten und erhöht die Zahl der offengelegten Einwände gegen den geplanten Handelsplatz für tokenisierte Wertpapiere von 33 auf 38.",
+      "sections": [
+        [
+          "Fünf weitere Emittenten auf der Einwandsliste",
+          "Die öffentliche Mitteilung von OKXICE vom 28. Oktober führt 38 Emittenten auf, die der Aufnahme in den geplanten Handelsplatz für tokenisierte Wertpapiere widersprochen haben. Neu hinzugekommen sind Walmart, Eli Lilly, Carnival, Arcos Dorados und Cigna; damit steigt die offengelegte Gesamtzahl gegenüber der vorherigen Aktualisierung von 33 auf 38. Die Mitteilung dokumentiert die Einwände, nennt jedoch nicht die jeweiligen Gründe der Emittenten."
+        ],
+        [
+          "Einwände betreffen einen geplanten Pilotmarkt",
+          "OKXICE beschreibt den geplanten Handelsplatz als Gemeinschaftsunternehmen von Intercontinental Exchange und OKC USA. Das Konzept sieht tokenisierte US-Wertpapiere in zugangsbeschränkten Uniswap-v4-Liquiditätspools auf XLayer vor, jeweils gepaart mit Stablecoins. Laut Mitteilung ist die Plattform für Tätigkeiten unter der angeführten Ausnahme zudem nicht bei der SEC registriert. Die neuen Einträge sind daher Opt-outs von Emittenten aus einem geplanten Pilotprojekt zur Marktstruktur und keine Ablehnung jeder Form von Tokenisierung."
+        ]
+      ]
+    },
+    "es": {
+      "title": "Walmart y Eli Lilly elevan a 38 las objeciones a OKXICE",
+      "description": "El aviso de OKXICE del 28 de octubre añade cinco emisores y eleva de 33 a 38 las objeciones divulgadas a su plataforma propuesta de valores tokenizados.",
+      "sections": [
+        [
+          "Cinco emisores más en la lista de objeciones",
+          "El aviso público de OKXICE fechado el 28 de octubre enumera 38 emisores que se han opuesto a su inclusión en la plataforma propuesta de valores tokenizados. Las cinco incorporaciones más recientes son Walmart, Eli Lilly, Carnival, Arcos Dorados y Cigna, lo que eleva el total divulgado desde los 33 de la actualización anterior. El aviso deja constancia de las objeciones, pero no expone los motivos de cada emisor."
+        ],
+        [
+          "Las objeciones afectan a un mercado piloto propuesto",
+          "OKXICE describe la plataforma prevista como una empresa conjunta de Intercontinental Exchange y OKC USA. Su diseño colocaría valores estadounidenses tokenizados en fondos de liquidez autorizados de Uniswap v4 sobre XLayer, emparejados con stablecoins. El aviso también señala que la plataforma no está registrada ante la SEC para las actividades realizadas al amparo de la exención citada. Por tanto, las nuevas incorporaciones representan exclusiones voluntarias de emisores respecto de un proyecto piloto de estructura de mercado, no un rechazo de la tokenización en todas sus formas."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Walmart et Eli Lilly portent à 38 le nombre d’objections à OKXICE",
+      "description": "L’avis d’OKXICE du 28 octobre ajoute cinq émetteurs et fait passer de 33 à 38 le nombre d’objections divulguées à son projet de plateforme de titres tokenisés.",
+      "sections": [
+        [
+          "Cinq émetteurs supplémentaires sur la liste des objections",
+          "L’avis public d’OKXICE daté du 28 octobre recense 38 émetteurs qui se sont opposés à leur inclusion sur son projet de plateforme de titres tokenisés. Les cinq derniers ajouts sont Walmart, Eli Lilly, Carnival, Arcos Dorados et Cigna, portant le total divulgué de 33 lors de la mise à jour précédente à 38. L’avis consigne les objections, mais ne précise pas les raisons propres à chaque émetteur."
+        ],
+        [
+          "Les objections concernent un marché pilote proposé",
+          "OKXICE décrit la plateforme prévue comme une coentreprise entre Intercontinental Exchange et OKC USA. Sa conception placerait des titres américains tokenisés dans des pools de liquidité Uniswap v4 à accès restreint sur XLayer, associés à des stablecoins. L’avis indique également que la plateforme n’est pas enregistrée auprès de la SEC pour les activités menées au titre de l’exemption citée. Les nouveaux ajouts constituent donc des retraits d’émetteurs d’un projet pilote de structure de marché, et non un rejet de la tokenisation sous toutes ses formes."
+        ]
+      ]
+    },
+    "sourceSha256": "fa2365dbedd13d3819d2996803626bf86d9696722eb3153ef5be0463666b763f"
+  },
+  "jpmorgan-amd-coca-cola-okxice-objections-33": {
+    "key": "jpmorgan-amd-coca-cola-okxice-objections-33",
+    "path": "/news/jpmorgan-amd-coca-cola-okxice-objections-33/",
+    "date": "2026-10-27",
+    "kind": "news",
+    "sources": [
+      [
+        "OKXICE — Public Notice dated October 27, 2026",
+        "https://www.okx.com/cdn/assets/okfe/web3-activities/okxicetsv/notices/OKXICE_Tokenized_Securities_Venue_Public_Notice_26.10.27.pdf"
+      ],
+      [
+        "U.S. SEC — Innovation Exemption venue notices",
+        "https://www.sec.gov/about/divisions-offices/division-trading-markets/innovation-exemption"
+      ],
+      [
+        "Decrypt — seven additional OKXICE issuer objections",
+        "https://decrypt.co/382043/jpmorgan-coca-cola-7-more-companies-objecting-okx-ice-tokenized-stocks"
+      ]
+    ],
+    "de": {
+      "title": "JPMorgan, AMD und Coca-Cola erhöhen die Zahl der OKXICE-Einwände auf 33",
+      "description": "Die OKXICE-Mitteilung vom 27. Oktober ergänzt sieben Emittenten auf der handelsplatzbezogenen Einwandsliste und erhöht die offengelegte Gesamtzahl von 26 auf 33.",
+      "sections": [
+        [
+          "Sieben weitere Emittenten widersprechen",
+          "OKXICE aktualisierte seine öffentliche Mitteilung am 27. Oktober und nannte nun 33 Emittenten, die dem tokenisierten Handel ihrer Aktien auf dem geplanten Handelsplatz widersprochen hatten. Die vorherige Mitteilung vom 26. Oktober führte 26 auf. Neu hinzugekommen sind JPMorgan Chase, Advanced Micro Devices, Applied Materials, Coca-Cola, Adobe, Dell Technologies und Sandisk. Es handelt sich um eine neue Erweiterung der handelsplatzbezogenen Liste und nicht um eine Zusammenfassung früherer Einwände."
+        ],
+        [
+          "Keine allgemeine Ablehnung von Tokenisierung",
+          "Die Einwände betreffen nicht mit den Unternehmen verbundene, von Dritten angebotene tokenisierte Versionen ihrer Aktien auf OKXICE. Sie sind kein allgemeines Verbot emittentengestützter Tokenisierung oder entsprechender Aktivitäten auf anderen Handelsplätzen. Die öffentliche Mitteilung nennt keine Gründe für die Einwände der sieben Unternehmen."
+        ],
+        [
+          "OKXICE bleibt ein geplanter Handelsplatz",
+          "OKXICE ist weiterhin ein geplanter Handelsplatz. Laut der SEC-Seite zur Innovation Exemption muss ein Handelsplatz für tokenisierte Wertpapiere seine Mitteilung mindestens 30 Kalendertage vor Betriebsbeginn veröffentlichen. Die SEC weist außerdem darauf hin, dass die Aufnahme von OKXICE in die Liste der Anzeigenden weder belegt, dass der Handelsplatz die Bedingungen der Ausnahme erfüllt, noch dass die SEC seine Mitteilung geprüft und bestätigt hat."
+        ]
+      ]
+    },
+    "es": {
+      "title": "JPMorgan, AMD y Coca-Cola elevan a 33 las objeciones a OKXICE",
+      "description": "El aviso de OKXICE del 27 de octubre añade siete emisores a su lista de objeciones específica de la plataforma y eleva el total divulgado de 26 a 33.",
+      "sections": [
+        [
+          "Siete emisores más presentan objeciones",
+          "OKXICE actualizó su aviso público el 27 de octubre para identificar a 33 emisores que se habían opuesto a la negociación tokenizada de sus acciones en la plataforma prevista. El aviso anterior, fechado el 26 de octubre, incluía 26. Las siete incorporaciones son JPMorgan Chase, Advanced Micro Devices, Applied Materials, Coca-Cola, Adobe, Dell Technologies y Sandisk. Se trata de una nueva ampliación de la lista específica de la plataforma, no de un resumen de objeciones anteriores."
+        ],
+        [
+          "No es un rechazo general de la tokenización",
+          "Las objeciones se refieren a versiones tokenizadas de sus acciones ofrecidas por terceros no vinculados en OKXICE. No constituyen prohibiciones generales de la tokenización promovida por los propios emisores ni de la actividad en otras plataformas. El aviso público no explica por qué se opusieron las siete empresas."
+        ],
+        [
+          "OKXICE sigue siendo una plataforma prevista",
+          "OKXICE sigue siendo una plataforma futura. La página de la SEC sobre la Innovation Exemption indica que una plataforma de valores tokenizados debe publicar su aviso al menos 30 días naturales antes de comenzar a operar. También advierte que incluir a OKXICE como notificante no demuestra que la plataforma cumpla las condiciones de la exención ni que la SEC haya validado su aviso."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "JPMorgan, AMD et Coca-Cola portent à 33 le nombre d’objections à OKXICE",
+      "description": "L’avis d’OKXICE du 27 octobre ajoute sept émetteurs à la liste d’objections propre à la plateforme et fait passer le total divulgué de 26 à 33.",
+      "sections": [
+        [
+          "Sept émetteurs supplémentaires s’opposent au projet",
+          "OKXICE a mis à jour son avis public le 27 octobre pour identifier 33 émetteurs ayant contesté la négociation tokenisée de leurs actions sur la plateforme prévue. L’avis précédent, daté du 26 octobre, en recensait 26. Les sept ajouts sont JPMorgan Chase, Advanced Micro Devices, Applied Materials, Coca-Cola, Adobe, Dell Technologies et Sandisk. Il s’agit d’un nouvel élargissement de la liste propre à la plateforme, et non d’un récapitulatif d’objections antérieures."
+        ],
+        [
+          "Pas de rejet général de la tokenisation",
+          "Les objections concernent des versions tokenisées de leurs actions proposées sur OKXICE par des tiers non affiliés. Elles ne constituent pas une interdiction générale de la tokenisation soutenue par les émetteurs ni des activités menées sur d’autres plateformes. L’avis public n’indique pas pourquoi les sept entreprises ont formulé une objection."
+        ],
+        [
+          "OKXICE reste une plateforme à venir",
+          "OKXICE reste une plateforme en projet. La page de la SEC consacrée à l’Innovation Exemption indique qu’une plateforme de titres tokenisés doit publier son avis au moins 30 jours calendaires avant de commencer ses activités. Elle précise également que l’inscription d’OKXICE parmi les entités ayant déposé une notification ne prouve ni que la plateforme respecte les conditions de l’exemption ni que la SEC a validé son avis."
+        ]
+      ]
+    },
+    "sourceSha256": "c6fd0f9ed34137026f0ac1dd2f952ac9a4a57707579f6c422783be1d8613c223"
   }
 }
