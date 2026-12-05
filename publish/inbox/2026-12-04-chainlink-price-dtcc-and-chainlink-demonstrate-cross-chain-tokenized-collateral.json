@@ -29,5 +29,11 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "held",
+    "method": "source-enrichment-v1",
+    "reviewedAt": "2026-12-05T15:17:04Z",
+    "reason": "December coverage describes the September 28 Sibos demonstration, not a newly verified event. No distinct current development established; see https://chain.link/blog/sibos-2026-recap and https://ffnews.com/thought-leadership/exclusive-dtcc-and-chainlink-put-collateral-to-work-sergey-nazarov-chainlink-and-dan-doney-depository-trust-clearing-cor."
   }
 }
