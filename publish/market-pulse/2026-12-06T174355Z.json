@@ -1,0 +1,126 @@
+{
+  "version": "2.1",
+  "generatedAt": "2026-12-06T17:43:55Z",
+  "status": "dry_run",
+  "source": "CoinGecko",
+  "sourceFetchedAt": "2026-12-06T17:43:55.373926Z",
+  "assetCount": 10,
+  "basket": {
+    "average24h": 3.2953548584195103,
+    "median24h": 4.158962534849791,
+    "up": 9,
+    "down": 1,
+    "flat": 0,
+    "spreadPctPoints": 25.498907056244832
+  },
+  "leader": {
+    "id": "clearpool",
+    "symbol": "CPOOL",
+    "name": "Clearpool",
+    "price": 0.01692562,
+    "change24h": 12.698444684140794,
+    "volume24h": 12509702.280535797
+  },
+  "weakest": {
+    "id": "goldfinch",
+    "symbol": "GFI",
+    "name": "Goldfinch",
+    "price": 0.02881501,
+    "change24h": -12.800462372104038,
+    "volume24h": 669121.441764333
+  },
+  "highestVolume": {
+    "id": "chainlink",
+    "symbol": "LINK",
+    "name": "Chainlink",
+    "price": 7.58,
+    "change24h": 2.266684239770376,
+    "volume24h": 277421366.4910327
+  },
+  "marketRead": "Breadth is strong with 9/10 tracked assets positive. CPOOL is the standout move at +12.7%. Dispersion is elevated: 25.5 percentage points separate the strongest and weakest tracked assets.",
+  "xMarketRead": "Broad strength: 9/10 tracked assets are green. CPOOL leads at +12.7%.",
+  "assets": [
+    {
+      "id": "clearpool",
+      "symbol": "CPOOL",
+      "name": "Clearpool",
+      "price": 0.01692562,
+      "change24h": 12.698444684140794,
+      "volume24h": 12509702.280535797
+    },
+    {
+      "id": "polymesh",
+      "symbol": "POLYX",
+      "name": "Polymesh",
+      "price": 0.02114603,
+      "change24h": 7.457959787308763,
+      "volume24h": 2129954.3361291313
+    },
+    {
+      "id": "centrifuge",
+      "symbol": "CFG",
+      "name": "Centrifuge",
+      "price": 0.04141683,
+      "change24h": 5.205549904433621,
+      "volume24h": 263532.8974167142
+    },
+    {
+      "id": "maple-finance",
+      "symbol": "SYRUP",
+      "name": "Maple",
+      "price": 0.062879,
+      "change24h": 4.359749702931177,
+      "volume24h": 4558246.038629439
+    },
+    {
+      "id": "plume",
+      "symbol": "PLUME",
+      "name": "Plume",
+      "price": 0.00897269,
+      "change24h": 4.34226522424503,
+      "volume24h": 8262915.737075226
+    },
+    {
+      "id": "mantra-dao",
+      "symbol": "OM",
+      "name": "MANTRA",
+      "price": 0.00174449,
+      "change24h": 3.9756598454545524,
+      "volume24h": 2191203.0275273332
+    },
+    {
+      "id": "ondo-finance",
+      "symbol": "ONDO",
+      "name": "Ondo",
+      "price": 0.231281,
+      "change24h": 3.632533282462991,
+      "volume24h": 84399320.56067732
+    },
+    {
+      "id": "chainlink",
+      "symbol": "LINK",
+      "name": "Chainlink",
+      "price": 7.58,
+      "change24h": 2.266684239770376,
+      "volume24h": 277421366.4910327
+    },
+    {
+      "id": "zebec-protocol",
+      "symbol": "ZBCN",
+      "name": "Zebec",
+      "price": 0.00141494,
+      "change24h": 1.8151642855518415,
+      "volume24h": 8518516.989392392
+    },
+    {
+      "id": "goldfinch",
+      "symbol": "GFI",
+      "name": "Goldfinch",
+      "price": 0.02881501,
+      "change24h": -12.800462372104038,
+      "volume24h": 669121.441764333
+    }
+  ],
+  "telegram": "RWA WIRE // MARKET PULSE\n\nTracked RWA tokens are broadly higher over 24h.\nBreadth: 9 up / 1 down\nBasket: avg +3.3% · median +4.2%\n\nTop movers\n▲ CPOOL +12.7% · $0.0169\n▲ POLYX +7.5% · $0.0211\n▲ CFG +5.2% · $0.0414\n\nWeakest movers\n▲ LINK +2.3% · $7.58\n▲ ZBCN +1.8% · $0.0014\n▼ GFI -12.8% · $0.0288\n\nMARKET READ\nBreadth is strong with 9/10 tracked assets positive. CPOOL is the standout move at +12.7%. Dispersion is elevated: 25.5 percentage points separate the strongest and weakest tracked assets.\n\nData: CoinGecko · 24h change",
+  "x": "RWA WIRE // MARKET PULSE\n\nRWA basket: +3.3% avg · 9/10 green\nCPOOL +12.7% | POLYX +7.5% | CFG +5.2%\n\nBroad strength: 9/10 tracked assets are green. CPOOL leads at +12.7%.\n\nData: CoinGecko"
+}
