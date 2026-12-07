@@ -29,5 +29,11 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "duplicate",
+    "method": "source-enrichment-v1",
+    "reviewedAt": "2026-12-07T22:16:19.043Z",
+    "reason": "Same December 7 UK regulatory roadmap already covered by sealed and published distribution package 2026-12-07-united-kingdom-sets-tokenized-securities-roa (commit b1f70471345faeb8857054046548ab349af8af73)."
   }
 }
