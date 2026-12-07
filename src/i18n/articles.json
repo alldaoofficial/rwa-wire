@@ -7792,5 +7792,64 @@
       ]
     },
     "sourceSha256": "c6fd0f9ed34137026f0ac1dd2f952ac9a4a57707579f6c422783be1d8613c223"
+  },
+  "united-kingdom-sets-tokenized-securities-roadmap-through-2028": {
+    "key": "united-kingdom-sets-tokenized-securities-roadmap-through-2028",
+    "path": "/news/united-kingdom-sets-tokenized-securities-roadmap-through-2028/",
+    "date": "2026-12-07",
+    "kind": "news",
+    "sources": [
+      [
+        "Bank of England",
+        "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation"
+      ],
+      [
+        "HM Treasury",
+        "https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke"
+      ]
+    ],
+    "de": {
+      "title": "Vereinigtes Königreich legt Fahrplan für tokenisierte Wertpapiere bis 2028 fest",
+      "description": "Britische Aufsichtsbehörden stellten 18 Maßnahmen für digitale Großhandelsmärkte vor, während das Finanzministerium Pläne ankündigte, den Testregulierungsrahmen für Wertpapiere bis 2032 fortzuführen.",
+      "sections": [
+        [
+          "Dauerhafte Regeln bis Mitte 2028",
+          "Die britischen Finanzaufsichtsbehörden veröffentlichten am 7. Dezember einen gemeinsamen Plan zur Entwicklung des Marktes für Wertpapiere, die auf digitalen Registern abgebildet werden. Die Bank of England und die Financial Conduct Authority wollen bis Mitte 2028 dauerhafte Regeln für Emission und Abwicklung schaffen. Die Zentralbank beabsichtigt außerdem, tokenisierte Transaktionen in jenem Jahr über einen Synchronisierungsdienst mit ihrem eigenen Geld zu verbinden."
+        ],
+        [
+          "Project Athena und Verlängerung der Sandbox",
+          "Unabhängig davon kündigte HM Treasury Project Athena an, das eine Verlängerung der Digital Securities Sandbox bis 2032 vorsieht. Die Regierung erwartet, dass Stablecoins 2027 für die Abwicklung innerhalb der Sandbox verfügbar werden, und strebt das erste Quartal desselben Jahres für ihr Pilotprojekt zu digitalen Staatsanleihen an. Dabei handelt es sich um politische Meilensteine und nicht um eine Bestätigung, dass die vorgeschlagene Infrastruktur bereits in Betrieb ist."
+        ]
+      ]
+    },
+    "es": {
+      "title": "El Reino Unido fija una hoja de ruta para los valores tokenizados hasta 2028",
+      "description": "Los reguladores británicos presentaron 18 medidas para los mercados mayoristas digitales, mientras que el Tesoro anunció planes para mantener su marco de pruebas de valores hasta 2032.",
+      "sections": [
+        [
+          "Reglas permanentes para mediados de 2028",
+          "Los reguladores financieros británicos publicaron el 7 de diciembre un plan conjunto para desarrollar el mercado de valores representados en registros digitales. El Banco de Inglaterra y la Autoridad de Conducta Financiera aspiran a establecer reglas permanentes de emisión y liquidación para mediados de 2028. El banco central también pretende conectar ese año las transacciones tokenizadas con su propio dinero mediante un servicio de sincronización."
+        ],
+        [
+          "Project Athena y ampliación del sandbox",
+          "Por separado, el Tesoro de Su Majestad anunció Project Athena, que contempla ampliar el Digital Securities Sandbox hasta 2032. El Gobierno espera que las stablecoins estén disponibles para la liquidación dentro del sandbox en 2027 y tiene como objetivo el primer trimestre de ese año para su proyecto piloto de deuda pública digital. Se trata de hitos de política pública, no de una confirmación de que la infraestructura propuesta ya esté operativa."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Le Royaume-Uni fixe une feuille de route pour les titres tokenisés jusqu’en 2028",
+      "description": "Les régulateurs britanniques ont présenté 18 mesures pour les marchés de gros numériques, tandis que le Trésor a annoncé son intention de maintenir son dispositif d’expérimentation sur les titres jusqu’en 2032.",
+      "sections": [
+        [
+          "Des règles permanentes d’ici mi-2028",
+          "Les régulateurs financiers britanniques ont publié le 7 décembre un plan conjoint visant à développer le marché des titres représentés sur des registres numériques. La Banque d’Angleterre et la Financial Conduct Authority veulent établir des règles pérennes d’émission et de règlement d’ici le milieu de 2028. La banque centrale prévoit également de relier, cette même année, les transactions tokenisées à sa propre monnaie au moyen d’un service de synchronisation."
+        ],
+        [
+          "Project Athena et prolongation du bac à sable réglementaire",
+          "Par ailleurs, le Trésor britannique a annoncé Project Athena, qui prévoit de prolonger le Digital Securities Sandbox jusqu’en 2032. Le gouvernement s’attend à ce que les stablecoins puissent être utilisés pour le règlement dans le bac à sable réglementaire en 2027 et vise le premier trimestre de cette année-là pour son projet pilote de dette publique numérique. Il s’agit d’étapes de politique publique, et non d’une confirmation que l’infrastructure proposée est déjà opérationnelle."
+        ]
+      ]
+    },
+    "sourceSha256": "d3fa4b363c0fda36467ad11b370b07ecf29fb8505e145db2780af8c40462283c"
   }
 }
