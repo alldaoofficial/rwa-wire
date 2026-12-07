@@ -1,7 +1,7 @@
 {
   "title": "United Kingdom Sets Tokenized Securities Roadmap Through 2028",
-  "description": "United Kingdom Sets Tokenized Securities Roadmap Through 2028",
-  "why_it_matters": "",
+  "description": "British regulators outlined 18 measures for digital wholesale markets, while the Treasury announced plans to keep its securities testing framework running until 2032.",
+  "why_it_matters": "A predictable transition from experimentation to regulated infrastructure could help institutions plan technology investments without having to assume that temporary permissions will become permanent.",
   "pubDate": "2026-12-07",
   "category": "news",
   "tags": [
@@ -10,14 +10,19 @@
     "News Watch"
   ],
   "keyTakeaways": [
-    "United Kingdom Sets Tokenized Securities Roadmap Through 2028",
-    ""
+    "Permanent securities rules are targeted for mid-2028.",
+    "The Treasury plans a sandbox extension to 2032.",
+    "Stablecoin settlement is envisaged for 2027 within the sandbox."
   ],
-  "body": "United Kingdom Sets Tokenized Securities Roadmap Through 2028",
+  "body": "British financial regulators published a joint plan on December 7 to develop the market for securities represented on digital ledgers. The Bank of England and Financial Conduct Authority aim to establish lasting issuance and settlement rules by the middle of 2028. The central bank also intends to connect tokenized transactions to its own money through a synchronization service that year.\n\nSeparately, HM Treasury announced Project Athena, which envisages extending the Digital Securities Sandbox until 2032. The government expects stablecoins to become available for sandbox settlement in 2027 and is targeting the first quarter of that year for its digital government debt pilot. These are policy milestones rather than confirmation that the proposed infrastructure is already operational.",
   "sources": [
     {
-      "name": "BlockTelegraph",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQV0RwOTdoSnZ1dFJramtZV2dUbEltVUdCeUpYYms3TTNXR2RjdW9KX0d5cWk5bFEyZU9iZmtvZzIxQmFmc3VFNlF6cGZYSTdMejlTTGhaYlozekZKLVJJRVhvVDl4SUNMQlZWWldGZHIxbHFTVklYVlhR?oc=5"
+      "name": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation"
+    },
+    {
+      "name": "HM Treasury",
+      "url": "https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke"
     }
   ],
   "newsWatch": {
@@ -29,5 +34,59 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "verified",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-07T21:13:47.986Z",
+    "sources": [
+      {
+        "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+        "publishedAt": "2026-12-07",
+        "checkedAt": "2026-12-07T21:13:47.986Z",
+        "kind": "primary",
+        "access": "full-text"
+      },
+      {
+        "url": "https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke",
+        "publishedAt": "2026-12-07",
+        "checkedAt": "2026-12-07T21:13:47.986Z",
+        "kind": "primary",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "The joint regulatory roadmap contains eighteen initiatives.",
+        "sourceUrl": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+        "anchor": "joint roadmap of 18 initiatives"
+      },
+      {
+        "claim": "Regulators target permanent issuance and settlement rules by mid-2028.",
+        "sourceUrl": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+        "anchor": "tokenised securities by mid-2028"
+      },
+      {
+        "claim": "The central bank targets integration with central bank money in 2028.",
+        "sourceUrl": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+        "anchor": "central bank money in 2028"
+      },
+      {
+        "claim": "The Treasury plans to extend the sandbox through 2032.",
+        "sourceUrl": "https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke",
+        "anchor": "Digital Securities Sandbox to 2032"
+      },
+      {
+        "claim": "Stablecoins are planned for sandbox settlement from 2027.",
+        "sourceUrl": "https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke",
+        "anchor": "From 2027, stablecoins"
+      },
+      {
+        "claim": "The government targets first-quarter 2027 issuance for DIGIT.",
+        "sourceUrl": "https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke",
+        "anchor": "first quarter of 2027"
+      }
+    ]
   }
 }
