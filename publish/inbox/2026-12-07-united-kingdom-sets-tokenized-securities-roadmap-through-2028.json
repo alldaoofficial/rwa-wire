@@ -32,7 +32,7 @@
     "discoveredAt": "2026-12-07T18:37:17.673308+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
-    "contentStatus": "needs-source-enrichment",
+    "contentStatus": "source-reviewed",
     "discoveryMode": "watchlist-research"
   },
   "sourceReview": {
@@ -87,6 +87,7 @@
         "sourceUrl": "https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke",
         "anchor": "first quarter of 2027"
       }
-    ]
+    ],
+    "contentSha256": "e7547c51c04b09b87fa5232e87d910d47116d0809b5b2198ae240c4d070e97f5"
   }
 }
