@@ -29,5 +29,11 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "held",
+    "method": "source-enrichment-v1",
+    "reviewedAt": "2026-12-09T16:13:40.338Z",
+    "reason": "Original Memeburn article could not be located as readable full text in title search; no independently verified event or sufficient source evidence."
   }
 }
