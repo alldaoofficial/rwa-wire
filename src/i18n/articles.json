@@ -7851,5 +7851,64 @@
       ]
     },
     "sourceSha256": "d3fa4b363c0fda36467ad11b370b07ecf29fb8505e145db2780af8c40462283c"
+  },
+  "circle-says-uk-sandbox-permits-usdc-and-eurc-for-securities-settlement": {
+    "key": "circle-says-uk-sandbox-permits-usdc-and-eurc-for-securities-settlement",
+    "path": "/news/circle-says-uk-sandbox-permits-usdc-and-eurc-for-securities-settlement/",
+    "date": "2026-12-08",
+    "kind": "news",
+    "sources": [
+      [
+        "Circle",
+        "https://www.circle.com/blog/uk-regulators-allow-usdc-eurc-for-sandbox-settlement"
+      ],
+      [
+        "Financial Conduct Authority",
+        "https://www.fca.org.uk/publications/corporate-documents/tokenisation-roadmap-our-plan-wholesale-markets"
+      ]
+    ],
+    "de": {
+      "title": "Circle: Britische Sandbox erlaubt USDC und EURC für die Wertpapierabwicklung",
+      "description": "Nach Angaben des Emittenten hängen die Genehmigungen von den jeweiligen Vorschlägen der Teilnehmer ab, während britische Behörden für Anfang 2027 weitere Leitlinien zu Infrastruktur und Zahlungen planen.",
+      "sections": [
+        [
+          "Bedingte Zulassung für Sandbox-Teilnehmer",
+          "Circle teilte am 8. Dezember mit, dass die Bank of England und die Financial Conduct Authority Teilnehmern der britischen Digital Securities Sandbox erlaubt hätten, USDC und EURC zur Abwicklung zu verwenden, vorbehaltlich der Genehmigung des jeweiligen Anwendungsfalls. Die Ankündigung stellt weder eine allgemeine Marktzulassung dar noch bestätigt sie, dass bereits Transaktionen stattgefunden haben. Circle erklärte, bereit zu sein, die Teilnehmer bei der Festlegung vertraglicher Bedingungen und Rücknahmeprozesse zu unterstützen."
+        ],
+        [
+          "Weitere regulatorische Schritte für Anfang 2027",
+          "Die FCA veröffentlichte separat am 7. Dezember einen gemeinsamen Fahrplan für den Großhandelsmarkt. Seine 18 Maßnahmen betreffen Emission, Sicherheiten und Abwicklungsinfrastruktur. Für das erste Quartal 2027 erwartet die Behörde die Einführung eines Sandbox-Beschleunigers sowie die Veröffentlichung von Papieren zu tokenisierten Zahlungen und nicht nativen Token. Diese Schritte liefern einen Zeitplan, anhand dessen Marktteilnehmer den Übergang von kontrollierten Experimenten zu betrieblicher Infrastruktur beurteilen können."
+        ]
+      ]
+    },
+    "es": {
+      "title": "Circle afirma que el sandbox británico permite USDC y EURC para la liquidación de valores",
+      "description": "Según el emisor, los permisos dependen de las propuestas individuales de los participantes, mientras que las autoridades británicas prevén nuevas orientaciones sobre infraestructura y pagos para principios de 2027.",
+      "sections": [
+        [
+          "Permiso condicionado para los participantes del sandbox",
+          "Circle afirmó el 8 de diciembre que el Banco de Inglaterra y la Autoridad de Conducta Financiera habían permitido a los participantes del Digital Securities Sandbox británico liquidar operaciones con USDC y EURC, sujeto a la aprobación de cada caso de uso. El anuncio no establece una autorización general para el mercado ni confirma que ya se hayan realizado transacciones. Circle señaló que estaba preparada para ayudar a los participantes a establecer condiciones contractuales y procesos de reembolso."
+        ],
+        [
+          "Nuevos pasos regulatorios para principios de 2027",
+          "La FCA publicó por separado el 7 de diciembre una hoja de ruta conjunta para el mercado mayorista. Sus 18 medidas abordan la emisión, las garantías y la infraestructura de liquidación. Para el primer trimestre de 2027, el regulador prevé introducir un acelerador del sandbox y publicar documentos sobre pagos tokenizados y tokens no nativos. Estos pasos ofrecen un calendario con el que los participantes del mercado pueden evaluar la transición de la experimentación controlada a una infraestructura operativa."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Circle affirme que le bac à sable britannique autorise l’USDC et l’EURC pour le règlement de titres",
+      "description": "Selon l’émetteur, les autorisations dépendent des propositions individuelles des participants, tandis que les autorités britanniques prévoient de nouvelles orientations sur les infrastructures et les paiements pour le début de 2027.",
+      "sections": [
+        [
+          "Une autorisation conditionnelle pour les participants",
+          "Circle a déclaré le 8 décembre que la Banque d’Angleterre et la Financial Conduct Authority avaient autorisé les participants au Digital Securities Sandbox britannique à effectuer des règlements en USDC et en EURC, sous réserve de l’approbation de chaque cas d’usage. L’annonce ne constitue pas une autorisation générale du marché et ne confirme pas que des transactions ont déjà eu lieu. Circle s’est dite prête à aider les participants à définir les conditions contractuelles et les processus de remboursement."
+        ],
+        [
+          "De nouvelles étapes réglementaires pour le début de 2027",
+          "La FCA a publié séparément, le 7 décembre, une feuille de route commune pour le marché de gros. Ses 18 mesures portent sur l’émission, les garanties et les infrastructures de règlement. Pour le premier trimestre de 2027, le régulateur prévoit de lancer un accélérateur du bac à sable et de publier des documents sur les paiements tokenisés et les jetons non natifs. Ces étapes fournissent un calendrier permettant aux acteurs du marché d’évaluer le passage d’une expérimentation contrôlée à une infrastructure opérationnelle."
+        ]
+      ]
+    },
+    "sourceSha256": "bce7d3410ad946b616c76b11db56b844b7274394ab28332862aac90e86c0d256"
   }
 }
