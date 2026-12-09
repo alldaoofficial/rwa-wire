@@ -1,7 +1,7 @@
 {
-  "title": "UK Regulators Approve USDC and EURC for Tokenized Securities Settlement",
-  "description": "UK Regulators Approve USDC and EURC for Tokenized Securities Settlement",
-  "why_it_matters": "",
+  "title": "Circle says UK sandbox permits USDC and EURC for securities settlement",
+  "description": "The issuer says permissions depend on individual participant proposals, while British authorities plan further infrastructure and payments guidance for early 2027.",
+  "why_it_matters": "The cash side of a securities transaction is a critical design constraint: settlement instruments must work with asset ledgers without introducing unacceptable liquidity or redemption risks.",
   "pubDate": "2026-12-08",
   "category": "news",
   "tags": [
@@ -10,14 +10,19 @@
     "News Watch"
   ],
   "keyTakeaways": [
-    "UK Regulators Approve USDC and EURC for Tokenized Securities Settlement",
-    ""
+    "Circle reports conditional permission for both stablecoins, not blanket authorization.",
+    "Contractual and redemption arrangements remain implementation tasks.",
+    "The FCA targets further sandbox and payments milestones in early 2027."
   ],
-  "body": "UK Regulators Approve USDC and EURC for Tokenized Securities Settlement",
+  "body": "Circle said on December 8 that the Bank of England and Financial Conduct Authority had permitted participants in Britain's Digital Securities Sandbox to settle using USDC and EURC, subject to individual use-case approval. The announcement does not establish a general market authorization or confirm that transactions have already occurred. Circle said it was prepared to help participants establish contractual terms and redemption processes.\n\nThe FCA separately published a joint wholesale-market roadmap on December 7. Its 18 measures address issuance, collateral and settlement infrastructure. For the first quarter of 2027, the regulator expects to introduce a sandbox accelerator and release papers addressing tokenized payments and non-native tokens. These steps provide a timetable against which market participants can assess the transition from controlled experimentation to operational infrastructure.",
   "sources": [
     {
-      "name": "Coin Edition",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZHZGNDBlSmVLYjNXeFMtVGtaWTV5dXZPd3BsMXdHQzlkUVROQjduWmI2Y25hSmNQRHRMVmlaVlBGdnFkOVZaRVgxX1JhU09MNGF6eUp2QkhzbEhNVUZvcU5zbUF3STFZaGJnMDNXSlB3VXBaLU44NHRJTll2RmpfZ19qNE45QmE5RDlSSXhRUGZ6dVkyRVdOZU9TSFV1UjdjNUlncA?oc=5"
+      "name": "Circle",
+      "url": "https://www.circle.com/blog/uk-regulators-allow-usdc-eurc-for-sandbox-settlement"
+    },
+    {
+      "name": "Financial Conduct Authority",
+      "url": "https://www.fca.org.uk/publications/corporate-documents/tokenisation-roadmap-our-plan-wholesale-markets"
     }
   ],
   "newsWatch": {
@@ -31,9 +36,52 @@
     "discoveryMode": "watchlist-research"
   },
   "sourceReview": {
-    "status": "held",
+    "status": "verified",
     "method": "source-enrichment-v1",
-    "reviewedAt": "2026-12-08T21:14:42Z",
-    "reason": "Available official UK roadmap does not establish the claimed specific approval of USDC and EURC; direct original report and supporting regulatory decision not verified."
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-09T06:16:34.078Z",
+    "sources": [
+      {
+        "url": "https://www.circle.com/blog/uk-regulators-allow-usdc-eurc-for-sandbox-settlement",
+        "publishedAt": "2026-12-08",
+        "checkedAt": "2026-12-09T06:16:34.078Z",
+        "kind": "primary",
+        "access": "full-text"
+      },
+      {
+        "url": "https://www.fca.org.uk/publications/corporate-documents/tokenisation-roadmap-our-plan-wholesale-markets",
+        "publishedAt": "2026-12-07",
+        "checkedAt": "2026-12-09T06:16:34.078Z",
+        "kind": "primary",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "Circle reports that sandbox participants may settle with USDC and EURC.",
+        "sourceUrl": "https://www.circle.com/blog/uk-regulators-allow-usdc-eurc-for-sandbox-settlement",
+        "anchor": "USDC and EURC as settlement assets"
+      },
+      {
+        "claim": "Permission depends on the specific use case proposed by participants.",
+        "sourceUrl": "https://www.circle.com/blog/uk-regulators-allow-usdc-eurc-for-sandbox-settlement",
+        "anchor": "case-by-case basis"
+      },
+      {
+        "claim": "Circle expects to assist participants with contractual and redemption arrangements.",
+        "sourceUrl": "https://www.circle.com/blog/uk-regulators-allow-usdc-eurc-for-sandbox-settlement",
+        "anchor": "contractual and redemption arrangements"
+      },
+      {
+        "claim": "The joint regulatory roadmap contains eighteen initiatives for wholesale markets.",
+        "sourceUrl": "https://www.fca.org.uk/publications/corporate-documents/tokenisation-roadmap-our-plan-wholesale-markets",
+        "anchor": "18 initiatives"
+      },
+      {
+        "claim": "The FCA plans to launch a sandbox accelerator in the first quarter of 2027.",
+        "sourceUrl": "https://www.fca.org.uk/publications/corporate-documents/tokenisation-roadmap-our-plan-wholesale-markets",
+        "anchor": "DSS live accelerator in Q1 2027"
+      }
+    ]
   }
 }
