@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-08-circle-says-uk-sandbox-permits-usdc-and-eurc",
+  "title": "Circle says UK sandbox permits USDC and EURC for securities settlement",
+  "category": "NEWS",
+  "why_it_matters": "The cash side of a securities transaction is a critical design constraint: settlement instruments must work with asset ledgers without introducing unacceptable liquidity or redemption risks.",
+  "article_url": "https://therwawire.com/news/circle-says-uk-sandbox-permits-usdc-and-eurc-for-securities-settlement/",
+  "image_url": "https://therwawire.com/images/news/circle-says-uk-sandbox-permits-usdc-and-eurc-for-securities-settlement.svg",
+  "caption": "RWA WIRE // NEWS\n\nCircle says UK sandbox permits USDC and EURC for securities settlement\n\nThe issuer says permissions depend on individual participant proposals, while British authorities plan further infrastructure and payments guidance for early 2027.\n\nFull analysis →\nhttps://therwawire.com/news/circle-says-uk-sandbox-permits-usdc-and-eurc-for-securities-settlement/",
+  "distribution": {
+    "telegram": "RWA WIRE // NEWS\n\nCircle says UK sandbox permits USDC and EURC for securities settlement\n\nThe issuer says permissions depend on individual participant proposals, while British authorities plan further infrastructure and payments guidance for early 2027.\n\nFull analysis →\nhttps://therwawire.com/news/circle-says-uk-sandbox-permits-usdc-and-eurc-for-securities-settlement/",
+    "x": "Circle says UK sandbox permits USDC and EURC for securities settlement\n\nThe issuer says permissions depend on individual participant proposals, while British authorities plan further infrastructure and payments guidance for early 2027.\n\nhttps://therwawire.com/news/circle-says-uk-sandbox-permits-usdc-and-eurc-for-securities-settlement/",
+    "breaking": "RWA WIRE // NEWS\n\nCircle says UK sandbox permits USDC and EURC for securities settlement\n\nhttps://therwawire.com/news/circle-says-uk-sandbox-permits-usdc-and-eurc-for-securities-settlement/",
+    "summary": "The issuer says permissions depend on individual participant proposals, while British authorities plan further infrastructure and payments guidance for early 2027."
+  },
+  "sources": [
+    {
+      "name": "Circle",
+      "url": "https://www.circle.com/blog/uk-regulators-allow-usdc-eurc-for-sandbox-settlement"
+    },
+    {
+      "name": "Financial Conduct Authority",
+      "url": "https://www.fca.org.uk/publications/corporate-documents/tokenisation-roadmap-our-plan-wholesale-markets"
+    }
+  ]
+}
