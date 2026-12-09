@@ -29,5 +29,11 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "held",
+    "method": "source-enrichment-v1",
+    "reviewedAt": "2026-12-09T22:17:38.230Z",
+    "reason": "Pintu's original listing announcement (https://pintu.co.id/blog/pintu-listing-aset-tokenized-baru-27-november-2026) dates to November 27, not December 9. No distinct new event established; do not present secondary coverage as a new launch."
   }
 }
