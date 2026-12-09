@@ -7910,5 +7910,76 @@
       ]
     },
     "sourceSha256": "bce7d3410ad946b616c76b11db56b844b7274394ab28332862aac90e86c0d256"
+  },
+  "cboe-joins-tokenization-race-with-ondo-eyes-us-trading-venue": {
+    "key": "cboe-joins-tokenization-race-with-ondo-eyes-us-trading-venue",
+    "path": "/news/cboe-joins-tokenization-race-with-ondo-eyes-us-trading-venue/",
+    "date": "2026-12-09",
+    "kind": "news",
+    "sources": [
+      [
+        "Cboe Global Markets",
+        "https://ir.cboe.com/news/news-details/2026/Cboe-and-Ondo-Finance-to-Explore-Expanding-Global-Access-to-Tokenized-Securities/default.aspx"
+      ],
+      [
+        "Ondo Finance",
+        "https://ondo.finance/blog/ondo-finance-and-cboe-global-markets-collaborate"
+      ]
+    ],
+    "de": {
+      "title": "Cboe steigt mit Ondo in das Tokenisierungsrennen ein und prüft US-Handelsplatz",
+      "description": "Der Börsenbetreiber und Ondo unterzeichneten eine Absichtserklärung zur Wertpapierdistribution im Ausland, zu einem möglichen inländischen Handelsplatz und zu lizenzierten Marktdaten.",
+      "sections": [
+        [
+          "Explorativer Rahmen statt Marktstart",
+          "Cboe Global Markets und Ondo Finance gaben am 9. Dezember 2026 eine Absichtserklärung bekannt. Die Vereinbarung schafft einen Rahmen für Forschung und Zusammenarbeit und keinen bereits operativen Marktplatz."
+        ],
+        [
+          "ETFs, US-Handelsplatz und weitere Arbeitsfelder",
+          "Ondo nennt börsengehandelte Fonds, die bei Cboe gelistet sind, als ersten Schwerpunkt. Gemeinsam mit den Fondsemittenten wollen die Partner eine Distribution über Ondo Stocks an berechtigte Anleger außerhalb der USA untersuchen. Außerdem planen sie, einen inländischen Handelsplatz für blockchainbasierte Aktien zu prüfen. Cboe nennt mögliche Lizenzierungen von Indizes und Daten sowie ein derivatbasiertes Risikomanagement als weitere Arbeitsfelder."
+        ],
+        [
+          "Umsetzung bleibt von Verträgen und Genehmigungen abhängig",
+          "Nach Angaben des Börsenbetreibers würde eine Umsetzung weitere vertragliche Vereinbarungen, die einschlägigen regulatorischen Genehmigungen und die Einhaltung seiner eigenen Zulassungskriterien erfordern. Die Ankündigung nennt daher weder einen Starttermin noch bestätigt sie eine Zulassung für einen neuen US-Handelsplatz."
+        ]
+      ]
+    },
+    "es": {
+      "title": "Cboe entra con Ondo en la carrera de la tokenización y estudia un mercado en EE. UU.",
+      "description": "El operador bursátil y Ondo firmaron un memorando exploratorio sobre la distribución internacional de valores, un posible mercado nacional y datos de mercado bajo licencia.",
+      "sections": [
+        [
+          "Un marco exploratorio, no el lanzamiento de un mercado",
+          "Cboe Global Markets y Ondo Finance anunciaron un memorando de entendimiento el 9 de diciembre de 2026. El acuerdo establece un marco de investigación y colaboración, no un mercado operativo."
+        ],
+        [
+          "ETF, mercado estadounidense y otras líneas de trabajo",
+          "Ondo identifica como primer objetivo los fondos cotizados que están listados en Cboe. Los socios pretenden estudiar, junto con los emisores de los fondos, su distribución a través de Ondo Stocks entre inversores admisibles de fuera de Estados Unidos. También prevén evaluar un mercado nacional para acciones basadas en blockchain. El anuncio de Cboe señala como líneas de trabajo adicionales posibles licencias de índices y datos, así como la gestión de riesgos mediante derivados."
+        ],
+        [
+          "La ejecución depende de contratos y autorizaciones",
+          "El operador bursátil afirma que la ejecución requeriría nuevos acuerdos contractuales, los permisos regulatorios pertinentes y el cumplimiento de sus propios criterios de admisión. Por tanto, el anuncio no fija una fecha de lanzamiento ni confirma la autorización de un nuevo mercado estadounidense."
+        ]
+      ]
+    },
+    "fr": {
+      "title": "Cboe se lance avec Ondo dans la course à la tokenisation et étudie une plateforme américaine",
+      "description": "L’opérateur boursier et Ondo ont signé un protocole exploratoire portant sur la distribution internationale de titres, une éventuelle plateforme nationale et des données de marché sous licence.",
+      "sections": [
+        [
+          "Un cadre exploratoire, pas le lancement d’un marché",
+          "Cboe Global Markets et Ondo Finance ont annoncé un protocole d’accord le 9 décembre 2026. L’accord établit un cadre de recherche et de collaboration, et non une plateforme déjà opérationnelle."
+        ],
+        [
+          "ETF, plateforme américaine et autres axes de travail",
+          "Ondo présente les fonds négociés en bourse cotés sur Cboe comme le premier axe de travail. Avec les émetteurs de fonds, les partenaires entendent étudier leur distribution via Ondo Stocks auprès d’investisseurs non américains admissibles. Ils prévoient également d’évaluer une plateforme nationale pour des actions fondées sur la blockchain. L’annonce de Cboe cite comme autres axes potentiels l’octroi de licences sur les indices et les données ainsi que la gestion des risques au moyen de produits dérivés."
+        ],
+        [
+          "La mise en œuvre dépend de contrats et d’autorisations",
+          "Selon l’opérateur boursier, la mise en œuvre nécessiterait des accords contractuels supplémentaires, les autorisations réglementaires pertinentes et le respect de ses propres critères d’admission. L’annonce ne fixe donc aucune date de lancement et ne confirme pas l’autorisation d’une nouvelle plateforme américaine."
+        ]
+      ]
+    },
+    "sourceSha256": "c4d07e2934ac498df8c933275231aa80df226dc23345e8a2a0503c7aaac4232a"
   }
 }
