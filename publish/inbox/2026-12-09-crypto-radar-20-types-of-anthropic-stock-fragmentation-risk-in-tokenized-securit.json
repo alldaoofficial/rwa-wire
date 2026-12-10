@@ -29,5 +29,12 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "high-trust-headline"
+  },
+  "sourceReview": {
+    "status": "held",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-10T01:18:47.791Z",
+    "reason": "Google News redirect inaccessible; Korean publisher searches did not locate the original full article. Older IPO and tokenization releases do not substantiate the specific 20-product fragmentation claim; no two independent full-text reports established it."
   }
 }
