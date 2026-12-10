@@ -23,15 +23,15 @@
     "CBMi4wFBVV95cUxPQ3VVSWJtUmNqZ2I2c05rTFVodUVQY3B1V1FXR0ZYcjZvY1h1cWpqeEJ4OFFCeFhMc1lKMEwwUGFMWlFHcFNHMFpXN2U1WXZUVmRnRDk5RF9Hako5WG5Cd0VRZThMQjRPVWVQT1hzbVoxMy0yeFhPTHNweDNZTkRJWG4yVG5DVFR6UWVQTlBxb01HX2dJUmdTQmZmMzZGNy1HdE4xOUdKNURnak5TVTBVaW42ODdEczJIN2hwUVVyb2pxTnBoQVpwd3ZQTTU3RXhralR5OEZOVW0zTjJWWDRxZDlibw",
     "CBMipgFBVV95cUxOX3EtT0Z0WEljXy1BLWpiOGlXN3VYZjBIN0FFcDcyUFdpSVl3ZzVKNE9lRVBJOUR4R1JhV2diZWxfdmlKc29VU2xFUTBCMWJMNVIzZm5uV3djVUlRSnlLSjY4a2RCWUh2ay15YW5DclV2RVoxWHQxd0xyS1BQS1BIbHIyVzFqeEZuNG5WdHhGSjctY0F2YTU0eE9hYnd1VlVwaEV6UVJB"
   ],
-  "lastRun": "2026-12-09T17:03:45.165574+00:00",
+  "lastRun": "2026-12-10T06:59:27.752332+00:00",
   "lastDiagnostics": {
     "rawItems": 163,
-    "uniqueItems": 112,
-    "qualified": 1,
-    "blocked": 8,
-    "untrusted": 46,
-    "lowSignal": 57
+    "uniqueItems": 110,
+    "qualified": 0,
+    "blocked": 3,
+    "untrusted": 48,
+    "lowSignal": 59
   },
-  "lastResult": "candidate",
+  "lastResult": "no-qualified-story",
   "lastCandidate": "publish/inbox/2026-12-09-spot-bitcoin-etfs-scoop-up-418-million-in-biggest-daily-inflow-in-over-a-month.json"
 }
