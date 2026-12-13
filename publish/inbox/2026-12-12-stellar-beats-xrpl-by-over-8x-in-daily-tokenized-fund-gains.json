@@ -29,5 +29,12 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "held",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-13T17:13:32Z",
+    "reason": "Coindoo full text was read, but the December 12 historical Token Terminal figures are attributed to a social-media chart; no eligible primary dataset or independent full-text corroboration was established."
   }
 }
