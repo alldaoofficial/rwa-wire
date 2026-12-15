@@ -29,5 +29,11 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "rejected",
+    "method": "source-enrichment-v1",
+    "reviewedAt": "2026-12-15T14:12:00.186Z",
+    "reason": "Promotional conference announcement distributed via Chainwire on 2026-12-15, including ticket prices and sales link; no substantive new tokenization deployment. https://chainwire.org/2026/12/15/natwest-j-p-morgan-and-franklin-templeton-among-speakers-at-the-programmable-economy-stg-3s-rwa-and-agentic-finance-summit-in-london/"
   }
 }
