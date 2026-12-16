@@ -1,0 +1,126 @@
+{
+  "version": "2.1",
+  "generatedAt": "2026-12-16T04:12:12Z",
+  "status": "dry_run",
+  "source": "CoinGecko",
+  "sourceFetchedAt": "2026-12-16T04:12:12.421963Z",
+  "assetCount": 10,
+  "basket": {
+    "average24h": 0.8438323674392793,
+    "median24h": 2.858303469547028,
+    "up": 8,
+    "down": 2,
+    "flat": 0,
+    "spreadPctPoints": 41.07680663537564
+  },
+  "leader": {
+    "id": "zebec-protocol",
+    "symbol": "ZBCN",
+    "name": "Zebec",
+    "price": 0.00151152,
+    "change24h": 17.846541969436412,
+    "volume24h": 10439583.722749537
+  },
+  "weakest": {
+    "id": "goldfinch",
+    "symbol": "GFI",
+    "name": "Goldfinch",
+    "price": 0.00780104,
+    "change24h": -23.230264665939227,
+    "volume24h": 71635.07010504363
+  },
+  "highestVolume": {
+    "id": "chainlink",
+    "symbol": "LINK",
+    "name": "Chainlink",
+    "price": 7.04,
+    "change24h": 3.4097751457413623,
+    "volume24h": 208460468.77222645
+  },
+  "marketRead": "Breadth is strong with 8/10 tracked assets positive. ZBCN is the standout move at +17.8%. Dispersion is elevated: 41.1 percentage points separate the strongest and weakest tracked assets.",
+  "xMarketRead": "Broad strength: 8/10 tracked assets are green. ZBCN leads at +17.8%.",
+  "assets": [
+    {
+      "id": "zebec-protocol",
+      "symbol": "ZBCN",
+      "name": "Zebec",
+      "price": 0.00151152,
+      "change24h": 17.846541969436412,
+      "volume24h": 10439583.722749537
+    },
+    {
+      "id": "polymesh",
+      "symbol": "POLYX",
+      "name": "Polymesh",
+      "price": 0.02235914,
+      "change24h": 9.732449792118535,
+      "volume24h": 1432793.1132694345
+    },
+    {
+      "id": "centrifuge",
+      "symbol": "CFG",
+      "name": "Centrifuge",
+      "price": 0.053562,
+      "change24h": 8.686644026617792,
+      "volume24h": 3243508.4009047183
+    },
+    {
+      "id": "clearpool",
+      "symbol": "CPOOL",
+      "name": "Clearpool",
+      "price": 0.01647061,
+      "change24h": 4.872269270494528,
+      "volume24h": 146640.94841442956
+    },
+    {
+      "id": "chainlink",
+      "symbol": "LINK",
+      "name": "Chainlink",
+      "price": 7.04,
+      "change24h": 3.4097751457413623,
+      "volume24h": 208460468.77222645
+    },
+    {
+      "id": "maple-finance",
+      "symbol": "SYRUP",
+      "name": "Maple",
+      "price": 0.064472,
+      "change24h": 2.3068317933526936,
+      "volume24h": 5078265.551455787
+    },
+    {
+      "id": "plume",
+      "symbol": "PLUME",
+      "name": "Plume",
+      "price": 0.0079963,
+      "change24h": 1.864575070903475,
+      "volume24h": 12001934.793587936
+    },
+    {
+      "id": "ondo-finance",
+      "symbol": "ONDO",
+      "name": "Ondo",
+      "price": 0.202313,
+      "change24h": 0.9800009077301886,
+      "volume24h": 62634679.309459634
+    },
+    {
+      "id": "mantra-dao",
+      "symbol": "OM",
+      "name": "MANTRA",
+      "price": 0.00133002,
+      "change24h": -18.030499636062967,
+      "volume24h": 13917336.246056342
+    },
+    {
+      "id": "goldfinch",
+      "symbol": "GFI",
+      "name": "Goldfinch",
+      "price": 0.00780104,
+      "change24h": -23.230264665939227,
+      "volume24h": 71635.07010504363
+    }
+  ],
+  "telegram": "RWA WIRE // MARKET PULSE\n\nTracked RWA tokens are broadly higher over 24h.\nBreadth: 8 up / 2 down\nBasket: avg +0.8% · median +2.9%\n\nTop movers\n▲ ZBCN +17.8% · $0.0015\n▲ POLYX +9.7% · $0.0224\n▲ CFG +8.7% · $0.0536\n\nWeakest movers\n▲ ONDO +1.0% · $0.2023\n▼ OM -18.0% · $0.0013\n▼ GFI -23.2% · $0.0078\n\nMARKET READ\nBreadth is strong with 8/10 tracked assets positive. ZBCN is the standout move at +17.8%. Dispersion is elevated: 41.1 percentage points separate the strongest and weakest tracked assets.\n\nData: CoinGecko · 24h change",
+  "x": "RWA WIRE // MARKET PULSE\n\nRWA basket: +0.8% avg · 8/10 green\nZBCN +17.8% | POLYX +9.7% | CFG +8.7%\n\nBroad strength: 8/10 tracked assets are green. ZBCN leads at +17.8%.\n\nData: CoinGecko"
+}
