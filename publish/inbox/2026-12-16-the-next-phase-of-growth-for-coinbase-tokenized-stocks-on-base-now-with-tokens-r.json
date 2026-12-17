@@ -1,7 +1,7 @@
 {
-  "title": "The Next Phase of Growth for Coinbase Tokenized Stocks on Base Now with Tokens Referencing BlackRock iShares ETFs",
-  "description": "The Next Phase of Growth for Coinbase Tokenized Stocks on Base Now with Tokens Referencing BlackRock iShares ETFs",
-  "why_it_matters": "",
+  "title": "Coinbase adds 11 iShares-linked tokens on Base",
+  "description": "The December 16 expansion introduces fund-linked instruments backed by ETF holdings, extending the exchange's blockchain securities offering beyond individual companies.",
+  "why_it_matters": "The structure creates an alternative distribution channel for portfolio exposure, but investors must distinguish the issuer's instrument from direct fund ownership.",
   "pubDate": "2026-12-16",
   "category": "news",
   "tags": [
@@ -10,14 +10,15 @@
     "News Watch"
   ],
   "keyTakeaways": [
-    "The Next Phase of Growth for Coinbase Tokenized Stocks on Base Now with Tokens Referencing BlackRock iShares ETFs",
-    ""
+    "The expansion covers eleven fund-linked instruments.",
+    "The instruments are distinct from direct ETF ownership.",
+    "Access depends on jurisdictional eligibility."
   ],
-  "body": "The Next Phase of Growth for Coinbase Tokenized Stocks on Base Now with Tokens Referencing BlackRock iShares ETFs",
+  "body": "Coinbase announced an expansion of its blockchain-based securities lineup on December 16, introducing eleven instruments linked to BlackRock iShares funds on Base. The company says the additions cover exposures including overseas equities and US government debt.\n\nThe legal distinction is important: buyers acquire a Coinbase-issued instrument rather than a direct interest in the referenced fund. The backing assets are maintained through a regulated custody arrangement. Eligible users can transact outside conventional exchange sessions using blockchain applications.\n\nCoinbase reported cumulative decentralized trading turnover exceeding $11 billion for its existing stock-token business since its August debut. That figure describes the broader offering, not trading in the newly introduced instruments. The announcement does not establish how much liquidity the new listings will attract.",
   "sources": [
     {
       "name": "Coinbase",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU1pCcE52dHJBQld3SWxjeG1WSmFOb2lwVmw5b0EtdEVsU1d3c0lBbDE4VHF6TU1aMVRZZVFyanlGZXRtZnBqMXh2Nm9TLWtmbENrSFJDajZkMUw2VXpNdDU0UC1QaEVHNmpUeUM5WHRvbDhHSzBWbU9LcWVjZ0FqcnI2T1RlZ0czcnlZRTJaUFhUejNpY05R?oc=5"
+      "url": "https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base"
     }
   ],
   "newsWatch": {
@@ -29,5 +30,47 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "high-trust-headline"
+  },
+  "sourceReview": {
+    "status": "verified",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-17T01:18:22.683Z",
+    "sources": [
+      {
+        "url": "https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base",
+        "publishedAt": "2026-12-16",
+        "checkedAt": "2026-12-17T01:18:22.683Z",
+        "kind": "primary",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "Coinbase introduced eleven fund-linked instruments on Base.",
+        "sourceUrl": "https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base",
+        "anchor": "11 iShares ETFs on Base"
+      },
+      {
+        "claim": "Backing shares are held through regulated custody.",
+        "sourceUrl": "https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base",
+        "anchor": "with a regulated custodian"
+      },
+      {
+        "claim": "The instruments are not direct iShares fund shares.",
+        "sourceUrl": "https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base",
+        "anchor": "separate products"
+      },
+      {
+        "claim": "The existing offering exceeded eleven billion dollars in cumulative turnover.",
+        "sourceUrl": "https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base",
+        "anchor": "$11 billion in cumulative trading volume"
+      },
+      {
+        "claim": "Access is restricted according to investor jurisdiction.",
+        "sourceUrl": "https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base",
+        "anchor": "only available in eligible jurisdictions"
+      }
+    ]
   }
 }
