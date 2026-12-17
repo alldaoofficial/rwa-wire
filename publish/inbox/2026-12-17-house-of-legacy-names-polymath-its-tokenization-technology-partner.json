@@ -1,7 +1,7 @@
 {
   "title": "House of Legacy Names Polymath Its Tokenization Technology Partner",
-  "description": "House of Legacy Names Polymath Its Tokenization Technology Partner",
-  "why_it_matters": "",
+  "description": "The family office adviser plans client introductions in 2027, but its prospective projects have not yet resulted in binding transaction agreements.",
+  "why_it_matters": "For private-market tokenization, the distinction between an advisory distribution channel and actual issuance is crucial when assessing adoption and commercial traction.",
   "pubDate": "2026-12-17",
   "category": "news",
   "tags": [
@@ -10,14 +10,15 @@
     "News Watch"
   ],
   "keyTakeaways": [
-    "House of Legacy Names Polymath Its Tokenization Technology Partner",
-    ""
+    "Client introductions are expected in 2027.",
+    "The asset estimate is not issued token value.",
+    "Polymath will not provide financing."
   ],
-  "body": "House of Legacy Names Polymath Its Tokenization Technology Partner",
+  "body": "TruGolf announced on December 17 that its subsidiary Polymath had been selected by House of Legacy as a technology partner. The advisory firm expects to start introducing clients to the platform in 2027.\n\nHouse of Legacy estimates that 49 potential transactions identified as of December 1 involve assets worth roughly $2 billion. TruGolf has not independently validated that estimate. None of the individual projects has a definitive contract, and the figure does not represent completed issuance or expected sales.\n\nPolymath's remit excludes financing. The arrangement therefore establishes a potential route to customers rather than evidence of capital raised or assets already moved onto a blockchain. Actual signed engagements remain the relevant milestone.",
   "sources": [
     {
-      "name": "Fidelity Investments",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZDVYUlVzMzR5ellHenBCcjNaWGt6MnNVVlItVWl1RlVkTkdSRUNjdFpwX3JCTWJOZkdtOVhSLWRqd0pPM25LbWxRQ3F3MURCTGt0NC1SYzhNUnhyLXdhN21VM3hJWjEzTnBwRGh1NHRUMk1oR1kydzlIcmVFTHB6V2VnSENwenluYW14Vlp3?oc=5"
+      "name": "TruGolf Holdings via PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/house-of-legacy-names-polymath-its-tokenization-technology-partner-302970682.html"
     }
   ],
   "newsWatch": {
@@ -29,5 +30,47 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "high-trust-headline"
+  },
+  "sourceReview": {
+    "status": "verified",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-17T17:19:52.334Z",
+    "sources": [
+      {
+        "url": "https://www.prnewswire.com/news-releases/house-of-legacy-names-polymath-its-tokenization-technology-partner-302970682.html",
+        "publishedAt": "2026-12-17",
+        "checkedAt": "2026-12-17T17:19:52.334Z",
+        "kind": "primary",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "TruGolf announced the partnership on December 17.",
+        "anchor": "Dec 17, 2026",
+        "sourceUrl": "https://www.prnewswire.com/news-releases/house-of-legacy-names-polymath-its-tokenization-technology-partner-302970682.html"
+      },
+      {
+        "claim": "Client introductions are expected to begin in 2027.",
+        "anchor": "Beginning in 2027",
+        "sourceUrl": "https://www.prnewswire.com/news-releases/house-of-legacy-names-polymath-its-tokenization-technology-partner-302970682.html"
+      },
+      {
+        "claim": "The advisory firm identified 49 potential transactions.",
+        "anchor": "49 prospective transactions",
+        "sourceUrl": "https://www.prnewswire.com/news-releases/house-of-legacy-names-polymath-its-tokenization-technology-partner-302970682.html"
+      },
+      {
+        "claim": "No individual transaction has a definitive contract.",
+        "anchor": "No definitive agreement has been signed",
+        "sourceUrl": "https://www.prnewswire.com/news-releases/house-of-legacy-names-polymath-its-tokenization-technology-partner-302970682.html"
+      },
+      {
+        "claim": "Polymath will not provide or arrange financing.",
+        "anchor": "solely as a technology provider",
+        "sourceUrl": "https://www.prnewswire.com/news-releases/house-of-legacy-names-polymath-its-tokenization-technology-partner-302970682.html"
+      }
+    ]
   }
 }
