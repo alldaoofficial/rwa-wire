@@ -1,7 +1,7 @@
 {
-  "title": "Shinhan Asset Management Joins DTCC Digital Asset Working Group, to Join Tokenization Talks",
-  "description": "Shinhan Asset Management Joins DTCC Digital Asset Working Group, to Join Tokenization Talks",
-  "why_it_matters": "",
+  "title": "Shinhan Asset Management Joins DTCC Tokenization Working Group",
+  "description": "The Korean manager announced its participation on December 17, joining an industry forum with over 100 companies without committing to a service integration.",
+  "why_it_matters": "Cross-border securities infrastructure requires coordination between domestic institutions and international market operators. Korean asset managers now have a channel to contribute to that discussion.",
   "pubDate": "2026-12-17",
   "category": "news",
   "tags": [
@@ -10,14 +10,19 @@
     "News Watch"
   ],
   "keyTakeaways": [
-    "Shinhan Asset Management Joins DTCC Digital Asset Working Group, to Join Tokenization Talks",
-    ""
+    "Shinhan announced its participation on December 17.",
+    "The industry forum has more than 100 participating companies.",
+    "Membership does not constitute a tokenization service integration."
   ],
-  "body": "Shinhan Asset Management Joins DTCC Digital Asset Working Group, to Join Tokenization Talks",
+  "body": "Shinhan Asset Management announced on December 17 that it would participate in a digital asset industry forum convened by DTCC, according to separate reports by Yonhap and Seoul Economic Daily. The manager said it was the first financial company headquartered in South Korea to participate in the group.\n\nThe forum brings together more than 100 businesses to exchange views on tokenization and digital market infrastructure. Shinhan intends to contribute the perspective of Korean asset managers. The announcement concerns participation in industry discussions rather than a connection to DTCC's tokenization service, Yonhap reported. The distinction matters for readers assessing institutional adoption: membership alone does not establish that assets have been issued or transferred through the platform.",
   "sources": [
     {
-      "name": "bloomingbit",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SbjdmRXMtNE5FSE0wZFpvRXFmRFBSQ0hUMEdzZGJQSHBUbmc0NWlQeEpJc2RjcWluc3A2YjZJakVlNjM3N3hKNkVzUkMyaHNreDV1dA?oc=5"
+      "name": "Yonhap",
+      "url": "https://www.yna.co.kr/view/AKR20261217037200008"
+    },
+    {
+      "name": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/market/2026/12/17/shinhan-asset-management-joins-dtcc-digital-asset-working"
     }
   ],
   "newsWatch": {
@@ -29,5 +34,55 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "verified",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-17T11:15:20.178Z",
+    "independentReporting": true,
+    "sources": [
+      {
+        "url": "https://www.yna.co.kr/view/AKR20261217037200008",
+        "publishedAt": "2026-12-17",
+        "checkedAt": "2026-12-17T11:15:20.178Z",
+        "kind": "news",
+        "access": "full-text"
+      },
+      {
+        "url": "https://en.sedaily.com/market/2026/12/17/shinhan-asset-management-joins-dtcc-digital-asset-working",
+        "publishedAt": "2026-12-17",
+        "checkedAt": "2026-12-17T11:15:20.178Z",
+        "kind": "news",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "Shinhan announced participation in the working group on December 17.",
+        "sourceUrl": "https://en.sedaily.com/market/2026/12/17/shinhan-asset-management-joins-dtcc-digital-asset-working",
+        "anchor": "said on Dec. 17"
+      },
+      {
+        "claim": "Shinhan says it is the first Korea-headquartered financial company to participate.",
+        "sourceUrl": "https://www.yna.co.kr/view/AKR20261217037200008",
+        "anchor": "이번이 처음이라고 회사는 전했다"
+      },
+      {
+        "claim": "The industry forum includes more than 100 companies.",
+        "sourceUrl": "https://en.sedaily.com/market/2026/12/17/shinhan-asset-management-joins-dtcc-digital-asset-working",
+        "anchor": "more than 100 companies"
+      },
+      {
+        "claim": "Shinhan plans to contribute Korean asset managers' perspectives.",
+        "sourceUrl": "https://www.yna.co.kr/view/AKR20261217037200008",
+        "anchor": "한국 자산운용사의 관점을 공유하고"
+      },
+      {
+        "claim": "Participation is separate from using or integrating DTCC's tokenization service.",
+        "sourceUrl": "https://www.yna.co.kr/view/AKR20261217037200008",
+        "anchor": "서비스 이용·연동과는 별개라고"
+      }
+    ]
   }
 }
