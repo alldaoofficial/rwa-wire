@@ -31,9 +31,9 @@
     "discoveryMode": "watchlist-research"
   },
   "sourceReview": {
-    "status": "held",
+    "status": "rejected",
     "method": "source-enrichment-v1",
-    "reviewedAt": "2026-12-17T10:11:20.825Z",
-    "reason": "Organizer award announcement found on EIN Presswire; independent editorial relevance and sufficient full-text evidence not established. Retry after six hours."
+    "reviewedAt": "2026-12-17T18:11:36.356Z",
+    "reason": "Organizer promotional awards release includes winner showcases, networking and sponsorship inquiries; republications are syndicated press releases, not independent evidence of a new market or infrastructure development."
   }
 }
