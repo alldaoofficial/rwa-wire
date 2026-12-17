@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-16-securitize-is-bringing-three-tokenized-credi",
+  "title": "Securitize Is Bringing Three Tokenized Credit Funds to the Injective Blockchain",
+  "category": "NEWS",
+  "why_it_matters": "Fund distribution and collateral acceptance are separate milestones: developers must implement risk controls before these securities can support borrowing or trading.",
+  "article_url": "https://therwawire.com/news/securitize-is-bringing-three-tokenized-credit-funds-to-the-injective-blockchain/",
+  "image_url": "https://therwawire.com/images/news/securitize-is-bringing-three-tokenized-credit-funds-to-the-injective-blockchain.svg",
+  "caption": "RWA WIRE // NEWS\n\nSecuritize Is Bringing Three Tokenized Credit Funds to the Injective Blockchain\n\nThe rollout combines bond, structured-credit and private-market strategies, with potential collateral integrations subject to investor eligibility and application-level requirements.\n\nFull analysis →\nhttps://therwawire.com/news/securitize-is-bringing-three-tokenized-credit-funds-to-the-injective-blockchain/",
+  "distribution": {
+    "telegram": "RWA WIRE // NEWS\n\nSecuritize Is Bringing Three Tokenized Credit Funds to the Injective Blockchain\n\nThe rollout combines bond, structured-credit and private-market strategies, with potential collateral integrations subject to investor eligibility and application-level requirements.\n\nFull analysis →\nhttps://therwawire.com/news/securitize-is-bringing-three-tokenized-credit-funds-to-the-injective-blockchain/",
+    "x": "Securitize Is Bringing Three Tokenized Credit Funds to the Injective Blockchain\n\nThe rollout combines bond, structured-credit and private-market strategies, with potential collateral integrations subject to investor eligibility and application-level requirements.\n\nhttps://therwawire.com/news/securitize-is-bringing-three-tokenized-credit-funds-to-the-injective-blockchain/",
+    "breaking": "RWA WIRE // NEWS\n\nSecuritize Is Bringing Three Tokenized Credit Funds to the Injective Blockchain\n\nhttps://therwawire.com/news/securitize-is-bringing-three-tokenized-credit-funds-to-the-injective-blockchain/",
+    "summary": "The rollout combines bond, structured-credit and private-market strategies, with potential collateral integrations subject to investor eligibility and application-level requirements."
+  },
+  "sources": [
+    {
+      "name": "Securitize (PR Newswire)",
+      "url": "https://www.prnewswire.com/news-releases/securitize-launches-three-institutional-tokenized-funds-on-injective-302968578.html"
+    },
+    {
+      "name": "Injective",
+      "url": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective"
+    }
+  ],
+  "automaticApproval": {
+    "method": "verified-rwa-policy-v1",
+    "sourceBrief": "publish/inbox/2026-12-16-securitize-is-bringing-three-tokenized-credit-funds-to-the-injective-blockchain.json",
+    "contentSha256": "6e81010f28367f71e9e3098b3470833f9101da86db9a6442c243b3296617dcd6",
+    "approvedAt": "2026-12-17T22:12:07.148466+00:00"
+  }
+}
