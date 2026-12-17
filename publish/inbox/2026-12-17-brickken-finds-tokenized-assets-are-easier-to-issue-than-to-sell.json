@@ -29,5 +29,11 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "high-trust-headline"
+  },
+  "sourceReview": {
+    "status": "held",
+    "method": "source-enrichment-v1",
+    "reviewedAt": "2026-12-17T17:19:59.079Z",
+    "reason": "Brickken research page dates the report only to December 2026; earlier coverage appeared December 15 and the current search does not establish a fresh report release within 48 hours. Retry after six hours."
   }
 }
