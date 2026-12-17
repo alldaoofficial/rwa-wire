@@ -32,7 +32,7 @@
     "discoveredAt": "2026-12-16T16:37:19.232291+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
-    "contentStatus": "needs-source-enrichment",
+    "contentStatus": "source-reviewed",
     "discoveryMode": "watchlist-research"
   },
   "sourceReview": {
@@ -87,6 +87,7 @@
         "sourceUrl": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective",
         "anchor": "technical integration and appropriate risk parameters"
       }
-    ]
+    ],
+    "contentSha256": "6e81010f28367f71e9e3098b3470833f9101da86db9a6442c243b3296617dcd6"
   }
 }
