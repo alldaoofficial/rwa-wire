@@ -28,7 +28,7 @@
     "discoveredAt": "2026-12-17T14:37:22.928537+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
-    "contentStatus": "needs-source-enrichment",
+    "contentStatus": "source-reviewed",
     "discoveryMode": "high-trust-headline"
   },
   "sourceReview": {
@@ -71,6 +71,7 @@
         "anchor": "solely as a technology provider",
         "sourceUrl": "https://www.prnewswire.com/news-releases/house-of-legacy-names-polymath-its-tokenization-technology-partner-302970682.html"
       }
-    ]
+    ],
+    "contentSha256": "55ed6160cd4178d6c13a1f175bdd44099d6bb07c702b5c60ccee9aefc5aad92a"
   }
 }
