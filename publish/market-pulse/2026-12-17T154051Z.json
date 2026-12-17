@@ -1,0 +1,126 @@
+{
+  "version": "2.1",
+  "generatedAt": "2026-12-17T15:40:51Z",
+  "status": "dry_run",
+  "source": "CoinGecko",
+  "sourceFetchedAt": "2026-12-17T15:40:51.444201Z",
+  "assetCount": 10,
+  "basket": {
+    "average24h": 3.7750787594677986,
+    "median24h": 4.420976739007305,
+    "up": 8,
+    "down": 2,
+    "flat": 0,
+    "spreadPctPoints": 18.503442769505874
+  },
+  "leader": {
+    "id": "chainlink",
+    "symbol": "LINK",
+    "name": "Chainlink",
+    "price": 7.49,
+    "change24h": 10.983513215830774,
+    "volume24h": 209738226.37095478
+  },
+  "weakest": {
+    "id": "zebec-protocol",
+    "symbol": "ZBCN",
+    "name": "Zebec",
+    "price": 0.00134555,
+    "change24h": -7.519929553675098,
+    "volume24h": 9217534.550182577
+  },
+  "highestVolume": {
+    "id": "chainlink",
+    "symbol": "LINK",
+    "name": "Chainlink",
+    "price": 7.49,
+    "change24h": 10.983513215830774,
+    "volume24h": 209738226.37095478
+  },
+  "marketRead": "Breadth is strong with 8/10 tracked assets positive. LINK is the standout move at +11.0%. Dispersion is elevated: 18.5 percentage points separate the strongest and weakest tracked assets.",
+  "xMarketRead": "Broad strength: 8/10 tracked assets are green. LINK leads at +11.0%.",
+  "assets": [
+    {
+      "id": "chainlink",
+      "symbol": "LINK",
+      "name": "Chainlink",
+      "price": 7.49,
+      "change24h": 10.983513215830774,
+      "volume24h": 209738226.37095478
+    },
+    {
+      "id": "centrifuge",
+      "symbol": "CFG",
+      "name": "Centrifuge",
+      "price": 0.054688,
+      "change24h": 8.764068964858717,
+      "volume24h": 405779.38630051014
+    },
+    {
+      "id": "ondo-finance",
+      "symbol": "ONDO",
+      "name": "Ondo",
+      "price": 0.210543,
+      "change24h": 7.379515058565773,
+      "volume24h": 53743476.272168554
+    },
+    {
+      "id": "clearpool",
+      "symbol": "CPOOL",
+      "name": "Clearpool",
+      "price": 0.01781522,
+      "change24h": 6.250948680494179,
+      "volume24h": 44806.20096192925
+    },
+    {
+      "id": "maple-finance",
+      "symbol": "SYRUP",
+      "name": "Maple",
+      "price": 0.064834,
+      "change24h": 4.553677688481547,
+      "volume24h": 3990903.395944077
+    },
+    {
+      "id": "polymesh",
+      "symbol": "POLYX",
+      "name": "Polymesh",
+      "price": 0.02168709,
+      "change24h": 4.2882757895330625,
+      "volume24h": 415345.4615890214
+    },
+    {
+      "id": "mantra-dao",
+      "symbol": "OM",
+      "name": "MANTRA",
+      "price": 0.00125338,
+      "change24h": 3.9549571411965094,
+      "volume24h": 2757254.510643519
+    },
+    {
+      "id": "plume",
+      "symbol": "PLUME",
+      "name": "Plume",
+      "price": 0.00799031,
+      "change24h": 3.346985147593194,
+      "volume24h": 12693205.173033185
+    },
+    {
+      "id": "goldfinch",
+      "symbol": "GFI",
+      "name": "Goldfinch",
+      "price": 0.0070801,
+      "change24h": -4.251224538200668,
+      "volume24h": 32405.48484014594
+    },
+    {
+      "id": "zebec-protocol",
+      "symbol": "ZBCN",
+      "name": "Zebec",
+      "price": 0.00134555,
+      "change24h": -7.519929553675098,
+      "volume24h": 9217534.550182577
+    }
+  ],
+  "telegram": "RWA WIRE // MARKET PULSE\n\nTracked RWA tokens are broadly higher over 24h.\nBreadth: 8 up / 2 down\nBasket: avg +3.8% · median +4.4%\n\nTop movers\n▲ LINK +11.0% · $7.49\n▲ CFG +8.8% · $0.0547\n▲ ONDO +7.4% · $0.2105\n\nWeakest movers\n▲ PLUME +3.3% · $0.0080\n▼ GFI -4.3% · $0.0071\n▼ ZBCN -7.5% · $0.0013\n\nMARKET READ\nBreadth is strong with 8/10 tracked assets positive. LINK is the standout move at +11.0%. Dispersion is elevated: 18.5 percentage points separate the strongest and weakest tracked assets.\n\nData: CoinGecko · 24h change",
+  "x": "RWA WIRE // MARKET PULSE\n\nRWA basket: +3.8% avg · 8/10 green\nLINK +11.0% | CFG +8.8% | ONDO +7.4%\n\nBroad strength: 8/10 tracked assets are green. LINK leads at +11.0%.\n\nData: CoinGecko"
+}
