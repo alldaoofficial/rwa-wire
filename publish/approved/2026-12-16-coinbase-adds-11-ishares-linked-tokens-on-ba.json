@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-16-coinbase-adds-11-ishares-linked-tokens-on-ba",
+  "title": "Coinbase adds 11 iShares-linked tokens on Base",
+  "category": "NEWS",
+  "why_it_matters": "The structure creates an alternative distribution channel for portfolio exposure, but investors must distinguish the issuer's instrument from direct fund ownership.",
+  "article_url": "https://therwawire.com/news/coinbase-adds-11-ishares-linked-tokens-on-base/",
+  "image_url": "https://therwawire.com/images/news/coinbase-adds-11-ishares-linked-tokens-on-base.svg",
+  "caption": "RWA WIRE // NEWS\n\nCoinbase adds 11 iShares-linked tokens on Base\n\nThe December 16 expansion introduces fund-linked instruments backed by ETF holdings, extending the exchange's blockchain securities offering beyond individual companies.\n\nFull analysis →\nhttps://therwawire.com/news/coinbase-adds-11-ishares-linked-tokens-on-base/",
+  "distribution": {
+    "telegram": "RWA WIRE // NEWS\n\nCoinbase adds 11 iShares-linked tokens on Base\n\nThe December 16 expansion introduces fund-linked instruments backed by ETF holdings, extending the exchange's blockchain securities offering beyond individual companies.\n\nFull analysis →\nhttps://therwawire.com/news/coinbase-adds-11-ishares-linked-tokens-on-base/",
+    "x": "Coinbase adds 11 iShares-linked tokens on Base\n\nThe December 16 expansion introduces fund-linked instruments backed by ETF holdings, extending the exchange's blockchain securities offering beyond individual companies.\n\nhttps://therwawire.com/news/coinbase-adds-11-ishares-linked-tokens-on-base/",
+    "breaking": "RWA WIRE // NEWS\n\nCoinbase adds 11 iShares-linked tokens on Base\n\nhttps://therwawire.com/news/coinbase-adds-11-ishares-linked-tokens-on-base/",
+    "summary": "The December 16 expansion introduces fund-linked instruments backed by ETF holdings, extending the exchange's blockchain securities offering beyond individual companies."
+  },
+  "sources": [
+    {
+      "name": "Coinbase",
+      "url": "https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base"
+    }
+  ],
+  "automaticApproval": {
+    "method": "verified-rwa-policy-v1",
+    "sourceBrief": "publish/inbox/2026-12-16-the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base-now-with-tokens-r.json",
+    "contentSha256": "bffa3df1e360e488cfa8d7aa81a8b12792d4d7a0d58d7cd6ace1f4744dc7e2d6",
+    "approvedAt": "2026-12-17T01:19:16.547772+00:00"
+  }
+}
