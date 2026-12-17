@@ -32,7 +32,7 @@
     "discoveredAt": "2026-12-17T01:37:15.017130+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
-    "contentStatus": "needs-source-enrichment",
+    "contentStatus": "source-reviewed",
     "discoveryMode": "watchlist-research"
   },
   "sourceReview": {
@@ -83,6 +83,7 @@
         "sourceUrl": "https://www.yna.co.kr/view/AKR20261217037200008",
         "anchor": "서비스 이용·연동과는 별개라고"
       }
-    ]
+    ],
+    "contentSha256": "983a69bfab21bfccb69adcc5511195360f5db510e1937d70fa6adf49945e75cc"
   }
 }
