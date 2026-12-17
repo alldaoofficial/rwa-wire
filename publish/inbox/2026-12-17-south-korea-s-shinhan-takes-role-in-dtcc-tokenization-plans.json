@@ -29,5 +29,11 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "duplicate",
+    "method": "source-enrichment-v1",
+    "reviewedAt": "2026-12-17T06:10:44.347Z",
+    "reason": "Same December 17 Shinhan DTCC working-group announcement as publish/inbox/2026-12-17-shinhan-asset-management-joins-dtcc-digital-asset-working-group-to-join-tokeniza.json; retain the earlier inbox entry. Yonhap and Seoul Economic Daily confirm the underlying event."
   }
 }
