@@ -1,7 +1,7 @@
 {
   "title": "Securitize Is Bringing Three Tokenized Credit Funds to the Injective Blockchain",
-  "description": "Securitize Is Bringing Three Tokenized Credit Funds to the Injective Blockchain",
-  "why_it_matters": "",
+  "description": "The rollout combines bond, structured-credit and private-market strategies, with potential collateral integrations subject to investor eligibility and application-level requirements.",
+  "why_it_matters": "Fund distribution and collateral acceptance are separate milestones: developers must implement risk controls before these securities can support borrowing or trading.",
   "pubDate": "2026-12-16",
   "category": "news",
   "tags": [
@@ -10,14 +10,19 @@
     "News Watch"
   ],
   "keyTakeaways": [
-    "Securitize Is Bringing Three Tokenized Credit Funds to the Injective Blockchain",
-    ""
+    "Three credit strategies enter Injective through one integration.",
+    "BNY provides custody for STAC.",
+    "Collateral acceptance requires further application integration."
   ],
-  "body": "Securitize Is Bringing Three Tokenized Credit Funds to the Injective Blockchain",
+  "body": "Securitize announced on December 16 that it is extending distribution of three tokenized investment funds to Injective. The company said this is its first deployment of three funds through one network integration.\n\nHINC targets income from debt investments, with Neuberger acting as subadvisor. STAC focuses on the highest-rated segments of collateralized loan obligations; BNY handles custody and BNY Investments provides subadvisory services. SCOPE gives investors exposure to Hamilton Lane's senior private lending strategy through a feeder vehicle.\n\nInjective says applications may integrate the fund tokens as collateral, but access is restricted by investor qualifications and offering conditions. Technical implementation and approvals remain necessary. The announcement therefore expands distribution without establishing universal collateral acceptance or guaranteed liquidity.",
   "sources": [
     {
-      "name": "unchainedcrypto.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN0Z0aGxyUTRDNjZVdGhUa1RCaXB2RlpyajU2NUJ2LUtUYTV3UXFUaWc1SUNybTVFYTBXUmU0R2cxYTZzUlR2ZUp0NGY5aGg0ajVkc013RXhPZ2E4NGFfeTUyR1BpMmtSbTc4T1pNQ1ctdkVHT01yS0h5dFVuSUZiSWM2Vkl4Nnl5RlRYTzFuZzVCSlZobk41SVVrUGk1Y25VMzVEZDZpSzFhcndp?oc=5"
+      "name": "Securitize (PR Newswire)",
+      "url": "https://www.prnewswire.com/news-releases/securitize-launches-three-institutional-tokenized-funds-on-injective-302968578.html"
+    },
+    {
+      "name": "Injective",
+      "url": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective"
     }
   ],
   "newsWatch": {
@@ -29,5 +34,59 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "verified",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-17T22:10:50.233Z",
+    "sources": [
+      {
+        "url": "https://www.prnewswire.com/news-releases/securitize-launches-three-institutional-tokenized-funds-on-injective-302968578.html",
+        "publishedAt": "2026-12-16",
+        "checkedAt": "2026-12-17T22:10:50.233Z",
+        "kind": "primary",
+        "access": "full-text"
+      },
+      {
+        "url": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective",
+        "publishedAt": "2026-12-16",
+        "checkedAt": "2026-12-17T22:10:50.233Z",
+        "kind": "primary",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "Securitize announced the integration on December 16, 2026.",
+        "sourceUrl": "https://www.prnewswire.com/news-releases/securitize-launches-three-institutional-tokenized-funds-on-injective-302968578.html",
+        "anchor": "Dec 16, 2026"
+      },
+      {
+        "claim": "This is Securitize's first three-fund integration on a new blockchain.",
+        "sourceUrl": "https://www.prnewswire.com/news-releases/securitize-launches-three-institutional-tokenized-funds-on-injective-302968578.html",
+        "anchor": "through a single integration"
+      },
+      {
+        "claim": "Neuberger acts as subadvisor for the HINC fund.",
+        "sourceUrl": "https://www.prnewswire.com/news-releases/securitize-launches-three-institutional-tokenized-funds-on-injective-302968578.html",
+        "anchor": "Neuberger serving as subadvisor"
+      },
+      {
+        "claim": "BNY serves as custodian for the STAC fund.",
+        "sourceUrl": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective",
+        "anchor": "BNY serves as custodian"
+      },
+      {
+        "claim": "SCOPE provides exposure to Hamilton Lane's senior private lending strategy.",
+        "sourceUrl": "https://www.prnewswire.com/news-releases/securitize-launches-three-institutional-tokenized-funds-on-injective-302968578.html",
+        "anchor": "senior private credit strategy"
+      },
+      {
+        "claim": "Collateral acceptance depends on technical implementation and risk controls.",
+        "sourceUrl": "https://injective.com/blog/securitize-tokenizes-three-funds-on-injective",
+        "anchor": "technical integration and appropriate risk parameters"
+      }
+    ]
   }
 }
