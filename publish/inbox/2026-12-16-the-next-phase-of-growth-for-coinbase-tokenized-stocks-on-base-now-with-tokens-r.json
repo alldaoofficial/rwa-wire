@@ -28,7 +28,7 @@
     "discoveredAt": "2026-12-16T14:37:13.463079+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
-    "contentStatus": "needs-source-enrichment",
+    "contentStatus": "source-reviewed",
     "discoveryMode": "high-trust-headline"
   },
   "sourceReview": {
@@ -71,6 +71,7 @@
         "sourceUrl": "https://www.coinbase.com/blog/the-next-phase-of-growth-for-coinbase-tokenized-stocks-on-base",
         "anchor": "only available in eligible jurisdictions"
       }
-    ]
+    ],
+    "contentSha256": "bffa3df1e360e488cfa8d7aa81a8b12792d4d7a0d58d7cd6ace1f4744dc7e2d6"
   }
 }
