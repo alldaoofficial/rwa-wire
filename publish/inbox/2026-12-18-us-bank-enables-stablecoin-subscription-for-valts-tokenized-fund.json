@@ -28,7 +28,7 @@
     "discoveredAt": "2026-12-18T13:07:17.721301+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
-    "contentStatus": "needs-source-enrichment",
+    "contentStatus": "source-reviewed",
     "discoveryMode": "high-trust-headline"
   },
   "sourceReview": {
@@ -71,6 +71,7 @@
         "anchor": "approved investor wallet addresses",
         "sourceUrl": "https://www.businesswire.com/news/home/20261217273566/en/U.S.-Bank-Completes-Its-First-Stablecoin-Enabled-Fund-Subscription"
       }
-    ]
+    ],
+    "contentSha256": "ea1ac6e110266f27898223762c9a90931c89e4f0ff2008771f04a6ebf567816e"
   }
 }
