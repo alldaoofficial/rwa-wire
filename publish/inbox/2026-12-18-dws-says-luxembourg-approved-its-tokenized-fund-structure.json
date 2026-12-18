@@ -1,7 +1,7 @@
 {
   "title": "DWS Says Luxembourg Approved Its Tokenized Fund Structure",
-  "description": "DWS Says Luxembourg Approved Its Tokenized Fund Structure",
-  "why_it_matters": "",
+  "description": "The Luxembourg vehicle will initially target eligible institutions, with euro money market exposure and ownership records maintained on Canton and Stellar.",
+  "why_it_matters": "The structure separates portfolio management from the technology used to register ownership, offering a practical test of blockchain integration within regulated investment funds.",
   "pubDate": "2026-12-18",
   "category": "news",
   "tags": [
@@ -10,14 +10,15 @@
     "News Watch"
   ],
   "keyTakeaways": [
-    "DWS Says Luxembourg Approved Its Tokenized Fund Structure",
-    ""
+    "The initial portfolio targets a one-euro share value.",
+    "State Street will combine conventional servicing with digital ownership infrastructure.",
+    "Regulatory approval precedes operational launch."
   ],
-  "body": "DWS Says Luxembourg Approved Its Tokenized Fund Structure",
+  "body": "Deutsche Asset Management announced on December 18 that Luxembourg had authorized its DWS Tokenized fund structure. The first compartment is intended to hold conventional short-term money market assets and target a unit value of one euro, rather than invest in blockchain tokens themselves.\n\nCanton and Stellar are the planned networks for recording share ownership. State Street helped develop the product and will handle services including custody, accounting and digital investor administration. The proposed arrangements envisage subscriptions and withdrawals within the same day, subject to operational conditions.\n\nThe announcement marks a regulatory milestone, not a commercial debut. The fund is still awaiting launch preparations, and access will depend on investor eligibility and onboarding.",
   "sources": [
     {
-      "name": "The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa2JKVnRpNTMySHctTlhNNFVJV1g2a2dkT2MyQlpTdmVRNWdhT040UlpCWlZmYU9wNnhuNVBPekZ1UFhLQUVIVURqRDRSVVowbFZKRDZlSEpKUU85ZG9tRXpuX1VxV3V5b2RKbHZNVDEyR2ZUSHV2U3hIS0RTVW51ckdPLWplcjVHUVNXX3hRa2JOcnZyT3dKVk0tZnJTTUtJY0VSVDllcHpZUVU?oc=5"
+      "name": "Deutsche Asset Management",
+      "url": "https://www.deutsche-am.com/en-gb/our-profile/media/media-releases/2026/deutsche-asset-management-receives-regulatory-approval-for-its-first-tokenized-money-market-fund/"
     }
   ],
   "newsWatch": {
@@ -29,5 +30,47 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "verified",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-18T17:14:10.557Z",
+    "sources": [
+      {
+        "url": "https://www.deutsche-am.com/en-gb/our-profile/media/media-releases/2026/deutsche-asset-management-receives-regulatory-approval-for-its-first-tokenized-money-market-fund/",
+        "publishedAt": "2026-12-18",
+        "checkedAt": "2026-12-18T17:14:10.557Z",
+        "kind": "primary",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "Luxembourg granted approval for the DWS Tokenized structure.",
+        "anchor": "received regulatory approval in Luxembourg",
+        "sourceUrl": "https://www.deutsche-am.com/en-gb/our-profile/media/media-releases/2026/deutsche-asset-management-receives-regulatory-approval-for-its-first-tokenized-money-market-fund/"
+      },
+      {
+        "claim": "Shares are planned for issuance on Canton and Stellar.",
+        "anchor": "Canton and Stellar blockchain networks",
+        "sourceUrl": "https://www.deutsche-am.com/en-gb/our-profile/media/media-releases/2026/deutsche-asset-management-receives-regulatory-approval-for-its-first-tokenized-money-market-fund/"
+      },
+      {
+        "claim": "The initial fund targets a one euro share value.",
+        "anchor": "stable value of EUR 1.00 per share",
+        "sourceUrl": "https://www.deutsche-am.com/en-gb/our-profile/media/media-releases/2026/deutsche-asset-management-receives-regulatory-approval-for-its-first-tokenized-money-market-fund/"
+      },
+      {
+        "claim": "State Street participated in developing the fund.",
+        "anchor": "developed together with State Street",
+        "sourceUrl": "https://www.deutsche-am.com/en-gb/our-profile/media/media-releases/2026/deutsche-asset-management-receives-regulatory-approval-for-its-first-tokenized-money-market-fund/"
+      },
+      {
+        "claim": "The product has not yet been launched.",
+        "anchor": "being prepared for launch",
+        "sourceUrl": "https://www.deutsche-am.com/en-gb/our-profile/media/media-releases/2026/deutsche-asset-management-receives-regulatory-approval-for-its-first-tokenized-money-market-fund/"
+      }
+    ]
   }
 }
