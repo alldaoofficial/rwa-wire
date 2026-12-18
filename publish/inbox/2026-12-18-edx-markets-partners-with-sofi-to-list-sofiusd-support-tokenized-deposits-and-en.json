@@ -1,7 +1,7 @@
 {
   "title": "EDX Markets Partners with SoFi to List SoFiUSD, Support Tokenized Deposits and Enhance Crypto Trading Liquidity",
-  "description": "EDX Markets Partners with SoFi to List SoFiUSD, Support Tokenized Deposits and Enhance Crypto Trading Liquidity",
-  "why_it_matters": "",
+  "description": "The institutional exchange plans to accept digital dollars for daily settlement and participate in the rollout of an interest-bearing bank deposit token.",
+  "why_it_matters": "Connecting deposit balances with trading collateral could reduce the need for separate cash management arrangements, although actual benefits depend on implementation.",
   "pubDate": "2026-12-18",
   "category": "news",
   "tags": [
@@ -10,14 +10,14 @@
     "News Watch"
   ],
   "keyTakeaways": [
-    "EDX Markets Partners with SoFi to List SoFiUSD, Support Tokenized Deposits and Enhance Crypto Trading Liquidity",
-    ""
+    "SOFID is intended for collateral and settlement.",
+    "SOFIE can be converted into SOFID."
   ],
-  "body": "EDX Markets Partners with SoFi to List SoFiUSD, Support Tokenized Deposits and Enhance Crypto Trading Liquidity",
+  "body": "EDX announced its agreement with SoFi on December 18. The exchange intends to introduce SOFID as a settlement option and join the institutional rollout of SOFIE, a deposit product convertible into the stablecoin. EDX also plans to use SoFi's banking network for round-the-clock settlement.\n\nThe distinction between the two instruments is important. A deposit balance and a payment token need not perform identical functions. Linking them could give institutions more flexibility over how they allocate cash between trading activity and idle balances. The announcement describes planned integration rather than confirming that all of these capabilities are already operational.",
   "sources": [
     {
-      "name": "PR Newswire",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQWp3c2VDT0YzdjVKOVhsenR0b2dzVDdZazRQZEVWUkVOaGt5bFRLaWFXWDNXaF96aTBGdGZHcVVKajBOYzFrU1BKRUYxMzNDaWxWQnlreWxUN2VEdkd5Sl9IdXEzMzJVNFpCZDZlbVhrUERWTE1mVzJUU1JuUHQyWHlrQzRaNjQ2OTBzSXp5aXNkSkt1Rk9RTVQ3aGxXT0pvSll1dmhmT2FWM21CdkwtbW9scXRPWU5HV0duaWhrdXhwdXpxaHpuaEhaTTEySjNMTWxqYzRzZEFkclVuWHVxX3ZSVE5MY1NPRnluazdoZ0ttRnlnNnp3TnNR?oc=5"
+      "name": "EDX Markets via PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/edx-markets-partners-with-sofi-to-list-sofiusd-support-tokenized-deposits-and-enhance-crypto-trading-liquidity-302971816.html"
     }
   ],
   "newsWatch": {
@@ -29,5 +29,42 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "verified",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-18T17:14:17.174Z",
+    "sources": [
+      {
+        "url": "https://www.prnewswire.com/news-releases/edx-markets-partners-with-sofi-to-list-sofiusd-support-tokenized-deposits-and-enhance-crypto-trading-liquidity-302971816.html",
+        "publishedAt": "2026-12-18",
+        "checkedAt": "2026-12-18T17:14:17.174Z",
+        "kind": "primary",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "EDX plans to list the SoFiUSD stablecoin.",
+        "anchor": "will also list SoFiUSD",
+        "sourceUrl": "https://www.prnewswire.com/news-releases/edx-markets-partners-with-sofi-to-list-sofiusd-support-tokenized-deposits-and-enhance-crypto-trading-liquidity-302971816.html"
+      },
+      {
+        "claim": "EDX intends to participate in the institutional SOFIE launch.",
+        "anchor": "institutional launch partner",
+        "sourceUrl": "https://www.prnewswire.com/news-releases/edx-markets-partners-with-sofi-to-list-sofiusd-support-tokenized-deposits-and-enhance-crypto-trading-liquidity-302971816.html"
+      },
+      {
+        "claim": "The deposit product can convert into SOFID.",
+        "anchor": "can be converted to SOFID",
+        "sourceUrl": "https://www.prnewswire.com/news-releases/edx-markets-partners-with-sofi-to-list-sofiusd-support-tokenized-deposits-and-enhance-crypto-trading-liquidity-302971816.html"
+      },
+      {
+        "claim": "EDX plans to use SoFi banking services.",
+        "anchor": "SoFi Big Business Banking client",
+        "sourceUrl": "https://www.prnewswire.com/news-releases/edx-markets-partners-with-sofi-to-list-sofiusd-support-tokenized-deposits-and-enhance-crypto-trading-liquidity-302971816.html"
+      }
+    ]
   }
 }
