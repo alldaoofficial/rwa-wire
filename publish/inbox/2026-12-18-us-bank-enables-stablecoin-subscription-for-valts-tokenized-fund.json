@@ -1,8 +1,8 @@
 {
-  "title": "US Bank enables stablecoin subscription for VALTS tokenized fund",
-  "description": "US Bank enables stablecoin subscription for VALTS tokenized fund",
-  "why_it_matters": "",
-  "pubDate": "2026-12-18",
+  "title": "U.S. Bank completes first USDC fund subscription for VALTS",
+  "description": "An institutional investor funded a Victory Park Capital investment with digital dollars, which the bank exchanged for cash before processing the order.",
+  "why_it_matters": "The arrangement separates payment technology from portfolio administration, illustrating how tokenized private-market products can accommodate new funding rails without rebuilding their accounting infrastructure.",
+  "pubDate": "2026-12-17",
   "category": "news",
   "tags": [
     "Tokenization",
@@ -10,14 +10,15 @@
     "News Watch"
   ],
   "keyTakeaways": [
-    "US Bank enables stablecoin subscription for VALTS tokenized fund",
-    ""
+    "The bank reports a completed transaction, not merely a pilot proposal.",
+    "The subscription was processed in dollars after conversion.",
+    "Eligible recipients can opt for stablecoin distributions."
   ],
-  "body": "US Bank enables stablecoin subscription for VALTS tokenized fund",
+  "body": "U.S. Bank reported on December 17 that it had completed its inaugural live fund subscription financed with a stablecoin. The institutional customer invested in Victory Park Capital’s VALTS feeder vehicle using Circle’s USDC.\n\nRather than retaining the tokens inside the fund, the bank exchanged them for conventional dollars before completing the order. The investment vehicle continues to use dollar-based accounting. U.S. Bank also handles custody, administration and transfer agency for the structure.\n\nThe bank says qualifying investors may receive payouts in USDC at authorized wallets. Its announcement does not identify the investor or specify the transaction size. The payment mechanism should not be confused with a change to the fund’s underlying investment strategy.",
   "sources": [
     {
-      "name": "Ledger Insights",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkVMalh3Rmo1a3hjVy0yemRtTFJ5WnlvNTRLd2twOW1NR0JyZ1FxcnJkSlhPMTNLTmh0UjZDQllQS3VncmNxdnBKSHBtWTNRSEtDY0dPS1pULXNsTkZFUmFsYWh5aVpGVUNyX25SdHlQUWQ5aTF2OF82d1ZTODVYcGdUNE9VWkZLLWFQVUhXZUZtTVJveTMwWW1pS1A?oc=5"
+      "name": "U.S. Bank via Business Wire",
+      "url": "https://www.businesswire.com/news/home/20261217273566/en/U.S.-Bank-Completes-Its-First-Stablecoin-Enabled-Fund-Subscription"
     }
   ],
   "newsWatch": {
@@ -29,5 +30,47 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "high-trust-headline"
+  },
+  "sourceReview": {
+    "status": "verified",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-18T13:16:46Z",
+    "sources": [
+      {
+        "url": "https://www.businesswire.com/news/home/20261217273566/en/U.S.-Bank-Completes-Its-First-Stablecoin-Enabled-Fund-Subscription",
+        "publishedAt": "2026-12-17",
+        "checkedAt": "2026-12-18T13:16:46Z",
+        "kind": "primary",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "The bank reported its first live stablecoin-funded subscription.",
+        "anchor": "first live stablecoin-enabled fund subscription",
+        "sourceUrl": "https://www.businesswire.com/news/home/20261217273566/en/U.S.-Bank-Completes-Its-First-Stablecoin-Enabled-Fund-Subscription"
+      },
+      {
+        "claim": "An institutional customer subscribed to the VALTS feeder fund.",
+        "anchor": "AltsABF Tokenized Feeder Fund",
+        "sourceUrl": "https://www.businesswire.com/news/home/20261217273566/en/U.S.-Bank-Completes-Its-First-Stablecoin-Enabled-Fund-Subscription"
+      },
+      {
+        "claim": "The bank exchanged the incoming tokens for dollars.",
+        "anchor": "converted the USDC",
+        "sourceUrl": "https://www.businesswire.com/news/home/20261217273566/en/U.S.-Bank-Completes-Its-First-Stablecoin-Enabled-Fund-Subscription"
+      },
+      {
+        "claim": "The fund continues to maintain dollar-denominated accounting records.",
+        "anchor": "books and records",
+        "sourceUrl": "https://www.businesswire.com/news/home/20261217273566/en/U.S.-Bank-Completes-Its-First-Stablecoin-Enabled-Fund-Subscription"
+      },
+      {
+        "claim": "Eligible recipients may receive distributions at authorized wallets.",
+        "anchor": "approved investor wallet addresses",
+        "sourceUrl": "https://www.businesswire.com/news/home/20261217273566/en/U.S.-Bank-Completes-Its-First-Stablecoin-Enabled-Fund-Subscription"
+      }
+    ]
   }
 }
