@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-17-u-s-bank-completes-first-usdc-fund-subscript",
+  "title": "U.S. Bank completes first USDC fund subscription for VALTS",
+  "category": "NEWS",
+  "why_it_matters": "The arrangement separates payment technology from portfolio administration, illustrating how tokenized private-market products can accommodate new funding rails without rebuilding their accounting infrastructure.",
+  "article_url": "https://therwawire.com/news/u-s-bank-completes-first-usdc-fund-subscription-for-valts/",
+  "image_url": "https://therwawire.com/images/news/u-s-bank-completes-first-usdc-fund-subscription-for-valts.svg",
+  "caption": "RWA WIRE // NEWS\n\nU.S. Bank completes first USDC fund subscription for VALTS\n\nAn institutional investor funded a Victory Park Capital investment with digital dollars, which the bank exchanged for cash before processing the order.\n\nFull analysis →\nhttps://therwawire.com/news/u-s-bank-completes-first-usdc-fund-subscription-for-valts/",
+  "distribution": {
+    "telegram": "RWA WIRE // NEWS\n\nU.S. Bank completes first USDC fund subscription for VALTS\n\nAn institutional investor funded a Victory Park Capital investment with digital dollars, which the bank exchanged for cash before processing the order.\n\nFull analysis →\nhttps://therwawire.com/news/u-s-bank-completes-first-usdc-fund-subscription-for-valts/",
+    "x": "U.S. Bank completes first USDC fund subscription for VALTS\n\nAn institutional investor funded a Victory Park Capital investment with digital dollars, which the bank exchanged for cash before processing the order.\n\nhttps://therwawire.com/news/u-s-bank-completes-first-usdc-fund-subscription-for-valts/",
+    "breaking": "RWA WIRE // NEWS\n\nU.S. Bank completes first USDC fund subscription for VALTS\n\nhttps://therwawire.com/news/u-s-bank-completes-first-usdc-fund-subscription-for-valts/",
+    "summary": "An institutional investor funded a Victory Park Capital investment with digital dollars, which the bank exchanged for cash before processing the order."
+  },
+  "sources": [
+    {
+      "name": "U.S. Bank via Business Wire",
+      "url": "https://www.businesswire.com/news/home/20261217273566/en/U.S.-Bank-Completes-Its-First-Stablecoin-Enabled-Fund-Subscription"
+    }
+  ],
+  "automaticApproval": {
+    "method": "verified-rwa-policy-v1",
+    "sourceBrief": "publish/inbox/2026-12-18-us-bank-enables-stablecoin-subscription-for-valts-tokenized-fund.json",
+    "contentSha256": "ea1ac6e110266f27898223762c9a90931c89e4f0ff2008771f04a6ebf567816e",
+    "approvedAt": "2026-12-18T13:18:02.043131+00:00"
+  }
+}
