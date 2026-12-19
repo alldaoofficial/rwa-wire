@@ -33,7 +33,7 @@
   "sourceReview": {
     "status": "held",
     "method": "source-enrichment-v1",
-    "reviewedAt": "2026-12-19T02:18:08.052Z",
-    "reason": "December 18 contributor article is a background explainer; ECB confirms Pontes launched September 21. No distinct fresh event established; contributor content also contains unrelated crypto price references."
+    "reviewedAt": "2026-12-19T09:11:41.509Z",
+    "reason": "Rechecked full December 18 contributor article and ECB documentation: launch was September 21; no distinct recent event established. Contributor article includes unrelated commercial crypto price link."
   }
 }
