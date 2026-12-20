@@ -1,0 +1,126 @@
+{
+  "version": "2.1",
+  "generatedAt": "2026-12-20T21:17:44Z",
+  "status": "dry_run",
+  "source": "CoinGecko",
+  "sourceFetchedAt": "2026-12-20T21:17:44.460321Z",
+  "assetCount": 10,
+  "basket": {
+    "average24h": -5.603575044170456,
+    "median24h": -5.427951750092253,
+    "up": 2,
+    "down": 8,
+    "flat": 0,
+    "spreadPctPoints": 13.923033959033033
+  },
+  "leader": {
+    "id": "zebec-protocol",
+    "symbol": "ZBCN",
+    "name": "Zebec",
+    "price": 0.00147095,
+    "change24h": 0.39695373603280276,
+    "volume24h": 7011839.712963781
+  },
+  "weakest": {
+    "id": "ondo-finance",
+    "symbol": "ONDO",
+    "name": "Ondo",
+    "price": 0.191776,
+    "change24h": -13.52608022300023,
+    "volume24h": 126947077.2966643
+  },
+  "highestVolume": {
+    "id": "ondo-finance",
+    "symbol": "ONDO",
+    "name": "Ondo",
+    "price": 0.191776,
+    "change24h": -13.52608022300023,
+    "volume24h": 126947077.2966643
+  },
+  "marketRead": "Breadth is weak with 2/10 tracked assets positive. Dispersion is elevated: 13.9 percentage points separate the strongest and weakest tracked assets. ONDO has the highest reported 24h volume in the tracked basket at $126.9M.",
+  "xMarketRead": "Broad weakness: 8/10 tracked assets are red. Performance spread: 13.9 pts.",
+  "assets": [
+    {
+      "id": "zebec-protocol",
+      "symbol": "ZBCN",
+      "name": "Zebec",
+      "price": 0.00147095,
+      "change24h": 0.39695373603280276,
+      "volume24h": 7011839.712963781
+    },
+    {
+      "id": "chainlink",
+      "symbol": "LINK",
+      "name": "Chainlink",
+      "price": 7.92,
+      "change24h": 0.0670475338741875,
+      "volume24h": 106375739.80139005
+    },
+    {
+      "id": "goldfinch",
+      "symbol": "GFI",
+      "name": "Goldfinch",
+      "price": 0.00675304,
+      "change24h": -2.336959825004934,
+      "volume24h": 159104.23017398265
+    },
+    {
+      "id": "polymesh",
+      "symbol": "POLYX",
+      "name": "Polymesh",
+      "price": 0.0221079,
+      "change24h": -2.9122211211764277,
+      "volume24h": 177767.38708141545
+    },
+    {
+      "id": "maple-finance",
+      "symbol": "SYRUP",
+      "name": "Maple",
+      "price": 0.06463,
+      "change24h": -4.699461986092789,
+      "volume24h": 2795409.475801922
+    },
+    {
+      "id": "mantra-dao",
+      "symbol": "OM",
+      "name": "MANTRA",
+      "price": 0.00121795,
+      "change24h": -6.156441514091718,
+      "volume24h": 2145384.709960072
+    },
+    {
+      "id": "centrifuge",
+      "symbol": "CFG",
+      "name": "Centrifuge",
+      "price": 0.05117,
+      "change24h": -6.806197248631863,
+      "volume24h": 132392.3528815392
+    },
+    {
+      "id": "plume",
+      "symbol": "PLUME",
+      "name": "Plume",
+      "price": 0.00802315,
+      "change24h": -7.447607784872042,
+      "volume24h": 4510795.313887969
+    },
+    {
+      "id": "clearpool",
+      "symbol": "CPOOL",
+      "name": "Clearpool",
+      "price": 0.01559722,
+      "change24h": -12.614782008741546,
+      "volume24h": 16053.552754397138
+    },
+    {
+      "id": "ondo-finance",
+      "symbol": "ONDO",
+      "name": "Ondo",
+      "price": 0.191776,
+      "change24h": -13.52608022300023,
+      "volume24h": 126947077.2966643
+    }
+  ],
+  "telegram": "RWA WIRE // MARKET PULSE\n\nTracked RWA tokens are broadly lower over 24h.\nBreadth: 2 up / 8 down\nBasket: avg -5.6% · median -5.4%\n\nTop movers\n▲ ZBCN +0.4% · $0.0015\n▲ LINK +0.1% · $7.92\n▼ GFI -2.3% · $0.0068\n\nWeakest movers\n▼ PLUME -7.4% · $0.0080\n▼ CPOOL -12.6% · $0.0156\n▼ ONDO -13.5% · $0.1918\n\nMARKET READ\nBreadth is weak with 2/10 tracked assets positive. Dispersion is elevated: 13.9 percentage points separate the strongest and weakest tracked assets. ONDO has the highest reported 24h volume in the tracked basket at $126.9M.\n\nData: CoinGecko · 24h change",
+  "x": "RWA WIRE // MARKET PULSE\n\nRWA basket: -5.6% avg · 2/10 green\nZBCN +0.4% | LINK +0.1% | GFI -2.3%\n\nBroad weakness: 8/10 tracked assets are red. Performance spread: 13.9 pts.\n\nData: CoinGecko"
+}
