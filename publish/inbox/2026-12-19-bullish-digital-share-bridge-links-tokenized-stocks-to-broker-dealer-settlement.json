@@ -32,7 +32,7 @@
     "discoveredAt": "2026-12-20T11:37:19.755658+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
-    "contentStatus": "needs-source-enrichment",
+    "contentStatus": "source-reviewed",
     "discoveryMode": "watchlist-research"
   },
   "sourceReview": {
@@ -87,6 +87,7 @@
         "sourceUrl": "https://equiniti.com/us/insights/news-releases/equiniti-and-bullish-announce-first-ever-facility-for-real-time-conversion-of-traditional-shares-to-digital-shares/",
         "anchor": "no additional outstanding shares are created"
       }
-    ]
+    ],
+    "contentSha256": "d83da662e8e5b8da294d56d8584558f3adcb18915ae0473bba96d9dfe22a3851"
   }
 }
