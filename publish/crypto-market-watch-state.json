@@ -25,14 +25,14 @@
     "CBMiugFBVV95cUxONHFNbFhVR1kxWEZsMG9vckcyZTBKVDBPWnpMUHV4NGJKUTFfMWk1bFA2bnBKSzlrNGxwbU5MMDVzNFZLUWlDZWs2akx3WHlpUHNLUGU0MDVva05sSF9SSXhlWkYxNDZUVUNrTXM5LTY3S2dROS1UbUhNOWUyQ3VZQ2xmVF9ibUJPajU0dHZneEtVOEd2bjBhcXgwdzNDbGVpbzEwc1NSeEpZSXdGWHk1d3FfekZ3QnFVZXc",
     "CBMimAFBVV95cUxPekpIWFJCVjVhcjFIRjZqci1nUk43djNFLXlxTVNOaElOZjlpWUxTZVlJSTY4SFZEZnN0c0ZhTVpqQnZXV2FhWVVhOHFpVTQ3a1hWTmFPY2U3Uzl4MTlreGhFU3lrWjFlTTlMNTJpakV3b0RMTzRvWXFtY184UktPMXhjdXVjaVl0Q3JSV1pMV1prYlFnRm5ldA"
   ],
-  "lastRun": "2026-12-20T19:26:39.914998+00:00",
+  "lastRun": "2026-12-20T23:42:48.237870+00:00",
   "lastDiagnostics": {
-    "rawItems": 94,
-    "uniqueItems": 73,
+    "rawItems": 91,
+    "uniqueItems": 72,
     "qualified": 0,
-    "blocked": 5,
-    "untrusted": 33,
-    "lowSignal": 35
+    "blocked": 4,
+    "untrusted": 32,
+    "lowSignal": 36
   },
   "lastResult": "no-qualified-story",
   "lastCandidate": "publish/inbox/2026-12-16-bitcoin-stalls-below-44-000-as-etf-outflows-raise-doubts-over-sustained-demand.json"
