@@ -1,7 +1,7 @@
 {
-  "title": "Bullish Digital Share Bridge Links Tokenized Stocks To Broker-Dealer Settlement",
-  "description": "Bullish Digital Share Bridge Links Tokenized Stocks To Broker-Dealer Settlement",
-  "why_it_matters": "",
+  "title": "SEC staff grant Equiniti no-action relief for digital share conversion",
+  "description": "The transfer agent and Bullish expect a round-the-clock conversion facility to begin operating in early 2027, without increasing the outstanding share count.",
+  "why_it_matters": "For institutional equity infrastructure, preserving ownership during a format conversion could reduce fragmentation between brokerage systems and blockchain wallets without introducing a separate economic instrument.",
   "pubDate": "2026-12-19",
   "category": "news",
   "tags": [
@@ -10,14 +10,19 @@
     "News Watch"
   ],
   "keyTakeaways": [
-    "Bullish Digital Share Bridge Links Tokenized Stocks To Broker-Dealer Settlement",
-    ""
+    "SEC staff issued a conditional enforcement position on December 18.",
+    "The proposed conversion preserves the underlying security and ownership.",
+    "The companies target early 2027 for operation."
   ],
-  "body": "Bullish Digital Share Bridge Links Tokenized Stocks To Broker-Dealer Settlement",
+  "body": "On December 18, SEC staff set out a limited enforcement position for Equiniti's proposed securities conversion program. The Division of Corporation Finance said it would not recommend enforcement over unregistered reformatting under the circumstances described by counsel. The response relies on representations that the investor retains ownership and that the underlying security and associated rights remain the same.\n\nEquiniti and Bullish announced plans for a facility that would switch shares between conventional and blockchain representations continuously. They anticipate an early 2027 start, rather than reporting a live service. The companies say the process would not increase the number of shares outstanding. The staff response is conditional and does not constitute a legal determination or blanket authorization for tokenized equity trading.",
   "sources": [
     {
-      "name": "OneBullEx",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdHBvX3gwYWtsVlZEbVE4SjhZSnNjZE55djhxYTIxOVV4QmV3a2lmSkhVSlMxenByTmRCVXA0WEhFUmwwRFlJQTY2SEFGS3BWWTVGckkxT05tU0NkZGJoZTgwWVZhWFZrSFFvREwzVWUxekdlUVNLdjFuZUx1NnBzRFY3U01MRzdJanc5S21UdEJPdE9GSm9EUGc5dXVVNU43MkJDeEtnc2VubW5tTUNfMEdKMkZHXzBfWEhz?oc=5"
+      "name": "Equiniti",
+      "url": "https://equiniti.com/us/insights/news-releases/equiniti-and-bullish-announce-first-ever-facility-for-real-time-conversion-of-traditional-shares-to-digital-shares/"
+    },
+    {
+      "name": "SEC",
+      "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826"
     }
   ],
   "newsWatch": {
@@ -29,5 +34,59 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "verified",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-20T16:12:53.697Z",
+    "sources": [
+      {
+        "url": "https://equiniti.com/us/insights/news-releases/equiniti-and-bullish-announce-first-ever-facility-for-real-time-conversion-of-traditional-shares-to-digital-shares/",
+        "publishedAt": "2026-12-18",
+        "checkedAt": "2026-12-20T16:12:53.697Z",
+        "kind": "primary",
+        "access": "full-text"
+      },
+      {
+        "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826",
+        "publishedAt": "2026-12-18",
+        "checkedAt": "2026-12-20T16:12:53.697Z",
+        "kind": "primary",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "SEC staff would not recommend enforcement for the described unregistered conversion program.",
+        "sourceUrl": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826",
+        "anchor": "will not recommend enforcement action"
+      },
+      {
+        "claim": "The investor retains ownership before and after conversion.",
+        "sourceUrl": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826",
+        "anchor": "the same securityholder owns"
+      },
+      {
+        "claim": "The staff response does not provide a legal determination.",
+        "sourceUrl": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826",
+        "anchor": "does not express any legal conclusion"
+      },
+      {
+        "claim": "The companies plan continuous conversion between share formats.",
+        "sourceUrl": "https://equiniti.com/us/insights/news-releases/equiniti-and-bullish-announce-first-ever-facility-for-real-time-conversion-of-traditional-shares-to-digital-shares/",
+        "anchor": "24 hours a day"
+      },
+      {
+        "claim": "The facility is expected to start in early 2027.",
+        "sourceUrl": "https://equiniti.com/us/insights/news-releases/equiniti-and-bullish-announce-first-ever-facility-for-real-time-conversion-of-traditional-shares-to-digital-shares/",
+        "anchor": "operational in early 2027"
+      },
+      {
+        "claim": "The proposed conversion does not increase outstanding shares.",
+        "sourceUrl": "https://equiniti.com/us/insights/news-releases/equiniti-and-bullish-announce-first-ever-facility-for-real-time-conversion-of-traditional-shares-to-digital-shares/",
+        "anchor": "no additional outstanding shares are created"
+      }
+    ]
   }
 }
