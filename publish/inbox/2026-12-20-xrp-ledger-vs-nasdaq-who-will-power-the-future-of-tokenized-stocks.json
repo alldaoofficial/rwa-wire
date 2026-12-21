@@ -33,7 +33,7 @@
   "sourceReview": {
     "status": "held",
     "method": "source-enrichment-v1",
-    "reviewedAt": "2026-12-20T15:16:03Z",
-    "reason": "Coinpaper's December 20 comparison is an outlook, not a distinct new announcement. Primary documentation for its technical and Nasdaq infrastructure claims and independent corroboration have not been established in this review."
+    "reviewedAt": "2026-12-21T06:18:18.752Z",
+    "reason": "Full Coinpaper article dated December 20 is a comparative outlook based on the December 10 Nasdaq announcement and speculative XRP use; no distinct fresh event established. Repository search for Latitude ATS returned no matches, but comprehensive distribution deduplication remains incomplete."
   }
 }
