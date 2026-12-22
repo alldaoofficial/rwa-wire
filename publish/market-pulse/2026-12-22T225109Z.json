@@ -1,0 +1,126 @@
+{
+  "version": "2.1",
+  "generatedAt": "2026-12-22T22:51:09Z",
+  "status": "dry_run",
+  "source": "CoinGecko",
+  "sourceFetchedAt": "2026-12-22T22:51:09.260937Z",
+  "assetCount": 10,
+  "basket": {
+    "average24h": 2.0268617495352066,
+    "median24h": 3.5445475792232317,
+    "up": 7,
+    "down": 3,
+    "flat": 0,
+    "spreadPctPoints": 15.33019860304621
+  },
+  "leader": {
+    "id": "maple-finance",
+    "symbol": "SYRUP",
+    "name": "Maple",
+    "price": 0.067477,
+    "change24h": 10.20598429628586,
+    "volume24h": 5283308.800503663
+  },
+  "weakest": {
+    "id": "clearpool",
+    "symbol": "CPOOL",
+    "name": "Clearpool",
+    "price": 0.01468874,
+    "change24h": -5.124214306760349,
+    "volume24h": 19866.222624866
+  },
+  "highestVolume": {
+    "id": "ondo-finance",
+    "symbol": "ONDO",
+    "name": "Ondo",
+    "price": 0.160099,
+    "change24h": 4.092818100757476,
+    "volume24h": 224487367.62422153
+  },
+  "marketRead": "Breadth is split with 7/10 tracked assets positive. SYRUP is the standout move at +10.2%. Dispersion is elevated: 15.3 percentage points separate the strongest and weakest tracked assets.",
+  "xMarketRead": "Mixed tape: 7 green, 3 red across 10 tracked assets. SYRUP leads at +10.2%.",
+  "assets": [
+    {
+      "id": "maple-finance",
+      "symbol": "SYRUP",
+      "name": "Maple",
+      "price": 0.067477,
+      "change24h": 10.20598429628586,
+      "volume24h": 5283308.800503663
+    },
+    {
+      "id": "polymesh",
+      "symbol": "POLYX",
+      "name": "Polymesh",
+      "price": 0.02269072,
+      "change24h": 5.075809886287648,
+      "volume24h": 309001.698181264
+    },
+    {
+      "id": "ondo-finance",
+      "symbol": "ONDO",
+      "name": "Ondo",
+      "price": 0.160099,
+      "change24h": 4.092818100757476,
+      "volume24h": 224487367.62422153
+    },
+    {
+      "id": "zebec-protocol",
+      "symbol": "ZBCN",
+      "name": "Zebec",
+      "price": 0.00146399,
+      "change24h": 3.7597503033971478,
+      "volume24h": 7541949.287696518
+    },
+    {
+      "id": "plume",
+      "symbol": "PLUME",
+      "name": "Plume",
+      "price": 0.00787309,
+      "change24h": 3.6649810680335313,
+      "volume24h": 7137653.540141418
+    },
+    {
+      "id": "chainlink",
+      "symbol": "LINK",
+      "name": "Chainlink",
+      "price": 7.96,
+      "change24h": 3.424114090412932,
+      "volume24h": 158386369.74272448
+    },
+    {
+      "id": "centrifuge",
+      "symbol": "CFG",
+      "name": "Centrifuge",
+      "price": 0.054593,
+      "change24h": 0.21885548232376645,
+      "volume24h": 557930.9002955629
+    },
+    {
+      "id": "mantra-dao",
+      "symbol": "OM",
+      "name": "MANTRA",
+      "price": 0.0012711,
+      "change24h": -0.5063381801390576,
+      "volume24h": 4599755.92105772
+    },
+    {
+      "id": "goldfinch",
+      "symbol": "GFI",
+      "name": "Goldfinch",
+      "price": 0.00706321,
+      "change24h": -4.543143245246892,
+      "volume24h": 327653.3805935228
+    },
+    {
+      "id": "clearpool",
+      "symbol": "CPOOL",
+      "name": "Clearpool",
+      "price": 0.01468874,
+      "change24h": -5.124214306760349,
+      "volume24h": 19866.222624866
+    }
+  ],
+  "telegram": "RWA WIRE // MARKET PULSE\n\nTracked RWA tokens are mixed over 24h.\nBreadth: 7 up / 3 down\nBasket: avg +2.0% · median +3.5%\n\nTop movers\n▲ SYRUP +10.2% · $0.0675\n▲ POLYX +5.1% · $0.0227\n▲ ONDO +4.1% · $0.1601\n\nWeakest movers\n▼ OM -0.5% · $0.0013\n▼ GFI -4.5% · $0.0071\n▼ CPOOL -5.1% · $0.0147\n\nMARKET READ\nBreadth is split with 7/10 tracked assets positive. SYRUP is the standout move at +10.2%. Dispersion is elevated: 15.3 percentage points separate the strongest and weakest tracked assets.\n\nData: CoinGecko · 24h change",
+  "x": "RWA WIRE // MARKET PULSE\n\nRWA basket: +2.0% avg · 7/10 green\nSYRUP +10.2% | POLYX +5.1% | ONDO +4.1%\n\nMixed tape: 7 green, 3 red across 10 tracked assets. SYRUP leads at +10.2%.\n\nData: CoinGecko"
+}
