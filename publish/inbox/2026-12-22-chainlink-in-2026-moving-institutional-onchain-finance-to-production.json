@@ -29,5 +29,11 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "high-trust-headline"
+  },
+  "sourceReview": {
+    "status": "held",
+    "method": "source-enrichment-v1",
+    "reviewedAt": "2026-12-22T16:17:49.744Z",
+    "reason": "Primary source is a year-end recap of earlier launches and demonstrations; no distinct new event established for this news brief."
   }
 }
