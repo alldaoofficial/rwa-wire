@@ -1,7 +1,7 @@
 {
   "title": "French Panel Seeks Permanent EU Tokenization Pilot",
-  "description": "French Panel Seeks Permanent EU Tokenization Pilot",
-  "why_it_matters": "",
+  "description": "French financial authorities published recommendations on December 22 to expand blockchain securities markets and enable interbank settlement of tokenized euro deposits.",
+  "why_it_matters": "A common settlement framework could reduce fragmentation between banks and trading venues, making digital securities easier to exchange across institutional networks.",
   "pubDate": "2026-12-22",
   "category": "news",
   "tags": [
@@ -10,14 +10,15 @@
     "News Watch"
   ],
   "keyTakeaways": [
-    "French Panel Seeks Permanent EU Tokenization Pilot",
-    ""
+    "The group proposes making the DLT pilot permanent and increasing its limits.",
+    "Interbank tokenized deposit clearing and tokenized repos are priorities.",
+    "Pontes is scheduled to expand its operating hours in 2027."
   ],
-  "body": "French Panel Seeks Permanent EU Tokenization Pilot",
+  "body": "France's Strategic Group on Innovation and Tokenisation released its recommendations on December 22, following a meeting at the finance ministry the previous day. The group wants the European Union's experimental framework for distributed-ledger securities to become permanent and accommodate larger transactions.\n\nIts report proposes an industry-led clearing arrangement for digital bank deposits, with net obligations ultimately settled using central bank money. Tokenized repurchase agreements are another priority for the Paris financial sector.\n\nThe group also suggests examining whether money market funds could remove daily subscription and redemption deadlines. Separately, the Eurosystem's Pontes payment service is expected to extend operating hours in 2027 and support uninterrupted settlement in 2028. These recommendations are not enacted EU legislation.",
   "sources": [
     {
-      "name": "The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdW9sOUUybEM2S2lTbnk3czJySmIzZVJNeC1HSzN6YXh2NzFsdHQzSl94aENveE8ybHBvdXpJWTQ1STFZWjBULU56MEtGdUlodGhidFNSRmRsNEFaRURMazZrX0hFRXQ0UkhQejV4elVldEd3T1o1NVVMcmJzUkY5OG9MVThwUEVPQlQzVmVVcGhkOTFUZXU0?oc=5"
+      "name": "Banque de France",
+      "url": "https://www.banque-france.fr/en/press-release/strategic-group-innovation-and-tokenisation-publishes-its-recommendations-aimed-strengthening"
     }
   ],
   "newsWatch": {
@@ -29,5 +30,47 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "verified",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-22T22:11:32.415Z",
+    "sources": [
+      {
+        "url": "https://www.banque-france.fr/en/press-release/strategic-group-innovation-and-tokenisation-publishes-its-recommendations-aimed-strengthening",
+        "publishedAt": "2026-12-22",
+        "checkedAt": "2026-12-22T22:11:32.415Z",
+        "kind": "primary",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "The group recommends making the EU DLT pilot permanent.",
+        "anchor": "to be made permanent",
+        "sourceUrl": "https://www.banque-france.fr/en/press-release/strategic-group-innovation-and-tokenisation-publishes-its-recommendations-aimed-strengthening"
+      },
+      {
+        "claim": "The proposed clearing arrangement would connect tokenized bank deposits.",
+        "anchor": "European clearing mechanism",
+        "sourceUrl": "https://www.banque-france.fr/en/press-release/strategic-group-innovation-and-tokenisation-publishes-its-recommendations-aimed-strengthening"
+      },
+      {
+        "claim": "Tokenized repurchase agreements are a priority for Paris.",
+        "anchor": "tokenised repo transactions",
+        "sourceUrl": "https://www.banque-france.fr/en/press-release/strategic-group-innovation-and-tokenisation-publishes-its-recommendations-aimed-strengthening"
+      },
+      {
+        "claim": "The report considers removing daily money market fund deadlines.",
+        "anchor": "removal of daily cut-off times",
+        "sourceUrl": "https://www.banque-france.fr/en/press-release/strategic-group-innovation-and-tokenisation-publishes-its-recommendations-aimed-strengthening"
+      },
+      {
+        "claim": "Pontes is expected to offer continuous settlement in 2028.",
+        "anchor": "continuous settlement from 2028",
+        "sourceUrl": "https://www.banque-france.fr/en/press-release/strategic-group-innovation-and-tokenisation-publishes-its-recommendations-aimed-strengthening"
+      }
+    ]
   }
 }
