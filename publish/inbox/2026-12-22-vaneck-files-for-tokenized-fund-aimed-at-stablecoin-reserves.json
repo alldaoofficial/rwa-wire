@@ -32,7 +32,7 @@
     "discoveredAt": "2026-12-22T13:37:25.056587+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
-    "contentStatus": "needs-source-enrichment",
+    "contentStatus": "source-reviewed",
     "discoveryMode": "watchlist-research"
   },
   "sourceReview": {
@@ -92,6 +92,7 @@
         "anchor": "initial and ongoing approval",
         "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm"
       }
-    ]
+    ],
+    "contentSha256": "f21af95625662d9c9f651583926d9e73dba5091abd8f8e7b2a6cfe7e2cf8b797"
   }
 }
