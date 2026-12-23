@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-22-vaneck-launches-tokenized-money-market-fund",
+  "title": "VanEck launches tokenized money market fund for stablecoin reserves",
+  "category": "NEWS",
+  "why_it_matters": "Payment companies could use regulated fund shares for treasury management without turning their underlying portfolios into cryptocurrency holdings, although access remains permissioned.",
+  "article_url": "https://therwawire.com/news/vaneck-launches-tokenized-money-market-fund-for-stablecoin-reserves/",
+  "image_url": "https://therwawire.com/images/news/vaneck-launches-tokenized-money-market-fund-for-stablecoin-reserves.svg",
+  "caption": "RWA WIRE // NEWS\n\nVanEck launches tokenized money market fund for stablecoin reserves\n\nThe VLTXX fund uses Superstate to administer blockchain-based shareholder records and offers an initial investment threshold of $1,000, with daily income distributions.\n\nFull analysis →\nhttps://therwawire.com/news/vaneck-launches-tokenized-money-market-fund-for-stablecoin-reserves/",
+  "distribution": {
+    "telegram": "RWA WIRE // NEWS\n\nVanEck launches tokenized money market fund for stablecoin reserves\n\nThe VLTXX fund uses Superstate to administer blockchain-based shareholder records and offers an initial investment threshold of $1,000, with daily income distributions.\n\nFull analysis →\nhttps://therwawire.com/news/vaneck-launches-tokenized-money-market-fund-for-stablecoin-reserves/",
+    "x": "VanEck launches tokenized money market fund for stablecoin reserves\n\nThe VLTXX fund uses Superstate to administer blockchain-based shareholder records and offers an initial investment threshold of $1,000, with daily income distributions.\n\nhttps://therwawire.com/news/vaneck-launches-tokenized-money-market-fund-for-stablecoin-reserves/",
+    "breaking": "RWA WIRE // NEWS\n\nVanEck launches tokenized money market fund for stablecoin reserves\n\nhttps://therwawire.com/news/vaneck-launches-tokenized-money-market-fund-for-stablecoin-reserves/",
+    "summary": "The VLTXX fund uses Superstate to administer blockchain-based shareholder records and offers an initial investment threshold of $1,000, with daily income distributions."
+  },
+  "sources": [
+    {
+      "name": "VanEck",
+      "url": "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge/"
+    },
+    {
+      "name": "SEC EDGAR summary prospectus",
+      "url": "https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm"
+    }
+  ],
+  "automaticApproval": {
+    "method": "verified-rwa-policy-v1",
+    "sourceBrief": "publish/inbox/2026-12-22-vaneck-files-for-tokenized-fund-aimed-at-stablecoin-reserves.json",
+    "contentSha256": "f21af95625662d9c9f651583926d9e73dba5091abd8f8e7b2a6cfe7e2cf8b797",
+    "approvedAt": "2026-12-23T13:13:42.120807+00:00"
+  }
+}
