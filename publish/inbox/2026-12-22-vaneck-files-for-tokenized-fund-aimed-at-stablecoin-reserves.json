@@ -1,7 +1,7 @@
 {
-  "title": "VanEck Files for Tokenized Fund Aimed at Stablecoin Reserves",
-  "description": "VanEck Files for Tokenized Fund Aimed at Stablecoin Reserves",
-  "why_it_matters": "",
+  "title": "VanEck launches tokenized money market fund for stablecoin reserves",
+  "description": "The VLTXX fund uses Superstate to administer blockchain-based shareholder records and offers an initial investment threshold of $1,000, with daily income distributions.",
+  "why_it_matters": "Payment companies could use regulated fund shares for treasury management without turning their underlying portfolios into cryptocurrency holdings, although access remains permissioned.",
   "pubDate": "2026-12-22",
   "category": "news",
   "tags": [
@@ -10,14 +10,19 @@
     "News Watch"
   ],
   "keyTakeaways": [
-    "VanEck Files for Tokenized Fund Aimed at Stablecoin Reserves",
-    ""
+    "VAULT represents fund equity rather than a new stablecoin.",
+    "The prospectus anticipates Ethereum and restricts wallet eligibility.",
+    "The annual management charge is 0.20%."
   ],
-  "body": "VanEck Files for Tokenized Fund Aimed at Stablecoin Reserves",
+  "body": "VanEck announced the introduction of VLTXX on December 22, moving beyond the prospectus filing reported earlier. The product targets businesses managing cash behind digital payment systems. Superstate handles token issuance and ownership administration, with each VAULT unit representing a single fund share.\n\nThe December 21 summary prospectus specifies a portfolio of cash, short-term Treasury debt and overnight Treasury-backed repos. Treasury maturities are limited to 93 days under the stated strategy. The annual management charge is 0.20%. Ethereum is the anticipated network, but wallets require transfer-agent approval. The portfolio itself excludes stablecoins. VanEck also cautions that the targeted one-dollar share value is not guaranteed.",
   "sources": [
     {
-      "name": "www.tokenpost.com",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qNVpuWEt3djZHdEV4MGRsMlhNQ1pfS3dpT3JaMEo2ZXpzUDg3Rzd0Y3lpVWJkaWkyaS05VnRhZVM5M25vei1JeG1hdGpWY2ZtVXFYVmJJblNFUQ?oc=5"
+      "name": "VanEck",
+      "url": "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge/"
+    },
+    {
+      "name": "SEC EDGAR summary prospectus",
+      "url": "https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm"
     }
   ],
   "newsWatch": {
@@ -29,5 +34,64 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "verified",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-23T13:12:45.142Z",
+    "sources": [
+      {
+        "url": "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge/",
+        "publishedAt": "2026-12-22",
+        "checkedAt": "2026-12-23T13:12:45.142Z",
+        "kind": "primary",
+        "access": "full-text"
+      },
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm",
+        "publishedAt": "2026-12-21",
+        "checkedAt": "2026-12-23T13:12:45.142Z",
+        "kind": "primary",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "VanEck announced the fund launch on December 22.",
+        "anchor": "today announced the launch",
+        "sourceUrl": "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge/"
+      },
+      {
+        "claim": "The initial investment threshold is one thousand dollars.",
+        "anchor": "$1,000 minimum",
+        "sourceUrl": "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge/"
+      },
+      {
+        "claim": "Each VAULT token represents a single fund share.",
+        "anchor": "each VAULT token equal to one",
+        "sourceUrl": "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge/"
+      },
+      {
+        "claim": "The fund distributes investment income every day.",
+        "anchor": "accrues and pays yield daily",
+        "sourceUrl": "https://www.vaneck.com/us/en/press-releases/vaneck-launches-tokenized-money-market-fund-vltxx-deepening-its-capabilities-where-traditional-and-digital-assets-converge/"
+      },
+      {
+        "claim": "The prospectus limits Treasury maturity to 93 days.",
+        "anchor": "93 days or less",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm"
+      },
+      {
+        "claim": "Ethereum is anticipated for recording fund shares.",
+        "anchor": "recorded on the Ethereum blockchain",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm"
+      },
+      {
+        "claim": "Wallets holding shares require continuing transfer agent approval.",
+        "anchor": "initial and ongoing approval",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1137360/000113736026001169/vaneckautomatedusgovernmen.htm"
+      }
+    ]
   }
 }
