@@ -1,7 +1,7 @@
 {
   "title": "KB Securities Teams With Hanwha, Samsung, Eugene on Tokenized Securities",
-  "description": "KB Securities Teams With Hanwha, Samsung, Eugene on Tokenized Securities",
-  "why_it_matters": "",
+  "description": "Four South Korean brokerages signed a cooperation agreement on December 23 covering shared blockchain systems, joint issuance and potential cross-selling of securities.",
+  "why_it_matters": "Shared operating arrangements could reduce duplicated infrastructure investment and give issuers access to wider brokerage distribution, although implementation depends on further agreements.",
   "pubDate": "2026-12-24",
   "category": "news",
   "tags": [
@@ -10,14 +10,19 @@
     "News Watch"
   ],
   "keyTakeaways": [
-    "KB Securities Teams With Hanwha, Samsung, Eugene on Tokenized Securities",
-    ""
+    "Four brokerages signed the memorandum on December 23.",
+    "Joint infrastructure and underwriting are under consideration.",
+    "Detailed governance remains subject to further agreements."
   ],
-  "body": "KB Securities Teams With Hanwha, Samsung, Eugene on Tokenized Securities",
+  "body": "KB Securities and three South Korean peers signed a memorandum on December 23, according to separate reports by Seoul Economic Daily and Asia Business Daily published the following day. Hanwha Investment & Securities, Samsung Securities and Eugene Investment & Securities are the other participants.\n\nThe firms intend to explore connections between their blockchain networks and coordinate the design of securities backed by underlying assets. They are also considering joint underwriting and arrangements that would let customers access products originated by another participating broker. Asia Business Daily reports that testing with the Korea Securities Depository is under consideration. Detailed network governance and operational responsibilities remain subject to separate agreements. The consortium also intends to examine links with foreign issuance and distribution networks. The memorandum establishes a cooperation framework rather than announcing an operational commercial service.",
   "sources": [
     {
       "name": "Seoul Economic Daily",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRVhBaVdhZFlpWklpMS1FNTdjRHlIUlFCcWhNVzhYTURBRDZYWHYteElESGFNOUtULVZtazRyTTUyWHVJdWJxU0IwOHhqSGlIRENERm90dGNpWDc0TjVJbGl5ay1qWE43RE9FMjdUV0lFRTRnNEo1YWlUWUlNZTFyVWpPbXdVZ2tSZGZ4c0lSRmQxNHFxYk5iUS1NdmkwRUR0ZXc?oc=5"
+      "url": "https://en.sedaily.com/market/2026/12/24/kb-securities-teams-with-hanwha-samsung-eugene-on-tokenized"
+    },
+    {
+      "name": "Asia Business Daily",
+      "url": "https://view.asiae.co.kr/en/article/stock-etc/2026122410013155793"
     }
   ],
   "newsWatch": {
@@ -29,5 +34,60 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "high-trust-headline"
+  },
+  "sourceReview": {
+    "status": "verified",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-24T07:16:35.791Z",
+    "independentReporting": true,
+    "sources": [
+      {
+        "url": "https://en.sedaily.com/market/2026/12/24/kb-securities-teams-with-hanwha-samsung-eugene-on-tokenized",
+        "publishedAt": "2026-12-24",
+        "checkedAt": "2026-12-24T07:16:35.791Z",
+        "kind": "news",
+        "access": "full-text"
+      },
+      {
+        "url": "https://view.asiae.co.kr/en/article/stock-etc/2026122410013155793",
+        "publishedAt": "2026-12-24",
+        "checkedAt": "2026-12-24T07:16:35.791Z",
+        "kind": "news",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "The four brokerages signed their memorandum on December 23.",
+        "sourceUrl": "https://en.sedaily.com/market/2026/12/24/kb-securities-teams-with-hanwha-samsung-eugene-on-tokenized",
+        "anchor": "on Dec. 23 at its headquarters"
+      },
+      {
+        "claim": "The participants intend to explore joint underwriting of securities.",
+        "sourceUrl": "https://en.sedaily.com/market/2026/12/24/kb-securities-teams-with-hanwha-samsung-eugene-on-tokenized",
+        "anchor": "participating in underwriting"
+      },
+      {
+        "claim": "The firms are considering distribution through other participating brokerages.",
+        "sourceUrl": "https://en.sedaily.com/market/2026/12/24/kb-securities-teams-with-hanwha-samsung-eugene-on-tokenized",
+        "anchor": "review a cross-selling arrangement"
+      },
+      {
+        "claim": "Testing with the Korea Securities Depository is under consideration.",
+        "sourceUrl": "https://view.asiae.co.kr/en/article/stock-etc/2026122410013155793",
+        "anchor": "including the Korea Securities Depository"
+      },
+      {
+        "claim": "Detailed operating responsibilities will require separate written agreements.",
+        "sourceUrl": "https://view.asiae.co.kr/en/article/stock-etc/2026122410013155793",
+        "anchor": "determined through separate written agreements"
+      },
+      {
+        "claim": "The firms will examine links to foreign issuance and distribution networks.",
+        "sourceUrl": "https://view.asiae.co.kr/en/article/stock-etc/2026122410013155793",
+        "anchor": "overseas token securities issuance and distribution networks"
+      }
+    ]
   }
 }
