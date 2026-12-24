@@ -1,8 +1,8 @@
 {
-  "title": "Independent Risk Review of 11 Solana Tokenized Funds Debuts; BlackRock, VanEck Win AAA",
-  "description": "Independent Risk Review of 11 Solana Tokenized Funds Debuts; BlackRock, VanEck Win AAA",
-  "why_it_matters": "",
-  "pubDate": "2026-12-23",
+  "title": "Project Harmonia releases redemption risk ratings for Solana funds",
+  "description": "Particula evaluated twelve tokenized funds in the initial cohort, publishing eleven individual grades and awarding its highest rating to BUIDL, VBILL and ULTRA.",
+  "why_it_matters": "A common assessment scale could help institutional distributors compare the legal and operational arrangements of blockchain fund products before selecting them for clients.",
+  "pubDate": "2026-12-21",
   "category": "news",
   "tags": [
     "Tokenization",
@@ -10,14 +10,15 @@
     "News Watch"
   ],
   "keyTakeaways": [
-    "Independent Risk Review of 11 Solana Tokenized Funds Debuts; BlackRock, VanEck Win AAA",
-    ""
+    "Twelve funds were assessed; eleven individual grades were disclosed.",
+    "BUIDL, VBILL and ULTRA received AAA redemption risk grades.",
+    "The framework does not rate issuer creditworthiness."
   ],
-  "body": "Independent Risk Review of 11 Solana Tokenized Funds Debuts; BlackRock, VanEck Win AAA",
+  "body": "Project Harmonia announced its initial fund assessments on December 21, introducing a standardized approach to evaluating redemption risk for investment products issued on Solana. The initiative, led by Allfunds Blockchain and the Solana Foundation, commissioned Particula to assess twelve funds. Eleven individual grades were disclosed in the announcement. BlackRock's BUIDL, VanEck's VBILL and ULTRA, associated with Wellington Management, received AAA grades. The assessment concerns the ability of token holders to recover their money when due, rather than the financial standing of the issuer itself. The findings reflect information available on November 30. Particula intends to revisit the grades at least quarterly, while the initiative plans another admission round in early 2027.",
   "sources": [
     {
-      "name": "bloomingbit",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YYkI5bUkybUFqbk1uR2loMElPTHIyOG1VODFrQzhGSHBOSFNQZzNzQ3puR3d4WThydVpsclNZX2tpQUJXUUoyU0FjT1JHb1VsN3dSMg?oc=5"
+      "name": "Project Harmonia announcement via AFP",
+      "url": "https://www.afp.com/en/infos/project-harmonia-publishes-first-independent-risk-assessments-12-tokenised-funds-solana"
     }
   ],
   "newsWatch": {
@@ -29,5 +30,47 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "verified",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-24T02:15:45.763Z",
+    "sources": [
+      {
+        "url": "https://www.afp.com/en/infos/project-harmonia-publishes-first-independent-risk-assessments-12-tokenised-funds-solana",
+        "publishedAt": "2026-12-21",
+        "checkedAt": "2026-12-24T02:15:45.763Z",
+        "kind": "primary",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "The initial cohort comprised twelve assessed tokenized funds.",
+        "sourceUrl": "https://www.afp.com/en/infos/project-harmonia-publishes-first-independent-risk-assessments-12-tokenised-funds-solana",
+        "anchor": "twelve tokenised funds"
+      },
+      {
+        "claim": "BUIDL, VBILL and ULTRA received the highest grade.",
+        "sourceUrl": "https://www.afp.com/en/infos/project-harmonia-publishes-first-independent-risk-assessments-12-tokenised-funds-solana",
+        "anchor": "three AAA"
+      },
+      {
+        "claim": "The framework excludes evaluation of issuer creditworthiness.",
+        "sourceUrl": "https://www.afp.com/en/infos/project-harmonia-publishes-first-independent-risk-assessments-12-tokenised-funds-solana",
+        "anchor": "creditworthiness assessment of the issuer"
+      },
+      {
+        "claim": "The ratings reflect information available on November 30.",
+        "sourceUrl": "https://www.afp.com/en/infos/project-harmonia-publishes-first-independent-risk-assessments-12-tokenised-funds-solana",
+        "anchor": "30 November 2026"
+      },
+      {
+        "claim": "Particula plans to reassess ratings at least quarterly.",
+        "sourceUrl": "https://www.afp.com/en/infos/project-harmonia-publishes-first-independent-risk-assessments-12-tokenised-funds-solana",
+        "anchor": "review them at least quarterly"
+      }
+    ]
   }
 }
