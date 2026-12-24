@@ -1,0 +1,126 @@
+{
+  "version": "2.1",
+  "generatedAt": "2026-12-24T16:13:29Z",
+  "status": "dry_run",
+  "source": "CoinGecko",
+  "sourceFetchedAt": "2026-12-24T16:13:29.806057Z",
+  "assetCount": 10,
+  "basket": {
+    "average24h": 4.34749369585237,
+    "median24h": 4.396631547155355,
+    "up": 8,
+    "down": 2,
+    "flat": 0,
+    "spreadPctPoints": 21.33070828424647
+  },
+  "leader": {
+    "id": "plume",
+    "symbol": "PLUME",
+    "name": "Plume",
+    "price": 0.00908522,
+    "change24h": 15.140428549191856,
+    "volume24h": 13422725.082612704
+  },
+  "weakest": {
+    "id": "goldfinch",
+    "symbol": "GFI",
+    "name": "Goldfinch",
+    "price": 0.00634914,
+    "change24h": -6.190279735054614,
+    "volume24h": 59013.14818245318
+  },
+  "highestVolume": {
+    "id": "chainlink",
+    "symbol": "LINK",
+    "name": "Chainlink",
+    "price": 8.03,
+    "change24h": 5.254505624567675,
+    "volume24h": 162262426.80950162
+  },
+  "marketRead": "Breadth is strong with 8/10 tracked assets positive. PLUME is the standout move at +15.1%. Dispersion is elevated: 21.3 percentage points separate the strongest and weakest tracked assets.",
+  "xMarketRead": "Broad strength: 8/10 tracked assets are green. PLUME leads at +15.1%.",
+  "assets": [
+    {
+      "id": "plume",
+      "symbol": "PLUME",
+      "name": "Plume",
+      "price": 0.00908522,
+      "change24h": 15.140428549191856,
+      "volume24h": 13422725.082612704
+    },
+    {
+      "id": "maple-finance",
+      "symbol": "SYRUP",
+      "name": "Maple",
+      "price": 0.071301,
+      "change24h": 10.808010993862037,
+      "volume24h": 4291774.462297589
+    },
+    {
+      "id": "ondo-finance",
+      "symbol": "ONDO",
+      "name": "Ondo",
+      "price": 0.167749,
+      "change24h": 8.556952840402085,
+      "volume24h": 110959085.69289051
+    },
+    {
+      "id": "centrifuge",
+      "symbol": "CFG",
+      "name": "Centrifuge",
+      "price": 0.059407,
+      "change24h": 8.347226776821254,
+      "volume24h": 315328.6932843914
+    },
+    {
+      "id": "chainlink",
+      "symbol": "LINK",
+      "name": "Chainlink",
+      "price": 8.03,
+      "change24h": 5.254505624567675,
+      "volume24h": 162262426.80950162
+    },
+    {
+      "id": "polymesh",
+      "symbol": "POLYX",
+      "name": "Polymesh",
+      "price": 0.02278852,
+      "change24h": 3.5387574697430346,
+      "volume24h": 202101.34252790868
+    },
+    {
+      "id": "zebec-protocol",
+      "symbol": "ZBCN",
+      "name": "Zebec",
+      "price": 0.00143057,
+      "change24h": 0.8590533259829388,
+      "volume24h": 7298577.739049493
+    },
+    {
+      "id": "mantra-dao",
+      "symbol": "OM",
+      "name": "MANTRA",
+      "price": 0.00123194,
+      "change24h": 0.6317536831168731,
+      "volume24h": 2901666.767081715
+    },
+    {
+      "id": "clearpool",
+      "symbol": "CPOOL",
+      "name": "Clearpool",
+      "price": 0.01430014,
+      "change24h": -3.471472570109431,
+      "volume24h": 20731.549157580674
+    },
+    {
+      "id": "goldfinch",
+      "symbol": "GFI",
+      "name": "Goldfinch",
+      "price": 0.00634914,
+      "change24h": -6.190279735054614,
+      "volume24h": 59013.14818245318
+    }
+  ],
+  "telegram": "RWA WIRE // MARKET PULSE\n\nTracked RWA tokens are broadly higher over 24h.\nBreadth: 8 up / 2 down\nBasket: avg +4.3% · median +4.4%\n\nTop movers\n▲ PLUME +15.1% · $0.0091\n▲ SYRUP +10.8% · $0.0713\n▲ ONDO +8.6% · $0.1677\n\nWeakest movers\n▲ OM +0.6% · $0.0012\n▼ CPOOL -3.5% · $0.0143\n▼ GFI -6.2% · $0.0063\n\nMARKET READ\nBreadth is strong with 8/10 tracked assets positive. PLUME is the standout move at +15.1%. Dispersion is elevated: 21.3 percentage points separate the strongest and weakest tracked assets.\n\nData: CoinGecko · 24h change",
+  "x": "RWA WIRE // MARKET PULSE\n\nRWA basket: +4.3% avg · 8/10 green\nPLUME +15.1% | SYRUP +10.8% | ONDO +8.6%\n\nBroad strength: 8/10 tracked assets are green. PLUME leads at +15.1%.\n\nData: CoinGecko"
+}
