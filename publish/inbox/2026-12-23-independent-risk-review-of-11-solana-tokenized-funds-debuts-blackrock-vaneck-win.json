@@ -28,7 +28,7 @@
     "discoveredAt": "2026-12-24T01:37:17.252934+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
-    "contentStatus": "needs-source-enrichment",
+    "contentStatus": "source-reviewed",
     "discoveryMode": "watchlist-research"
   },
   "sourceReview": {
@@ -71,6 +71,7 @@
         "sourceUrl": "https://www.afp.com/en/infos/project-harmonia-publishes-first-independent-risk-assessments-12-tokenised-funds-solana",
         "anchor": "review them at least quarterly"
       }
-    ]
+    ],
+    "contentSha256": "21e901ed28b4fcd0619ddda583957e86155cc09eba96128cbde4b6bbca6721c2"
   }
 }
