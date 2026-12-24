@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-21-project-harmonia-releases-redemption-risk-ra",
+  "title": "Project Harmonia releases redemption risk ratings for Solana funds",
+  "category": "NEWS",
+  "why_it_matters": "A common assessment scale could help institutional distributors compare the legal and operational arrangements of blockchain fund products before selecting them for clients.",
+  "article_url": "https://therwawire.com/news/project-harmonia-releases-redemption-risk-ratings-for-solana-funds/",
+  "image_url": "https://therwawire.com/images/news/project-harmonia-releases-redemption-risk-ratings-for-solana-funds.svg",
+  "caption": "RWA WIRE // NEWS\n\nProject Harmonia releases redemption risk ratings for Solana funds\n\nParticula evaluated twelve tokenized funds in the initial cohort, publishing eleven individual grades and awarding its highest rating to BUIDL, VBILL and ULTRA.\n\nFull analysis →\nhttps://therwawire.com/news/project-harmonia-releases-redemption-risk-ratings-for-solana-funds/",
+  "distribution": {
+    "telegram": "RWA WIRE // NEWS\n\nProject Harmonia releases redemption risk ratings for Solana funds\n\nParticula evaluated twelve tokenized funds in the initial cohort, publishing eleven individual grades and awarding its highest rating to BUIDL, VBILL and ULTRA.\n\nFull analysis →\nhttps://therwawire.com/news/project-harmonia-releases-redemption-risk-ratings-for-solana-funds/",
+    "x": "Project Harmonia releases redemption risk ratings for Solana funds\n\nParticula evaluated twelve tokenized funds in the initial cohort, publishing eleven individual grades and awarding its highest rating to BUIDL, VBILL and ULTRA.\n\nhttps://therwawire.com/news/project-harmonia-releases-redemption-risk-ratings-for-solana-funds/",
+    "breaking": "RWA WIRE // NEWS\n\nProject Harmonia releases redemption risk ratings for Solana funds\n\nhttps://therwawire.com/news/project-harmonia-releases-redemption-risk-ratings-for-solana-funds/",
+    "summary": "Particula evaluated twelve tokenized funds in the initial cohort, publishing eleven individual grades and awarding its highest rating to BUIDL, VBILL and ULTRA."
+  },
+  "sources": [
+    {
+      "name": "Project Harmonia announcement via AFP",
+      "url": "https://www.afp.com/en/infos/project-harmonia-publishes-first-independent-risk-assessments-12-tokenised-funds-solana"
+    }
+  ],
+  "automaticApproval": {
+    "method": "verified-rwa-policy-v1",
+    "sourceBrief": "publish/inbox/2026-12-23-independent-risk-review-of-11-solana-tokenized-funds-debuts-blackrock-vaneck-win.json",
+    "contentSha256": "21e901ed28b4fcd0619ddda583957e86155cc09eba96128cbde4b6bbca6721c2",
+    "approvedAt": "2026-12-24T02:16:33.466650+00:00"
+  }
+}
