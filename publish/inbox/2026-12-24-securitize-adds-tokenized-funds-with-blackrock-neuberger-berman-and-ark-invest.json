@@ -29,5 +29,12 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "held",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-25T00:18:43Z",
+    "reason": "November 9 earnings call already describes the three fund models; December 16 Injective launch concerns a different fund combination. No dated December 24 launch established."
   }
 }
