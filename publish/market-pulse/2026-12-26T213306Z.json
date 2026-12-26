@@ -1,0 +1,126 @@
+{
+  "version": "2.1",
+  "generatedAt": "2026-12-26T21:33:06Z",
+  "status": "dry_run",
+  "source": "CoinGecko",
+  "sourceFetchedAt": "2026-12-26T21:33:06.450396Z",
+  "assetCount": 10,
+  "basket": {
+    "average24h": 0.060934065897054676,
+    "median24h": -2.006700464942326,
+    "up": 3,
+    "down": 7,
+    "flat": 0,
+    "spreadPctPoints": 23.28392147112752
+  },
+  "leader": {
+    "id": "goldfinch",
+    "symbol": "GFI",
+    "name": "Goldfinch",
+    "price": 0.00777412,
+    "change24h": 19.053153698496946,
+    "volume24h": 112664.86278847331
+  },
+  "weakest": {
+    "id": "centrifuge",
+    "symbol": "CFG",
+    "name": "Centrifuge",
+    "price": 0.057519,
+    "change24h": -4.230767772630577,
+    "volume24h": 220160.44247881137
+  },
+  "highestVolume": {
+    "id": "chainlink",
+    "symbol": "LINK",
+    "name": "Chainlink",
+    "price": 7.78,
+    "change24h": -1.3464320348071186,
+    "volume24h": 95855644.14946195
+  },
+  "marketRead": "Breadth is split with 3/10 tracked assets positive. GFI is the standout move at +19.1%. Dispersion is elevated: 23.3 percentage points separate the strongest and weakest tracked assets.",
+  "xMarketRead": "Mixed tape: 3 green, 7 red across 10 tracked assets. GFI leads at +19.1%.",
+  "assets": [
+    {
+      "id": "goldfinch",
+      "symbol": "GFI",
+      "name": "Goldfinch",
+      "price": 0.00777412,
+      "change24h": 19.053153698496946,
+      "volume24h": 112664.86278847331
+    },
+    {
+      "id": "polymesh",
+      "symbol": "POLYX",
+      "name": "Polymesh",
+      "price": 0.02306468,
+      "change24h": 0.6008641794774834,
+      "volume24h": 752894.1584737271
+    },
+    {
+      "id": "clearpool",
+      "symbol": "CPOOL",
+      "name": "Clearpool",
+      "price": 0.01346948,
+      "change24h": 0.13243997772494925,
+      "volume24h": 8842.702309755983
+    },
+    {
+      "id": "chainlink",
+      "symbol": "LINK",
+      "name": "Chainlink",
+      "price": 7.78,
+      "change24h": -1.3464320348071186,
+      "volume24h": 95855644.14946195
+    },
+    {
+      "id": "plume",
+      "symbol": "PLUME",
+      "name": "Plume",
+      "price": 0.00877489,
+      "change24h": -1.8880068345271033,
+      "volume24h": 4758696.309890039
+    },
+    {
+      "id": "maple-finance",
+      "symbol": "SYRUP",
+      "name": "Maple",
+      "price": 0.067639,
+      "change24h": -2.1253940953575485,
+      "volume24h": 2037822.71262475
+    },
+    {
+      "id": "zebec-protocol",
+      "symbol": "ZBCN",
+      "name": "Zebec",
+      "price": 0.00140667,
+      "change24h": -2.5519065354050747,
+      "volume24h": 6607760.148401661
+    },
+    {
+      "id": "mantra-dao",
+      "symbol": "OM",
+      "name": "MANTRA",
+      "price": 0.00118922,
+      "change24h": -3.0932270511912257,
+      "volume24h": 1288412.8405891228
+    },
+    {
+      "id": "ondo-finance",
+      "symbol": "ONDO",
+      "name": "Ondo",
+      "price": 0.152408,
+      "change24h": -3.941382872810184,
+      "volume24h": 47955714.076322936
+    },
+    {
+      "id": "centrifuge",
+      "symbol": "CFG",
+      "name": "Centrifuge",
+      "price": 0.057519,
+      "change24h": -4.230767772630577,
+      "volume24h": 220160.44247881137
+    }
+  ],
+  "telegram": "RWA WIRE // MARKET PULSE\n\nTracked RWA tokens are mixed over 24h.\nBreadth: 3 up / 7 down\nBasket: avg +0.1% · median -2.0%\n\nTop movers\n▲ GFI +19.1% · $0.0078\n▲ POLYX +0.6% · $0.0231\n▲ CPOOL +0.1% · $0.0135\n\nWeakest movers\n▼ OM -3.1% · $0.0012\n▼ ONDO -3.9% · $0.1524\n▼ CFG -4.2% · $0.0575\n\nMARKET READ\nBreadth is split with 3/10 tracked assets positive. GFI is the standout move at +19.1%. Dispersion is elevated: 23.3 percentage points separate the strongest and weakest tracked assets.\n\nData: CoinGecko · 24h change",
+  "x": "RWA WIRE // MARKET PULSE\n\nRWA basket: +0.1% avg · 3/10 green\nGFI +19.1% | POLYX +0.6% | CPOOL +0.1%\n\nMixed tape: 3 green, 7 red across 10 tracked assets. GFI leads at +19.1%.\n\nData: CoinGecko"
+}
