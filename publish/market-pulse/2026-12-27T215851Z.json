@@ -1,0 +1,126 @@
+{
+  "version": "2.1",
+  "generatedAt": "2026-12-27T21:58:51Z",
+  "status": "dry_run",
+  "source": "CoinGecko",
+  "sourceFetchedAt": "2026-12-27T21:58:51.669322Z",
+  "assetCount": 10,
+  "basket": {
+    "average24h": -1.129402571993426,
+    "median24h": -0.24689258067698616,
+    "up": 4,
+    "down": 6,
+    "flat": 0,
+    "spreadPctPoints": 16.94675152060463
+  },
+  "leader": {
+    "id": "centrifuge",
+    "symbol": "CFG",
+    "name": "Centrifuge",
+    "price": 0.061387,
+    "change24h": 6.734755326923827,
+    "volume24h": 1040677.208193968
+  },
+  "weakest": {
+    "id": "goldfinch",
+    "symbol": "GFI",
+    "name": "Goldfinch",
+    "price": 0.00630534,
+    "change24h": -10.2119961936808,
+    "volume24h": 304840.37469136575
+  },
+  "highestVolume": {
+    "id": "chainlink",
+    "symbol": "LINK",
+    "name": "Chainlink",
+    "price": 7.78,
+    "change24h": -0.25746135524774355,
+    "volume24h": 98216328.58979183
+  },
+  "marketRead": "Breadth is split with 4/10 tracked assets positive. Dispersion is elevated: 16.9 percentage points separate the strongest and weakest tracked assets. LINK has the highest reported 24h volume in the tracked basket at $98.2M.",
+  "xMarketRead": "Mixed tape: 4 green, 6 red across 10 tracked assets. Performance spread: 16.9 pts.",
+  "assets": [
+    {
+      "id": "centrifuge",
+      "symbol": "CFG",
+      "name": "Centrifuge",
+      "price": 0.061387,
+      "change24h": 6.734755326923827,
+      "volume24h": 1040677.208193968
+    },
+    {
+      "id": "maple-finance",
+      "symbol": "SYRUP",
+      "name": "Maple",
+      "price": 0.068995,
+      "change24h": 1.2257715520148866,
+      "volume24h": 3654921.9320906475
+    },
+    {
+      "id": "polymesh",
+      "symbol": "POLYX",
+      "name": "Polymesh",
+      "price": 0.02322802,
+      "change24h": 0.9675894509988948,
+      "volume24h": 406368.1915957343
+    },
+    {
+      "id": "ondo-finance",
+      "symbol": "ONDO",
+      "name": "Ondo",
+      "price": 0.15366,
+      "change24h": 0.22067943399362586,
+      "volume24h": 45307063.14739181
+    },
+    {
+      "id": "mantra-dao",
+      "symbol": "OM",
+      "name": "MANTRA",
+      "price": 0.0011887,
+      "change24h": -0.23632380610622877,
+      "volume24h": 1465516.3249728351
+    },
+    {
+      "id": "chainlink",
+      "symbol": "LINK",
+      "name": "Chainlink",
+      "price": 7.78,
+      "change24h": -0.25746135524774355,
+      "volume24h": 98216328.58979183
+    },
+    {
+      "id": "zebec-protocol",
+      "symbol": "ZBCN",
+      "name": "Zebec",
+      "price": 0.00139095,
+      "change24h": -0.6421848744296298,
+      "volume24h": 7725141.185296135
+    },
+    {
+      "id": "plume",
+      "symbol": "PLUME",
+      "name": "Plume",
+      "price": 0.00858831,
+      "change24h": -2.1938253040189646,
+      "volume24h": 4711584.391887722
+    },
+    {
+      "id": "clearpool",
+      "symbol": "CPOOL",
+      "name": "Clearpool",
+      "price": 0.0125952,
+      "change24h": -6.901029950382126,
+      "volume24h": 11095.209628998931
+    },
+    {
+      "id": "goldfinch",
+      "symbol": "GFI",
+      "name": "Goldfinch",
+      "price": 0.00630534,
+      "change24h": -10.2119961936808,
+      "volume24h": 304840.37469136575
+    }
+  ],
+  "telegram": "RWA WIRE // MARKET PULSE\n\nTracked RWA tokens are mixed over 24h.\nBreadth: 4 up / 6 down\nBasket: avg -1.1% · median -0.2%\n\nTop movers\n▲ CFG +6.7% · $0.0614\n▲ SYRUP +1.2% · $0.0690\n▲ POLYX +1.0% · $0.0232\n\nWeakest movers\n▼ PLUME -2.2% · $0.0086\n▼ CPOOL -6.9% · $0.0126\n▼ GFI -10.2% · $0.0063\n\nMARKET READ\nBreadth is split with 4/10 tracked assets positive. Dispersion is elevated: 16.9 percentage points separate the strongest and weakest tracked assets. LINK has the highest reported 24h volume in the tracked basket at $98.2M.\n\nData: CoinGecko · 24h change",
+  "x": "RWA WIRE // MARKET PULSE\n\nRWA basket: -1.1% avg · 4/10 green\nCFG +6.7% | SYRUP +1.2% | POLYX +1.0%\n\nMixed tape: 4 green, 6 red across 10 tracked assets. Performance spread: 16.9 pts.\n\nData: CoinGecko"
+}
