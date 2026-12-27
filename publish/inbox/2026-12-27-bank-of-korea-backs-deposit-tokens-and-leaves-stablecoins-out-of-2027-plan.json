@@ -1,23 +1,37 @@
 {
-  "title": "Bank of Korea backs deposit tokens and leaves stablecoins out of 2027 plan",
-  "description": "Bank of Korea backs deposit tokens and leaves stablecoins out of 2027 plan",
-  "why_it_matters": "",
+  "title": "Bank of Korea Sets February Expansion for Deposit-Token Pilot to 500,000 Users",
+  "slug": "bank-of-korea-sets-february-expansion-for-deposit-token-pilot-to-500000-users",
+  "description": "The Bank of Korea plans a larger Project Hangang trial in February 2027, adding two banks and lifting the participant ceiling fivefold.",
+  "why_it_matters": "The expansion would test tokenized deposits across a wider banking and merchant network, while keeping the initiative at pilot stage rather than declaring a commercial launch.",
   "pubDate": "2026-12-27",
   "category": "news",
+  "reviewCategory": "news",
   "tags": [
-    "Tokenization",
+    "Tokenized Deposits",
+    "South Korea",
     "Institutions",
+    "Project Hangang",
     "News Watch"
   ],
   "keyTakeaways": [
-    "Bank of Korea backs deposit tokens and leaves stablecoins out of 2027 plan",
-    ""
+    "Project Hangang's next live phase is planned for February 2027.",
+    "The Bank of Korea plans to increase participating banks from seven to nine and the participant cap from 100,000 to 500,000.",
+    "BNK Kyongnam Bank and iM Bank are named as incoming participants.",
+    "The policy plan describes groundwork for tokenized deposits and wholesale digital currency, not a commercial launch."
   ],
-  "body": "Bank of Korea backs deposit tokens and leaves stablecoins out of 2027 plan",
+  "body": "The Bank of Korea plans to expand Project Hangang, its deposit-token and wholesale central bank digital currency experiment, with a second phase of real-world transactions scheduled for February 2027. In its 2027 monetary policy plan, published on December 27, the central bank says it will lay the groundwork for practical use of tokenized deposits and wholesale digital currency. The planned pilot expansion raises the number of participating commercial banks from seven to nine and the maximum number of participants from 100,000 to 500,000. The Bank also intends to widen the places where the tokens can be used. TokenPost reports that BNK Kyongnam Bank and iM Bank are set to join the existing group. The report also describes the interbank settlement design: a sender's deposit token is destroyed, banks settle using wholesale central bank digital currency, and the receiving bank issues a replacement token to the recipient. These steps describe a larger pilot and preparation for possible future commercialization, not a public commercial launch. The distinction matters because broader testing can reveal operational and settlement requirements without proving that the system is ready for unrestricted use.",
   "sources": [
     {
-      "name": "Startup Fortune",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM0RWMWZNaURMWEVjTzVyVVpDUnNEVXN2Mi1VVndkU2JZUzJBYXk1ZlFsWTlNQWItcFBkQTdRSzZVbjU4Yjd5UXVXRnEzT3NvRWdIRk9MbFpZWTByWG5YUF93eG1NNDF3Z3ZuM0JXT0ZPblgyVWNBX0xELUszNE1MbVJxdWQtS0NrbEdZNTJGbEp2UmRjWU9ZM3E5ZFJjNUREZDdCWQ?oc=5"
+      "name": "Bank of Korea — Monetary Policy for 2027",
+      "url": "https://www.bok.or.kr/eng/bbs/E0000634/view.do?depth=400069&menuNo=400069&nttId=11068192&oldMenuNo=400007&programType=newsDataEng&relate=Y"
+    },
+    {
+      "name": "TokenPost — Bank of Korea Plans to Expand Deposit Token Pilot to 500,000 Users",
+      "url": "https://www.tokenpost.com/news/regulation/82631"
+    },
+    {
+      "name": "SBS News — Bank of Korea 2027 Monetary and Credit Policy Direction",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008911242"
     }
   ],
   "newsWatch": {
@@ -27,14 +41,58 @@
     "discoveredAt": "2026-12-27T12:07:17.994238+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
-    "contentStatus": "needs-source-enrichment",
+    "contentStatus": "source-reviewed",
     "discoveryMode": "high-trust-headline"
   },
   "sourceReview": {
-    "status": "held",
+    "status": "verified",
     "method": "source-enrichment-v1",
     "reviewedBy": "RWA Wire Source Review",
-    "reviewedAt": "2026-12-27T14:18:12Z",
-    "reason": "The Bank of Korea's official 2027 policy page was readable, but its linked full PDF was inaccessible. TokenPost's full-text report was readable; the News1 English page was explicitly an AI translation with a reliability disclaimer, and its Korean original page exposed only the headline/summary rather than the full report. The required primary full document or two independently readable full-text reports could therefore not be verified. Retry after six hours."
+    "reviewedAt": "2026-12-27T20:18:34Z",
+    "sources": [
+      {
+        "url": "https://www.bok.or.kr/eng/bbs/E0000634/view.do?depth=400069&menuNo=400069&nttId=11068192&oldMenuNo=400007&programType=newsDataEng&relate=Y",
+        "publishedAt": "2026-12-27",
+        "checkedAt": "2026-12-27T20:18:34Z",
+        "kind": "primary",
+        "access": "full-text"
+      },
+      {
+        "url": "https://www.tokenpost.com/news/regulation/82631",
+        "publishedAt": "2026-12-27",
+        "checkedAt": "2026-12-27T20:18:34Z",
+        "kind": "news",
+        "access": "full-text"
+      },
+      {
+        "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008911242",
+        "publishedAt": "2026-12-27",
+        "checkedAt": "2026-12-27T20:18:34Z",
+        "kind": "news",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "The Bank of Korea's 2027 policy plan says it will prepare the payment infrastructure needed for tokenized deposits and wholesale digital currency.",
+        "sourceUrl": "https://www.bok.or.kr/eng/bbs/E0000634/view.do?depth=400069&menuNo=400069&nttId=11068192&oldMenuNo=400007&programType=newsDataEng&relate=Y",
+        "anchor": "lay the foundation for a practical application"
+      },
+      {
+        "claim": "The next Project Hangang phase is planned for February 2027, with participating banks rising from seven to nine and the participant ceiling increasing from 100,000 to 500,000.",
+        "sourceUrl": "https://news.sbs.co.kr/english/article.do?news_id=N1008911242",
+        "anchor": "from seven to nine"
+      },
+      {
+        "claim": "TokenPost identifies BNK Kyongnam Bank and iM Bank as two banks set to join the existing Project Hangang participants.",
+        "sourceUrl": "https://www.tokenpost.com/news/regulation/82631",
+        "anchor": "BNK Kyongnam Bank and iM Bank"
+      },
+      {
+        "claim": "TokenPost describes interbank settlement in which the sender's token is destroyed, banks settle with wholesale CBDC, and the recipient bank issues a new token.",
+        "sourceUrl": "https://www.tokenpost.com/news/regulation/82631",
+        "anchor": "the sender’s token is destroyed"
+      }
+    ]
   }
 }
