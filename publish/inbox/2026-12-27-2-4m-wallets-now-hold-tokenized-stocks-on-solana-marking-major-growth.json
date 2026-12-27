@@ -29,5 +29,11 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "held",
+    "method": "source-enrichment-v1",
+    "reviewedAt": "2026-12-27T23:11:47Z",
+    "reason": "The headline's 2.4M figure is currently traceable to Solana's year-end social roundup and secondary reports, but no accessible full-text primary methodology or independent full-text source establishes whether the count represents unique wallets, holder addresses, or holder accounts, nor the exact measurement cutoff. A Dec. 19 CryptoSlate report separately cites Birdeye's 2.35M holding addresses, so the new figure may be a subsequent network-reported update rather than independently comparable wallet adoption. Do not publish until the metric definition, cutoff and underlying source are verified; retry after six hours."
   }
 }
