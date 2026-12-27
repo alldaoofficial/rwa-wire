@@ -97,7 +97,8 @@
         "sourceUrl": "https://cryptomode.com/news/dtcc-tokenized-securities-pass-100-after-launch/",
         "anchor": "backed 1:1 by securities"
       }
-    ]
+    ],
+    "contentSha256": "6cc6376dda19f4ba9ff19ddc6120eaa83929db7320ab6286a2fa328b3a87d1d7"
   },
   "slug": "dtcc-expands-tokenization-eligibility-to-more-than-100-securities",
   "reviewCategory": "news"
