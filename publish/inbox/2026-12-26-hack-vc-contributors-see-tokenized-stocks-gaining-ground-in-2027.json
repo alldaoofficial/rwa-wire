@@ -33,7 +33,7 @@
     "discoveredAt": "2026-12-26T05:37:19.532389+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
-    "contentStatus": "needs-source-enrichment",
+    "contentStatus": "source-reviewed",
     "discoveryMode": "watchlist-research"
   },
   "sourceReview": {
@@ -84,6 +84,7 @@
         "sourceUrl": "https://econotimes.com/Hack-VC-Contributor-Sees-Liquidity-Shaping-Tokenized-Stock-Competition-1789870",
         "anchor": "disclose selected payments while keeping others private"
       }
-    ]
+    ],
+    "contentSha256": "1f3c0b2835d9c00b4763d48559ff347b879282abf51e306b3376b107dafdb1f3"
   }
 }
