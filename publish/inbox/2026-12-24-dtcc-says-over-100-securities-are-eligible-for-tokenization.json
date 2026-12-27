@@ -1,23 +1,35 @@
 {
-  "title": "DTCC Says Over 100 Securities Are Eligible for Tokenization",
-  "description": "DTCC Says Over 100 Securities Are Eligible for Tokenization",
-  "why_it_matters": "",
+  "title": "DTCC Expands Tokenization Eligibility to More Than 100 Securities",
+  "description": "DTCC said on December 24 that its tokenization service now covers more than 100 eligible securities, up from 34 at launch, while transfers remain limited to registered wallets.",
+  "why_it_matters": "The larger eligible roster widens the range of securities institutions may convert, but eligibility is not evidence of issuance or trading demand; the distinction matters when measuring adoption.",
   "pubDate": "2026-12-24",
   "category": "news",
   "tags": [
+    "DTCC",
     "Tokenization",
-    "Institutions",
+    "Institutional Finance",
+    "Securities",
     "News Watch"
   ],
   "keyTakeaways": [
-    "DTCC Says Over 100 Securities Are Eligible for Tokenization",
-    ""
+    "DTCC reported more than 100 securities eligible for its tokenization service on December 24, compared with 34 at the October 28 launch.",
+    "The count measures securities eligible for conversion, not the number or value of tokens actually issued.",
+    "Eligible DTC participants can convert securities held at DTC into tokenized entitlements backed one-to-one by the underlying holdings.",
+    "Transfers are restricted to DTC-registered wallets on the same supported network; cross-chain conversion is not yet available."
   ],
-  "body": "DTCC Says Over 100 Securities Are Eligible for Tokenization",
+  "body": "The Depository Trust & Clearing Corporation said on December 24 that more than 100 securities are now eligible for its Tokenization Service, up from 34 when the service launched on October 28, 2026. The update expands the range of assets that participating firms may convert, but it does not disclose how many securities have actually been tokenized or the value of tokens issued. The Defiant reported that the eligibility figure counts instruments firms can convert if they hold the relevant positions at the Depository Trust Company, rather than completed tokenization activity. CryptoMode separately reported that the expanded roster covers U.S. equities, exchange-traded funds and Treasuries. DTCC's service documentation says eligible DTC participants can mint tokenized entitlements backed one-to-one by securities held in DTC custody. Those tokens can move around the clock between DTC-registered wallets on supported networks, while the underlying securities remain within DTC's custody framework. The service launched on Canton Network and DTCC's private Besu network. DTCC's public materials describe the launch scope and operating model, but the December 24 update did not identify each newly eligible security. The milestone therefore shows broader institutional access to tokenization, not proof of broad market usage.",
   "sources": [
     {
-      "name": "The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTmxyMXdKcjdsdWl1ZHJ1VEo3RVNtV1N1TE9wZnU2SlE1NXlrcXhUenhXemM3eDFvNmRxZG9VTEkxV253TUZZaHh0RnJPNm9keWJRdlFYeHBoUWVRUlkzb092ODNtcFMzSlVWWDlHbFlrRmpKYWFxY3MwT0hGS2RRSHIyRklHMTB4TXFHbl9iVEk0STRPeFM1NWQwLWZralJMMUZCQy1DcHVZa3ZIVEE?oc=5"
+      "name": "The Defiant — DTCC Says Over 100 Securities Are Eligible for Tokenization",
+      "url": "https://thedefiant.io/converge/tradfi-and-fintech/dtcc-says-over-100-securities-are-eligible-for-tokenization"
+    },
+    {
+      "name": "CryptoMode — DTCC Tokenized Securities Pass 100 Less Than Two Months After Launch",
+      "url": "https://cryptomode.com/news/dtcc-tokenized-securities-pass-100-after-launch/"
+    },
+    {
+      "name": "DTCC — Tokenization Hub",
+      "url": "https://www.dtcc.com/products-and-services/digital-assets/tokenization/hub"
     }
   ],
   "newsWatch": {
@@ -27,14 +39,66 @@
     "discoveredAt": "2026-12-26T09:37:20.983480+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
-    "contentStatus": "needs-source-enrichment",
+    "contentStatus": "source-reviewed",
     "discoveryMode": "watchlist-research"
   },
   "sourceReview": {
-    "status": "held",
+    "status": "verified",
     "method": "source-enrichment-v1",
     "reviewedBy": "RWA Wire Source Review",
-    "reviewedAt": "2026-12-27T15:18:37Z",
-    "reason": "The Defiant's full-text report was readable and identifies DTCC's December 24 X post as the announcement, but the linked original DTCC post (https://x.com/The_DTCC/status/2136100326109282694) was inaccessible. Other accessible coverage did not establish a second independent, reputable full-text report with sufficient distinct reporting; the discovery headline alone is not evidence. Retry after six hours."
-  }
+    "reviewedAt": "2026-12-27T21:11:47Z",
+    "independentReporting": true,
+    "sources": [
+      {
+        "url": "https://thedefiant.io/converge/tradfi-and-fintech/dtcc-says-over-100-securities-are-eligible-for-tokenization",
+        "publishedAt": "2026-12-24",
+        "checkedAt": "2026-12-27T21:11:47Z",
+        "kind": "news",
+        "access": "full-text"
+      },
+      {
+        "url": "https://cryptomode.com/news/dtcc-tokenized-securities-pass-100-after-launch/",
+        "publishedAt": "2026-12-24",
+        "checkedAt": "2026-12-27T21:11:47Z",
+        "kind": "news",
+        "access": "full-text"
+      },
+      {
+        "url": "https://www.dtcc.com/products-and-services/digital-assets/tokenization/hub",
+        "publishedAt": "2026-10-28",
+        "checkedAt": "2026-12-27T21:11:47Z",
+        "kind": "primary",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "DTCC reported on December 24 that more than 100 securities were eligible for its tokenization service, compared with 34 at the October 28 launch.",
+        "sourceUrl": "https://thedefiant.io/converge/tradfi-and-fintech/dtcc-says-over-100-securities-are-eligible-for-tokenization",
+        "anchor": "more than 100 securities"
+      },
+      {
+        "claim": "The eligibility count measures securities participating firms may convert, not the value or volume already tokenized.",
+        "sourceUrl": "https://thedefiant.io/converge/tradfi-and-fintech/dtcc-says-over-100-securities-are-eligible-for-tokenization",
+        "anchor": "not the value or volume"
+      },
+      {
+        "claim": "The service allows eligible DTC participants to tokenize selected assets held at DTC during a three-year authorization period.",
+        "sourceUrl": "https://www.dtcc.com/products-and-services/digital-assets/tokenization/hub",
+        "anchor": "during a three-year authorization period"
+      },
+      {
+        "claim": "DTCC launched its Tokenization Service in production on October 28, 2026, after a live production demonstration on July 15.",
+        "sourceUrl": "https://www.dtcc.com/products-and-services/digital-assets/tokenization/hub",
+        "anchor": "launched DTS in production on October 28"
+      },
+      {
+        "claim": "CryptoMode reports that tokenized entitlements are backed one-to-one by DTC-custodied securities and transfers are limited to registered wallets.",
+        "sourceUrl": "https://cryptomode.com/news/dtcc-tokenized-securities-pass-100-after-launch/",
+        "anchor": "backed 1:1 by securities"
+      }
+    ]
+  },
+  "slug": "dtcc-expands-tokenization-eligibility-to-more-than-100-securities",
+  "reviewCategory": "news"
 }
