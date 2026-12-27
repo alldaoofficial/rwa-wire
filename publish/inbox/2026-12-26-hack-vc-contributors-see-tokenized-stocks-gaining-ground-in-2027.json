@@ -1,7 +1,7 @@
 {
-  "title": "Hack VC Contributors See Tokenized Stocks Gaining Ground in 2027",
-  "description": "Hack VC Contributors See Tokenized Stocks Gaining Ground in 2027",
-  "why_it_matters": "",
+  "title": "Hack VC Sees Tokenized Stocks Scaling in 2027, With Liquidity as the Test",
+  "description": "Hack VC contributors expect tokenized equities to expand in 2027, while warning that trading depth, reliable exits and product structure may decide which platforms retain users.",
+  "why_it_matters": "The outlook shifts attention from issuance headlines to market quality: investors may compare venues by whether tokens can trade and redeem reliably during stress.",
   "pubDate": "2026-12-26",
   "category": "news",
   "tags": [
@@ -10,14 +10,20 @@
     "News Watch"
   ],
   "keyTakeaways": [
-    "Hack VC Contributors See Tokenized Stocks Gaining Ground in 2027",
-    ""
+    "Alex Pack expects equities to follow stablecoins as the next RWA category to tokenize at scale.",
+    "Peyman Momeni forecasts perpetual contracts will lead trading volume, while spot funds lead longer-term holdings.",
+    "Liquidity and reliable redemption may decide which issuers retain customers when multiple tokens track the same stock.",
+    "The contributors' statements are forecasts, not evidence that these market outcomes have already occurred."
   ],
-  "body": "Hack VC Contributors See Tokenized Stocks Gaining Ground in 2027",
+  "body": "Hack VC contributors expect tokenized stocks to become a larger part of digital-asset markets in 2027, but their outlook puts the emphasis on what happens after a token is issued. Alex Pack sees equities as the next real-world asset class likely to reach large-scale tokenization after stablecoins. He expects crypto-native platforms to lead trading, while traditional financial firms remain close competitors through specialist tokenization providers. Peyman Momeni draws a distinction between trading and holding: perpetual contracts could account for most activity by volume, while spot funds may hold the largest share of assets kept for at least a year. Momeni also argues that liquidity and dependable redemption will determine which issuers keep customers if several firms tokenize the same stock. The contributors further expect businesses to favor stablecoin payment tools that reveal selected transactions without exposing the rest of their books. These are individual forecasts in a wider 2027 outlook, not confirmed market outcomes; Hack VC also discloses that it or affiliates may hold positions in companies or assets discussed.",
   "sources": [
     {
-      "name": "www.tokenpost.com",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6eS1nTHJkdXo1Vy1lWjdJMXF5UTRhc1pzM2ZzdFhnMGM4a2xoelhVdHFzbXN1ZF9FOUU1WUY2bmI3SENxaEVaOEFmR3NWM2doT1dhN29abGs?oc=5"
+      "name": "TokenPost",
+      "url": "https://www.tokenpost.com/news/insights/82455"
+    },
+    {
+      "name": "EconoTimes",
+      "url": "https://econotimes.com/Hack-VC-Contributor-Sees-Liquidity-Shaping-Tokenized-Stock-Competition-1789870"
     }
   ],
   "newsWatch": {
@@ -29,5 +35,55 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "verified",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-27T15:18:37Z",
+    "independentReporting": true,
+    "sources": [
+      {
+        "url": "https://www.tokenpost.com/news/insights/82455",
+        "publishedAt": "2026-12-26",
+        "checkedAt": "2026-12-27T15:18:37Z",
+        "kind": "news",
+        "access": "full-text"
+      },
+      {
+        "url": "https://econotimes.com/Hack-VC-Contributor-Sees-Liquidity-Shaping-Tokenized-Stock-Competition-1789870",
+        "publishedAt": "2026-12-26",
+        "checkedAt": "2026-12-27T15:18:37Z",
+        "kind": "news",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "Hack VC's annual outlook contains more than 30 individual predictions grouped across seven subject areas.",
+        "sourceUrl": "https://www.tokenpost.com/news/insights/82455",
+        "anchor": "more than 30 predictions across seven areas"
+      },
+      {
+        "claim": "Contributor Alex Pack expects stocks to follow stablecoins as the next real-world asset class tokenized at scale.",
+        "sourceUrl": "https://www.tokenpost.com/news/insights/82455",
+        "anchor": "stocks to be the next real-world asset"
+      },
+      {
+        "claim": "Peyman Momeni expects perpetual contracts to dominate RWA trading volume while spot funds lead assets held at least one year.",
+        "sourceUrl": "https://www.tokenpost.com/news/insights/82455",
+        "anchor": "spot funds lead in assets held"
+      },
+      {
+        "claim": "Momeni identifies liquidity and reliable redemptions as factors that could determine which issuers retain customers when several tokens represent one stock.",
+        "sourceUrl": "https://econotimes.com/Hack-VC-Contributor-Sees-Liquidity-Shaping-Tokenized-Stock-Competition-1789870",
+        "anchor": "liquidity and reliable redemptions"
+      },
+      {
+        "claim": "He expects businesses to favor stablecoin payment arrangements that reveal selected transactions while preserving privacy for others.",
+        "sourceUrl": "https://econotimes.com/Hack-VC-Contributor-Sees-Liquidity-Shaping-Tokenized-Stock-Competition-1789870",
+        "anchor": "disclose selected payments while keeping others private"
+      }
+    ]
   }
 }
