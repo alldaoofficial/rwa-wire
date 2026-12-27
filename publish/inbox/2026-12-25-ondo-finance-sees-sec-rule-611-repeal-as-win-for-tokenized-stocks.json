@@ -34,7 +34,7 @@
     "discoveredAt": "2026-12-25T05:37:17.014999+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
-    "contentStatus": "needs-source-enrichment",
+    "contentStatus": "source-reviewed",
     "discoveryMode": "watchlist-research"
   },
   "sourceReview": {
@@ -79,6 +79,7 @@
         "sourceUrl": "https://www.federalregister.gov/documents/2026/12/23/2026-26206/the-trade-through-rule-and-locked-and-crossed-markets-provisions-of-regulation-nms",
         "anchor": "effective June 21, 2027"
       }
-    ]
+    ],
+    "contentSha256": "875b5e24cd9bc76bcaa38bda657abb35da82f23eac39d326f6738dcab9b5c75a"
   }
 }
