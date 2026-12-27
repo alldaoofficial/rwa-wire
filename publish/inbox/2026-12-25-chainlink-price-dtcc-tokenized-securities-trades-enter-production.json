@@ -34,7 +34,7 @@
     "status": "held",
     "method": "source-enrichment-v1",
     "reviewedBy": "RWA Wire Source Review",
-    "reviewedAt": "2026-12-25T19:10:39Z",
-    "reason": "DTCC's original release dates the production trades to July 15, 2026; December coverage appears retrospective, and no new December 25 production event was established. https://www.dtcc.com/press-releases/2026/dtcc-turns-tokenization-into-reality"
+    "reviewedAt": "2026-12-27T16:18:44Z",
+    "reason": "The underlying DTCC production trades occurred on 2026-07-15, not on the discovery date. DTCC's own July 15 release confirms that date and lists the production use cases; its current Tokenization Hub separately says the service launched on 2026-10-28. Chainlink's December 24 recap is retrospective and does not establish a new December 25 production event. The inbox headline therefore misdates an older milestone; do not publish it as breaking news. Recheck only after six hours if a distinct new event is identified."
   }
 }
