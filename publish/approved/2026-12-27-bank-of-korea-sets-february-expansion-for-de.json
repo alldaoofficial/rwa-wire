@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-27-bank-of-korea-sets-february-expansion-for-de",
+  "title": "Bank of Korea Sets February Expansion for Deposit-Token Pilot to 500,000 Users",
+  "category": "NEWS",
+  "why_it_matters": "The expansion would test tokenized deposits across a wider banking and merchant network, while keeping the initiative at pilot stage rather than declaring a commercial launch.",
+  "article_url": "https://therwawire.com/news/bank-of-korea-sets-february-expansion-for-deposit-token-pilot-to-500000-users/",
+  "image_url": "https://therwawire.com/images/news/bank-of-korea-sets-february-expansion-for-deposit-token-pilot-to-500000-users.svg",
+  "caption": "RWA WIRE // NEWS\n\nBank of Korea Sets February Expansion for Deposit-Token Pilot to 500,000 Users\n\nThe Bank of Korea plans a larger Project Hangang trial in February 2027, adding two banks and lifting the participant ceiling fivefold.\n\nFull analysis →\nhttps://therwawire.com/news/bank-of-korea-sets-february-expansion-for-deposit-token-pilot-to-500000-users/",
+  "distribution": {
+    "telegram": "RWA WIRE // NEWS\n\nBank of Korea Sets February Expansion for Deposit-Token Pilot to 500,000 Users\n\nThe Bank of Korea plans a larger Project Hangang trial in February 2027, adding two banks and lifting the participant ceiling fivefold.\n\nFull analysis →\nhttps://therwawire.com/news/bank-of-korea-sets-february-expansion-for-deposit-token-pilot-to-500000-users/",
+    "x": "Bank of Korea Sets February Expansion for Deposit-Token Pilot to 500,000 Users\n\nThe Bank of Korea plans a larger Project Hangang trial in February 2027, adding two banks and lifting the participant ceiling fivefold.\n\nhttps://therwawire.com/news/bank-of-korea-sets-february-expansion-for-deposit-token-pilot-to-500000-users/",
+    "breaking": "RWA WIRE // NEWS\n\nBank of Korea Sets February Expansion for Deposit-Token Pilot to 500,000 Users\n\nhttps://therwawire.com/news/bank-of-korea-sets-february-expansion-for-deposit-token-pilot-to-500000-users/",
+    "summary": "The Bank of Korea plans a larger Project Hangang trial in February 2027, adding two banks and lifting the participant ceiling fivefold."
+  },
+  "sources": [
+    {
+      "name": "Bank of Korea — Monetary Policy for 2027",
+      "url": "https://www.bok.or.kr/eng/bbs/E0000634/view.do?depth=400069&menuNo=400069&nttId=11068192&oldMenuNo=400007&programType=newsDataEng&relate=Y"
+    },
+    {
+      "name": "TokenPost — Bank of Korea Plans to Expand Deposit Token Pilot to 500,000 Users",
+      "url": "https://www.tokenpost.com/news/regulation/82631"
+    },
+    {
+      "name": "SBS News — Bank of Korea 2027 Monetary and Credit Policy Direction",
+      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008911242"
+    }
+  ],
+  "automaticApproval": {
+    "method": "verified-rwa-policy-v1",
+    "sourceBrief": "publish/inbox/2026-12-27-bank-of-korea-backs-deposit-tokens-and-leaves-stablecoins-out-of-2027-plan.json",
+    "contentSha256": "ad56d2fe2d6b887d2287a9b12b71cf65d442f083c5f6da26de3a377d4355c7a6",
+    "approvedAt": "2026-12-27T20:20:34.282616+00:00"
+  }
+}
