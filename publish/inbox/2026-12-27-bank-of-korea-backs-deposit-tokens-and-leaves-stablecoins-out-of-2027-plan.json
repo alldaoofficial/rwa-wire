@@ -29,5 +29,12 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "high-trust-headline"
+  },
+  "sourceReview": {
+    "status": "held",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-27T14:18:12Z",
+    "reason": "The Bank of Korea's official 2027 policy page was readable, but its linked full PDF was inaccessible. TokenPost's full-text report was readable; the News1 English page was explicitly an AI translation with a reliability disclaimer, and its Korean original page exposed only the headline/summary rather than the full report. The required primary full document or two independently readable full-text reports could therefore not be verified. Retry after six hours."
   }
 }
