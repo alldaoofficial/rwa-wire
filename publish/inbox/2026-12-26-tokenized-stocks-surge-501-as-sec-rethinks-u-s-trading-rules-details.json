@@ -29,5 +29,12 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "duplicate",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-28T03:12:54Z",
+    "reason": "Duplicate underlying SEC Regulation NMS rescission event already covered by the verified inbox story 'SEC Rescinds Rules 611 and 610(e), Setting June 2027 Start for Market Changes' (2026-12-25-ondo-finance-sees-sec-rule-611-repeal-as-win-for-tokenized-stocks.json). The 501% tokenized-stock market-value statistic is additional context, not a separate regulatory event; retain the existing verified coverage rather than create a second article."
   }
 }
