@@ -33,7 +33,7 @@
   "sourceReview": {
     "status": "held",
     "method": "source-enrichment-v1",
-    "reviewedAt": "2026-12-27T23:11:47Z",
-    "reason": "The headline's 2.4M figure is currently traceable to Solana's year-end social roundup and secondary reports, but no accessible full-text primary methodology or independent full-text source establishes whether the count represents unique wallets, holder addresses, or holder accounts, nor the exact measurement cutoff. A Dec. 19 CryptoSlate report separately cites Birdeye's 2.35M holding addresses, so the new figure may be a subsequent network-reported update rather than independently comparable wallet adoption. Do not publish until the metric definition, cutoff and underlying source are verified; retry after six hours."
+    "reviewedAt": "2026-12-28T05:16:02Z",
+    "reason": "The six-hour retry window has elapsed, so the item was rechecked. CryptoNews provided one readable full-length report (published Dec 28, 2026) with the 2.4M-versus-98K year-end comparison, approximately $670M tokenized-equity supply, NVDAx at 250,000 holders and Backpack at 200 live tokenized US stocks. However, the Solana primary post at https://x.com/solana/status/2137219216835326169 remains inaccessible on direct retrieval; Tree News exposes only a three-line reproduction, not the full original post. Coinfinite's Dec 27 page contains only two sentences and is not an independent full-text report. Birdeye's Dec 23 report independently documents a different Dec 7 snapshot: 1,929,061 holder accounts across 769,543 wallets, with 248,143 wallets holding at least $1. It does not validate the later 2.4M figure or its measurement cutoff. The 2.4M count therefore remains insufficiently sourced and cannot be equated with unique investors. Hold for another six-hour retry; do not create an article or change publication flags."
   }
 }
