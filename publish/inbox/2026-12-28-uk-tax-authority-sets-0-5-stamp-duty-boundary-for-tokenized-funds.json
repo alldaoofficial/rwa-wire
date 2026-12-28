@@ -35,7 +35,7 @@
     "discoveredAt": "2026-12-28T16:18:31.498839+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
-    "contentStatus": "needs-source-enrichment",
+    "contentStatus": "source-reviewed",
     "discoveryMode": "watchlist-research"
   },
   "sourceReview": {
@@ -85,6 +85,7 @@
         "sourceUrl": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75000",
         "anchor": "economic rights and fund structure"
       }
-    ]
+    ],
+    "contentSha256": "c7c1a7a5bef239a95d0a5716d4e0e19bda25b6d4f499ac29be46876068001fc2"
   }
 }
