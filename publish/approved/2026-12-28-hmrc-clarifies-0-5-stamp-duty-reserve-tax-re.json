@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-28-hmrc-clarifies-0-5-stamp-duty-reserve-tax-re",
+  "title": "HMRC Clarifies 0.5% Stamp Duty Reserve Tax Relief for Tokenized Fund Transfers",
+  "category": "NEWS",
+  "why_it_matters": "The clarification makes the fund's legal ownership register and transfer notification process central to tokenized fund operations, giving issuers and infrastructure providers a concrete compliance requirement rather than a blockchain-specific tax exemption.",
+  "article_url": "https://therwawire.com/news/hmrc-clarifies-0-5-stamp-duty-reserve-tax-relief-for-tokenized-fund-transfers/",
+  "image_url": "https://therwawire.com/images/news/hmrc-clarifies-0-5-stamp-duty-reserve-tax-relief-for-tokenized-fund-transfers.svg",
+  "caption": "RWA WIRE // NEWS\n\nHMRC Clarifies 0.5% Stamp Duty Reserve Tax Relief for Tokenized Fund Transfers\n\nUpdated UK tax guidance explains when transfers of tokenized fund units can qualify for existing stamp duty reserve tax relief, and when register handling may leave a 0.5% charge in scope.\n\nFull analysis →\nhttps://therwawire.com/news/hmrc-clarifies-0-5-stamp-duty-reserve-tax-relief-for-tokenized-fund-transfers/",
+  "distribution": {
+    "telegram": "RWA WIRE // NEWS\n\nHMRC Clarifies 0.5% Stamp Duty Reserve Tax Relief for Tokenized Fund Transfers\n\nUpdated UK tax guidance explains when transfers of tokenized fund units can qualify for existing stamp duty reserve tax relief, and when register handling may leave a 0.5% charge in scope.\n\nFull analysis →\nhttps://therwawire.com/news/hmrc-clarifies-0-5-stamp-duty-reserve-tax-relief-for-tokenized-fund-transfers/",
+    "x": "HMRC Clarifies 0.5% Stamp Duty Reserve Tax Relief for Tokenized Fund Transfers\n\nUpdated UK tax guidance explains when transfers of tokenized fund units can qualify for existing stamp duty reserve tax relief, and when register handling may leave a 0.5% charge in scope.\n\nhttps://therwawire.com/news/hmrc-clarifies-0-5-stamp-duty-reserve-tax-relief-for-tokenized-fund-transfers/",
+    "breaking": "RWA WIRE // NEWS\n\nHMRC Clarifies 0.5% Stamp Duty Reserve Tax Relief for Tokenized Fund Transfers\n\nhttps://therwawire.com/news/hmrc-clarifies-0-5-stamp-duty-reserve-tax-relief-for-tokenized-fund-transfers/",
+    "summary": "Updated UK tax guidance explains when transfers of tokenized fund units can qualify for existing stamp duty reserve tax relief, and when register handling may leave a 0.5% charge in scope."
+  },
+  "sources": [
+    {
+      "name": "HM Revenue & Customs – CRYPTO75230: SDRT transfers involving the fund manager",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75230"
+    },
+    {
+      "name": "HM Revenue & Customs – CRYPTO75000: Fund tokenisation introduction",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75000"
+    }
+  ],
+  "automaticApproval": {
+    "method": "verified-rwa-policy-v1",
+    "sourceBrief": "publish/inbox/2026-12-28-uk-tax-authority-sets-0-5-stamp-duty-boundary-for-tokenized-funds.json",
+    "contentSha256": "c7c1a7a5bef239a95d0a5716d4e0e19bda25b6d4f499ac29be46876068001fc2",
+    "approvedAt": "2026-12-28T17:13:35.049346+00:00"
+  }
+}
