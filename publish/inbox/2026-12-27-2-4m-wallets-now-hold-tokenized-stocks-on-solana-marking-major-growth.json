@@ -34,7 +34,7 @@
     "discoveredAt": "2026-12-27T22:37:19.672165+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
-    "contentStatus": "needs-source-enrichment",
+    "contentStatus": "source-reviewed",
     "discoveryMode": "watchlist-research"
   },
   "sourceReview": {
@@ -85,6 +85,7 @@
         "sourceUrl": "https://cryptoast.fr/solana-sol-bilan-2026-tokenisation-records-post-quantique/",
         "anchor": "la création et le rachat instantanés"
       }
-    ]
+    ],
+    "contentSha256": "d35b89b169404c01f6d0977d76f01749753927d51a8d5cdac3dfaf09ddf37188"
   }
 }
