@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-28-solana-tokenized-stock-wallets-reach-2-4-mil",
+  "title": "Solana Tokenized Stock Wallets Reach 2.4 Million, but Addresses Are Not Investors",
+  "category": "NEWS",
+  "why_it_matters": "The figures show wider on-chain distribution, but wallet counts do not measure unique investors or capital committed; comparable dated supply and holder data remain essential.",
+  "article_url": "https://therwawire.com/news/solana-tokenized-stock-wallets-reach-2-4-million-but-addresses-are-not-investors/",
+  "image_url": "https://therwawire.com/images/news/solana-tokenized-stock-wallets-reach-2-4-million-but-addresses-are-not-investors.svg",
+  "caption": "RWA WIRE // NEWS\n\nSolana Tokenized Stock Wallets Reach 2.4 Million, but Addresses Are Not Investors\n\nSolana says tokenized-stock wallets climbed from 98,000 to 2.4 million in a year, while reported equity supply reached $670 million and issuer coverage widened.\n\nFull analysis →\nhttps://therwawire.com/news/solana-tokenized-stock-wallets-reach-2-4-million-but-addresses-are-not-investors/",
+  "distribution": {
+    "telegram": "RWA WIRE // NEWS\n\nSolana Tokenized Stock Wallets Reach 2.4 Million, but Addresses Are Not Investors\n\nSolana says tokenized-stock wallets climbed from 98,000 to 2.4 million in a year, while reported equity supply reached $670 million and issuer coverage widened.\n\nFull analysis →\nhttps://therwawire.com/news/solana-tokenized-stock-wallets-reach-2-4-million-but-addresses-are-not-investors/",
+    "x": "Solana Tokenized Stock Wallets Reach 2.4 Million, but Addresses Are Not Investors\n\nSolana says tokenized-stock wallets climbed from 98,000 to 2.4 million in a year, while reported equity supply reached $670 million and issuer coverage widened.\n\nhttps://therwawire.com/news/solana-tokenized-stock-wallets-reach-2-4-million-but-addresses-are-not-investors/",
+    "breaking": "RWA WIRE // NEWS\n\nSolana Tokenized Stock Wallets Reach 2.4 Million, but Addresses Are Not Investors\n\nhttps://therwawire.com/news/solana-tokenized-stock-wallets-reach-2-4-million-but-addresses-are-not-investors/",
+    "summary": "Solana says tokenized-stock wallets climbed from 98,000 to 2.4 million in a year, while reported equity supply reached $670 million and issuer coverage widened."
+  },
+  "sources": [
+    {
+      "name": "CryptoNews – Solana says tokenized-stock wallets jumped 24-fold to 2.4 million in a year",
+      "url": "https://cryptonews.mobile/news/solana-tokenized-stock-wallets-jump-24-fold"
+    },
+    {
+      "name": "Cryptoast – Que s'est-il passé sur Solana cette année ?",
+      "url": "https://cryptoast.fr/solana-sol-bilan-2026-tokenisation-records-post-quantique/"
+    }
+  ],
+  "automaticApproval": {
+    "method": "verified-rwa-policy-v1",
+    "sourceBrief": "publish/inbox/2026-12-27-2-4m-wallets-now-hold-tokenized-stocks-on-solana-marking-major-growth.json",
+    "contentSha256": "d35b89b169404c01f6d0977d76f01749753927d51a8d5cdac3dfaf09ddf37188",
+    "approvedAt": "2026-12-28T18:21:00.609157+00:00"
+  }
+}
