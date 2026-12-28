@@ -1,33 +1,90 @@
 {
-  "title": "UK Tax Authority Sets 0.5% Stamp Duty Boundary for Tokenized Funds",
-  "description": "UK Tax Authority Sets 0.5% Stamp Duty Boundary for Tokenized Funds",
-  "why_it_matters": "",
+  "title": "HMRC Clarifies 0.5% Stamp Duty Reserve Tax Relief for Tokenized Fund Transfers",
+  "description": "Updated UK tax guidance explains when transfers of tokenized fund units can qualify for existing stamp duty reserve tax relief, and when register handling may leave a 0.5% charge in scope.",
+  "why_it_matters": "The clarification makes the fund's legal ownership register and transfer notification process central to tokenized fund operations, giving issuers and infrastructure providers a concrete compliance requirement rather than a blockchain-specific tax exemption.",
   "pubDate": "2026-12-28",
   "category": "news",
   "tags": [
     "Tokenization",
+    "Regulation",
     "Institutions",
     "News Watch"
   ],
   "keyTakeaways": [
-    "UK Tax Authority Sets 0.5% Stamp Duty Boundary for Tokenized Funds",
-    ""
+    "Relief under FA1986/S90(1) applies when the fund is notified of a sale and its register is updated to show the purchaser.",
+    "A 0.5% SDRT charge can arise under FA1986/S87 when a sale is agreed but the fund manager is not notified and the register is not updated.",
+    "HMRC applies the same relief approach to native fund tokens and replication tokens.",
+    "HMRC expects standard tokenisation smart contracts to meet the notification and register-update conditions, while noting that individual arrangements must be assessed on their facts.",
+    "DLT changes how the register and transfers are administered; it does not ordinarily create a separate route for changing legal ownership outside the official register."
   ],
-  "body": "UK Tax Authority Sets 0.5% Stamp Duty Boundary for Tokenized Funds",
+  "body": "HM Revenue & Customs has clarified how the UK's existing Stamp Duty Reserve Tax rules apply to tokenized authorised funds. In guidance updated on 24 December 2026, HMRC says the existing relief under section 90(1) of the Finance Act 1986 can apply when a fund is notified of a sale of units or OEIC shares so that its official register can be updated to identify the new purchaser. The guidance applies this treatment to both native tokens, which are the fund units or shares themselves, and replication tokens that represent existing holdings. A 0.5% SDRT charge can arise under section 87 where a sale is agreed but the fund operator is not notified and the register is not updated. HMRC expects standard tokenisation smart contracts to satisfy the notification and record-update conditions, but says arrangements must be assessed on their facts. It also explains that distributed-ledger technology changes how transfers and registers are administered; it does not ordinarily create a separate way to change legal ownership outside the fund's register. The practical message for tokenized fund operators is that on-chain transfer logic must remain aligned with the legally authoritative ownership record.",
   "sources": [
     {
-      "name": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wVzRFZmZEUjNWM0dkMENsQnh5aFdsSkhCU21OXzQtRnp5X0Zud3hjZWhMaGNINmctVkd6RjVJRkVpTVJxSFBtYnpoX3g1d0psYWVDdktaWWtoZ0RRNW9PSmxYcFd4MDJEQlRpWHlHNFNaX0pfcGc?oc=5"
+      "name": "HM Revenue & Customs – CRYPTO75230: SDRT transfers involving the fund manager",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75230"
+    },
+    {
+      "name": "HM Revenue & Customs – CRYPTO75000: Fund tokenisation introduction",
+      "url": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75000"
     }
   ],
   "newsWatch": {
     "score": 8,
     "priority": "watchlist",
-    "sourceTrust": "unknown",
+    "sourceTrust": "primary",
     "discoveredAt": "2026-12-28T16:18:31.498839+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "verified",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-28T17:12:30Z",
+    "sources": [
+      {
+        "url": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75230",
+        "publishedAt": "2026-12-24",
+        "checkedAt": "2026-12-28T17:11:35Z",
+        "kind": "primary",
+        "access": "full-text"
+      },
+      {
+        "url": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75000",
+        "publishedAt": "2026-12-24",
+        "checkedAt": "2026-12-28T17:11:35Z",
+        "kind": "primary",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "The section 90(1) relief applies when the fund is notified of a sale so its unit or share register can be updated for the purchaser.",
+        "sourceUrl": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75230",
+        "anchor": "no 0.5% SDRT charge"
+      },
+      {
+        "claim": "A 0.5% SDRT charge can arise when the fund manager is not notified and the register is not updated to show the purchaser.",
+        "sourceUrl": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75230",
+        "anchor": "register is not updated"
+      },
+      {
+        "claim": "HMRC applies the section 90(1) relief to native and replication tokens in the same way as non-tokenised funds.",
+        "sourceUrl": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75230",
+        "anchor": "native and replication tokens"
+      },
+      {
+        "claim": "HMRC expects standard tokenisation smart contracts to meet the conditions for relief, subject to the facts of each arrangement.",
+        "sourceUrl": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75230",
+        "anchor": "standard native and replication"
+      },
+      {
+        "claim": "The guidance describes stage-one tokenisation as changing investor records while leaving underlying economic rights and fund structure unchanged.",
+        "sourceUrl": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual/crypto75000",
+        "anchor": "economic rights and fund structure"
+      }
+    ]
   }
 }
