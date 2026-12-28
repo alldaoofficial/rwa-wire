@@ -1,8 +1,8 @@
 {
-  "title": "2.4M Wallets Now Hold Tokenized Stocks on Solana, Marking Major Growth",
-  "description": "2.4M Wallets Now Hold Tokenized Stocks on Solana, Marking Major Growth",
-  "why_it_matters": "",
-  "pubDate": "2026-12-27",
+  "title": "Solana Tokenized Stock Wallets Reach 2.4 Million, but Addresses Are Not Investors",
+  "description": "Solana says tokenized-stock wallets climbed from 98,000 to 2.4 million in a year, while reported equity supply reached $670 million and issuer coverage widened.",
+  "why_it_matters": "The figures show wider on-chain distribution, but wallet counts do not measure unique investors or capital committed; comparable dated supply and holder data remain essential.",
+  "pubDate": "2026-12-28",
   "category": "news",
   "tags": [
     "Tokenization",
@@ -10,14 +10,21 @@
     "News Watch"
   ],
   "keyTakeaways": [
-    "2.4M Wallets Now Hold Tokenized Stocks on Solana, Marking Major Growth",
-    ""
+    "Solana reported 2.4 million wallets holding tokenized stocks at Christmas 2026, compared with 98,000 one year earlier.",
+    "Reported tokenized-equity supply reached about $670 million, 3.5 times the level at the start of 2026; this was a separate December 23 snapshot.",
+    "NVDAx reached 250,000 holders, while Backpack listed 200 live tokenized US stocks on Solana.",
+    "The wallet figure counts addresses, not verified individual investors, and Solana did not publish a counting method or median balance.",
+    "Cryptoast reported that xStocks named Virgo Global and Abra Global as its first Solana xPO issuers, with offerings planned from January 2027."
   ],
-  "body": "2.4M Wallets Now Hold Tokenized Stocks on Solana, Marking Major Growth",
+  "body": "Solana reported that 2.4 million wallets held tokenized stocks on its network at Christmas 2026, up from 98,000 a year earlier. The figures indicate a sharp expansion in the number of addresses holding stock-linked tokens, but they are not a count of individual investors: one person can control several wallets, while an intermediary can custody assets for many customers. Solana also put tokenized-equity supply at about $670 million, roughly 3.5 times its level at the start of the year. That supply figure was reported for December 23, so it should not be treated as a same-day measure alongside the Christmas wallet count. The year-end update also highlighted NVDAx reaching 250,000 holders and Backpack offering 200 live tokenized US stocks on Solana. Cryptoast's separate review of the network's 2026 developments also reported two planned xPO issuers, Virgo Global and Abra Global, for January 2027. The next useful disclosure would be a published wallet-counting method and holder and supply figures measured on the same date.",
   "sources": [
     {
-      "name": "Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lMGhfd3YxQ3RPb1ZYb1d1NTAwSTBJSGJJV3hOb2pHU0RYYXZEOW1NRncxUHRJRFpjNklTMVgzb05xemZqa29BQTBBRWJNZURhNkl4YUUtMFVIVkg0?oc=5"
+      "name": "CryptoNews – Solana says tokenized-stock wallets jumped 24-fold to 2.4 million in a year",
+      "url": "https://cryptonews.mobile/news/solana-tokenized-stock-wallets-jump-24-fold"
+    },
+    {
+      "name": "Cryptoast – Que s'est-il passé sur Solana cette année ?",
+      "url": "https://cryptoast.fr/solana-sol-bilan-2026-tokenisation-records-post-quantique/"
     }
   ],
   "newsWatch": {
@@ -31,9 +38,53 @@
     "discoveryMode": "watchlist-research"
   },
   "sourceReview": {
-    "status": "held",
+    "status": "verified",
     "method": "source-enrichment-v1",
-    "reviewedAt": "2026-12-28T11:17:20Z",
-    "reason": "The six-hour retry interval has elapsed and a fresh review was completed. CryptoNews published a readable full-length report on 2026-12-28 (00:40 UTC) reporting Solana's 2.4M tokenized-stock wallets versus 98K a year earlier, approximately $670M tokenized-equity supply (3.5x the start-2026 level), NVDAx at 250,000 holders, Backpack at 200 live tokenized US stocks, and Birdeye's earlier 2.35M-address snapshot with DEX turnover share falling from 86% in 2025 to 22% in the 2026 period. The Solana primary X post remains inaccessible directly; Tree News reproduces a broad weekly digest but not a separately accessible original post page with verifiable source metadata. Other readable coverage found (Mempool Brief, Exchange.news, Gate) does not provide sufficiently independent original reporting to meet the two-independent-reputable-full-text fallback; some repeat the same Solana social post without independent verification. Birdeye's earlier snapshot is not the same measurement date and cannot validate the Christmas 2.4M figure or its counting method. Therefore the core wallet milestone remains attributable to Solana but not independently verified to the required standard. Keep held; do not alter article content or publication flags."
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-28T18:18:46Z",
+    "independentReporting": true,
+    "sources": [
+      {
+        "url": "https://cryptonews.mobile/news/solana-tokenized-stock-wallets-jump-24-fold",
+        "publishedAt": "2026-12-28",
+        "checkedAt": "2026-12-28T18:18:46Z",
+        "kind": "news",
+        "access": "full-text"
+      },
+      {
+        "url": "https://cryptoast.fr/solana-sol-bilan-2026-tokenisation-records-post-quantique/",
+        "publishedAt": "2026-12-28",
+        "checkedAt": "2026-12-28T18:18:46Z",
+        "kind": "news",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "Solana reported 2.4 million wallets holding tokenized stocks at Christmas 2026, compared with 98,000 at the same point one year earlier.",
+        "sourceUrl": "https://cryptonews.mobile/news/solana-tokenized-stock-wallets-jump-24-fold",
+        "anchor": "2.4 million wallets"
+      },
+      {
+        "claim": "The network's reported tokenized-equity supply was about $670 million, approximately 3.5 times its level at the start of 2026.",
+        "sourceUrl": "https://cryptonews.mobile/news/solana-tokenized-stock-wallets-jump-24-fold",
+        "anchor": "about $670 million"
+      },
+      {
+        "claim": "NVDAx reached 250,000 holders, while Backpack reported 200 live tokenized US stocks on Solana.",
+        "sourceUrl": "https://cryptonews.mobile/news/solana-tokenized-stock-wallets-jump-24-fold",
+        "anchor": "250,000 holders"
+      },
+      {
+        "claim": "Cryptoast reported that xStocks selected Virgo Global and Abra Global as its first Solana xPO issuers, with offerings planned from January 2027.",
+        "sourceUrl": "https://cryptoast.fr/solana-sol-bilan-2026-tokenisation-records-post-quantique/",
+        "anchor": "dès janvier 2027"
+      },
+      {
+        "claim": "Cryptoast reported that Ondo Finance enabled instant creation and redemption of its USDY product on Solana for eligible non-US investors.",
+        "sourceUrl": "https://cryptoast.fr/solana-sol-bilan-2026-tokenisation-records-post-quantique/",
+        "anchor": "la création et le rachat instantanés"
+      }
+    ]
   }
 }
