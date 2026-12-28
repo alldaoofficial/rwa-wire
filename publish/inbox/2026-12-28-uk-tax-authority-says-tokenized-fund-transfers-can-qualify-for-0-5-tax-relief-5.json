@@ -27,7 +27,14 @@
     "discoveredAt": "2026-12-28T19:29:07.041222+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
-    "contentStatus": "needs-source-enrichment",
+    "contentStatus": "duplicate",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "duplicate",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-28T20:14:16Z",
+    "reason": "Duplicate of the already source-reviewed and published HMRC tokenized-fund SDRT guidance story. The same 24 December 2026 HMRC Cryptoassets Manual update, the same section 90(1) register-notification relief, and the same possible 0.5% SDRT charge under section 87 are covered in the existing HMRC article. No separate underlying event or materially distinct development is present."
   }
 }
