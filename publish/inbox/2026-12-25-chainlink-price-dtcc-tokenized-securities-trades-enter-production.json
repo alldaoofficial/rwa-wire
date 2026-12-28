@@ -34,7 +34,7 @@
     "status": "held",
     "method": "source-enrichment-v1",
     "reviewedBy": "RWA Wire Source Review",
-    "reviewedAt": "2026-12-27T16:18:44Z",
-    "reason": "The underlying DTCC production trades occurred on 2026-07-15, not on the discovery date. DTCC's own July 15 release confirms that date and lists the production use cases; its current Tokenization Hub separately says the service launched on 2026-10-28. Chainlink's December 24 recap is retrospective and does not establish a new December 25 production event. The inbox headline therefore misdates an older milestone; do not publish it as breaking news. Recheck only after six hours if a distinct new event is identified."
+    "reviewedAt": "2026-12-28T14:14:25Z",
+    "reason": "Six-hour retry completed. The original DTCC primary release dates the production trades to 2026-07-15 and identifies multiple use cases; DTCC's separate primary launch release dates the Tokenization Service production launch to 2026-10-28. The December 25 discovery is a retrospective/misdated reference to the July milestone, not evidence of a new December production event. RWA Wire already covers the October 28 service launch in dtcc-launches-tokenization-service-on-canton-and-private-besu.mdx; the July transaction milestone is historical context, not a fresh event in this inbox window. Keep this brief held and do not create a second breaking-news article."
   }
 }
