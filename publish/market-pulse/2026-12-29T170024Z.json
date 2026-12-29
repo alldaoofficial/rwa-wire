@@ -1,0 +1,126 @@
+{
+  "version": "2.1",
+  "generatedAt": "2026-12-29T17:00:24Z",
+  "status": "dry_run",
+  "source": "CoinGecko",
+  "sourceFetchedAt": "2026-12-29T17:00:24.266513Z",
+  "assetCount": 10,
+  "basket": {
+    "average24h": -1.072453468590531,
+    "median24h": -0.1638726996688649,
+    "up": 5,
+    "down": 5,
+    "flat": 0,
+    "spreadPctPoints": 8.952016906620397
+  },
+  "leader": {
+    "id": "centrifuge",
+    "symbol": "CFG",
+    "name": "Centrifuge",
+    "price": 0.059656,
+    "change24h": 2.8502613970929245,
+    "volume24h": 279079.7238678817
+  },
+  "weakest": {
+    "id": "goldfinch",
+    "symbol": "GFI",
+    "name": "Goldfinch",
+    "price": 0.00649928,
+    "change24h": -6.101755509527473,
+    "volume24h": 49791.1335050754
+  },
+  "highestVolume": {
+    "id": "chainlink",
+    "symbol": "LINK",
+    "name": "Chainlink",
+    "price": 7.49,
+    "change24h": 0.24103637380923693,
+    "volume24h": 140665660.7842051
+  },
+  "marketRead": "Breadth is split with 5/10 tracked assets positive. LINK has the highest reported 24h volume in the tracked basket at $140.7M.",
+  "xMarketRead": "Mixed tape: 5 green, 5 red across 10 tracked assets.",
+  "assets": [
+    {
+      "id": "centrifuge",
+      "symbol": "CFG",
+      "name": "Centrifuge",
+      "price": 0.059656,
+      "change24h": 2.8502613970929245,
+      "volume24h": 279079.7238678817
+    },
+    {
+      "id": "polymesh",
+      "symbol": "POLYX",
+      "name": "Polymesh",
+      "price": 0.02182943,
+      "change24h": 1.7408437937551182,
+      "volume24h": 238230.46182572897
+    },
+    {
+      "id": "ondo-finance",
+      "symbol": "ONDO",
+      "name": "Ondo",
+      "price": 0.145913,
+      "change24h": 0.47133059006057193,
+      "volume24h": 62526680.56859466
+    },
+    {
+      "id": "chainlink",
+      "symbol": "LINK",
+      "name": "Chainlink",
+      "price": 7.49,
+      "change24h": 0.24103637380923693,
+      "volume24h": 140665660.7842051
+    },
+    {
+      "id": "mantra-dao",
+      "symbol": "OM",
+      "name": "MANTRA",
+      "price": 0.00112948,
+      "change24h": 0.192356016956936,
+      "volume24h": 1662401.7703371567
+    },
+    {
+      "id": "clearpool",
+      "symbol": "CPOOL",
+      "name": "Clearpool",
+      "price": 0.01217865,
+      "change24h": -0.5201014162946658,
+      "volume24h": 9567.625030481116
+    },
+    {
+      "id": "maple-finance",
+      "symbol": "SYRUP",
+      "name": "Maple",
+      "price": 0.064767,
+      "change24h": -0.8222907407217466,
+      "volume24h": 3011891.101038913
+    },
+    {
+      "id": "plume",
+      "symbol": "PLUME",
+      "name": "Plume",
+      "price": 0.00789502,
+      "change24h": -3.4194424393264784,
+      "volume24h": 5475146.8847797
+    },
+    {
+      "id": "zebec-protocol",
+      "symbol": "ZBCN",
+      "name": "Zebec",
+      "price": 0.0012987,
+      "change24h": -5.356772751709733,
+      "volume24h": 7104965.243188635
+    },
+    {
+      "id": "goldfinch",
+      "symbol": "GFI",
+      "name": "Goldfinch",
+      "price": 0.00649928,
+      "change24h": -6.101755509527473,
+      "volume24h": 49791.1335050754
+    }
+  ],
+  "telegram": "RWA WIRE // MARKET PULSE\n\nTracked RWA tokens are mixed over 24h.\nBreadth: 5 up / 5 down\nBasket: avg -1.1% · median -0.2%\n\nTop movers\n▲ CFG +2.9% · $0.0597\n▲ POLYX +1.7% · $0.0218\n▲ ONDO +0.5% · $0.1459\n\nWeakest movers\n▼ PLUME -3.4% · $0.0079\n▼ ZBCN -5.4% · $0.0013\n▼ GFI -6.1% · $0.0065\n\nMARKET READ\nBreadth is split with 5/10 tracked assets positive. LINK has the highest reported 24h volume in the tracked basket at $140.7M.\n\nData: CoinGecko · 24h change",
+  "x": "RWA WIRE // MARKET PULSE\n\nRWA basket: -1.1% avg · 5/10 green\nCFG +2.9% | POLYX +1.7% | ONDO +0.5%\n\nMixed tape: 5 green, 5 red across 10 tracked assets.\n\nData: CoinGecko"
+}
