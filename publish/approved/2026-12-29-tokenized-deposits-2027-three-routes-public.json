@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-29-tokenized-deposits-2027-three-routes-public",
+  "title": "Tokenized Deposits in 2027: Three Routes to Public Blockchains, and the Limits Banks Must Solve",
+  "category": "TOKENIZED MONEY",
+  "why_it_matters": "For RWA markets, bank money that can settle against tokenized assets could reduce reliance on stablecoin conversion, but legal transferability, central-bank-money settlement and transaction privacy remain material design constraints.",
+  "article_url": "https://therwawire.com/news/tokenized-deposits-2027-three-routes-public-blockchains-bank-settlement-privacy/",
+  "image_url": "https://therwawire.com/images/news/tokenized-deposits-2027-three-routes-public-blockchains-bank-settlement-privacy.svg",
+  "caption": "RWA WIRE // TOKENIZED MONEY\n\nTokenized Deposits in 2027: Three Routes to Public Blockchains, and the Limits Banks Must Solve\n\nTechFlow author Neira argues that tokenized-deposit growth depends less on headline issuance figures than on settlement design, bank liability rules and privacy at the interbank boundary.\n\nFull analysis →\nhttps://therwawire.com/news/tokenized-deposits-2027-three-routes-public-blockchains-bank-settlement-privacy/",
+  "distribution": {
+    "telegram": "RWA WIRE // TOKENIZED MONEY\n\nTokenized Deposits in 2027: Three Routes to Public Blockchains, and the Limits Banks Must Solve\n\nTechFlow author Neira argues that tokenized-deposit growth depends less on headline issuance figures than on settlement design, bank liability rules and privacy at the interbank boundary.\n\nFull analysis →\nhttps://therwawire.com/news/tokenized-deposits-2027-three-routes-public-blockchains-bank-settlement-privacy/",
+    "x": "Tokenized Deposits in 2027: Three Routes to Public Blockchains, and the Limits Banks Must Solve\n\nTechFlow author Neira argues that tokenized-deposit growth depends less on headline issuance figures than on settlement design, bank liability rules and privacy at the interbank boundary.\n\nhttps://therwawire.com/news/tokenized-deposits-2027-three-routes-public-blockchains-bank-settlement-privacy/",
+    "breaking": "RWA WIRE // TOKENIZED MONEY\n\nTokenized Deposits in 2027: Three Routes to Public Blockchains, and the Limits Banks Must Solve\n\nhttps://therwawire.com/news/tokenized-deposits-2027-three-routes-public-blockchains-bank-settlement-privacy/",
+    "summary": "TechFlow author Neira argues that tokenized-deposit growth depends less on headline issuance figures than on settlement design, bank liability rules and privacy at the interbank boundary."
+  },
+  "sources": [
+    {
+      "name": "TechFlow — Neira, tokenized deposits and public blockchains (29 December 2026)",
+      "url": "https://www.techflowpost.com/en-US/article/36464/2027-tokenized-deposits-bank-deposits-public-blockchains"
+    }
+  ],
+  "automaticApproval": {
+    "method": "verified-rwa-policy-v1",
+    "sourceBrief": "publish/inbox/2026-12-29-2027-may-see-an-explosion-of-tokenized-deposits-how-can-bank-deposits-truly-move.json",
+    "contentSha256": "1b0d78257b43b785d497f16d7389b466fca0565179f01c1cf3d75628f84619c5",
+    "approvedAt": "2026-12-29T10:18:21.497537+00:00"
+  }
+}
