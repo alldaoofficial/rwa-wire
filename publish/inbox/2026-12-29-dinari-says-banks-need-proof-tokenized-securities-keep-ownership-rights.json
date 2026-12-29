@@ -1,23 +1,34 @@
 {
-  "title": "Dinari says banks need proof tokenized securities keep ownership rights",
-  "description": "Dinari says banks need proof tokenized securities keep ownership rights",
-  "why_it_matters": "",
+  "title": "Dinari’s Tokenized Shares Put Ownership Rights at the Center of Bank Adoption",
+  "description": "Dinari’s year-end account outlines how custody, shareholder voting and API distribution shape the institutional case for tokenized U.S. equities.",
+  "why_it_matters": "Banks need more than a token that tracks a stock price: custody records, enforceable economic rights and governance processes determine whether tokenized shares can fit regulated financial operations.",
   "pubDate": "2026-12-29",
   "category": "news",
   "tags": [
     "Tokenization",
     "Institutions",
+    "Tokenized Equities",
     "News Watch"
   ],
   "keyTakeaways": [
-    "Dinari says banks need proof tokenized securities keep ownership rights",
-    ""
+    "Dinari says its dShares offering expanded to more than 750 tokenized stocks and ETFs across 92 jurisdictions in 2026.",
+    "The company says eligible dShares holders gained proxy-voting access through its November integration with Broadridge.",
+    "Dinari offers tokenization infrastructure to banks, broker-dealers, fintechs and wealth platforms through a single API.",
+    "Its U.S. disclosures distinguish the blockchain token from the official brokerage account records that govern customer holdings."
   ],
-  "body": "Dinari says banks need proof tokenized securities keep ownership rights",
+  "body": "A new Crypto Briefing report on December 29 highlights a central question for banks considering tokenized equities: does the token preserve the ownership and economic rights associated with the underlying security? Dinari’s own year-end review makes that question concrete. The company says its dShares offering expanded to more than 750 tokenized stocks and ETFs across 92 jurisdictions during 2026, while eligible holders gained access to corporate proxy voting through a November integration with Broadridge. Dinari also says banks, broker-dealers, fintechs and wealth platforms can license its infrastructure through a single API. The legal and operational structure still matters. Dinari’s U.S. disclosures describe a dShare as a secondary recordkeeping token reflecting a stock position in a brokerage account, and say the official account books govern if blockchain and brokerage records differ. That distinction means institutional adoption depends not only on token distribution, but also on custody, record reconciliation and clearly defined investor rights.",
   "sources": [
     {
       "name": "Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQlM1eUVLdlphREM1a3ZGQ2dBa3BSSGg3b1JDV2F1NEhKUW1vRnAxa3JxcktMTktGWTVvczNpR3A4QmRGalVPenVlUXZKWnlZTWlHTFhnOGtrNkMzNnNfb014Wko2emdSaDJGZGZsVXNEVmd0ZEItaXljZHNMZF9jQ2RWRjU?oc=5"
+      "url": "https://cryptobriefing.com/dinari-banks-tokenized-securities-ownership-rights/"
+    },
+    {
+      "name": "Dinari",
+      "url": "https://dinari.com/blog/dinaris-2026-year-in-review-the-next-phase-of-tokenized-equities"
+    },
+    {
+      "name": "Dinari U.S. Disclosures",
+      "url": "https://dinari.com/us/disclosures"
     }
   ],
   "newsWatch": {
@@ -29,5 +40,56 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "verified",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-29T16:11:13Z",
+    "sources": [
+      {
+        "url": "https://cryptobriefing.com/dinari-banks-tokenized-securities-ownership-rights/",
+        "publishedAt": "2026-12-29",
+        "checkedAt": "2026-12-29T16:11:13Z",
+        "kind": "news",
+        "access": "full-text"
+      },
+      {
+        "url": "https://dinari.com/blog/dinaris-2026-year-in-review-the-next-phase-of-tokenized-equities",
+        "publishedAt": "2026-12-23",
+        "checkedAt": "2026-12-29T16:11:13Z",
+        "kind": "primary",
+        "access": "full-text"
+      },
+      {
+        "url": "https://dinari.com/us/disclosures",
+        "publishedAt": "2026-12-14",
+        "checkedAt": "2026-12-29T16:11:13Z",
+        "kind": "primary",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "Dinari said its 2026 offering covered more than 750 tokenized U.S. stocks and exchange-traded funds across 92 jurisdictions.",
+        "sourceUrl": "https://dinari.com/blog/dinaris-2026-year-in-review-the-next-phase-of-tokenized-equities",
+        "anchor": "more than 750 tokenized stocks"
+      },
+      {
+        "claim": "Dinari said eligible dShares holders could cast proxy votes through its November 2026 integration with Broadridge.",
+        "sourceUrl": "https://dinari.com/blog/dinaris-2026-year-in-review-the-next-phase-of-tokenized-equities",
+        "anchor": "cast proxy votes"
+      },
+      {
+        "claim": "Dinari said banks, broker-dealers, fintechs and wealth platforms could license its tokenization infrastructure through one API.",
+        "sourceUrl": "https://dinari.com/blog/dinaris-2026-year-in-review-the-next-phase-of-tokenized-equities",
+        "anchor": "through a single API"
+      },
+      {
+        "claim": "Dinari’s U.S. disclosures say official brokerage account records govern when they differ from the blockchain record.",
+        "sourceUrl": "https://dinari.com/us/disclosures",
+        "anchor": "official books and records"
+      }
+    ]
   }
 }
