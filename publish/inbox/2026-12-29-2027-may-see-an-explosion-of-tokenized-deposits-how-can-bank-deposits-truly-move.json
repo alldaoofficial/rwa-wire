@@ -1,33 +1,81 @@
 {
-  "title": "2027 may see an explosion of tokenized deposits—how can bank deposits truly move onto public blockchains?",
-  "description": "2027 may see an explosion of tokenized deposits—how can bank deposits truly move onto public blockchains?",
-  "why_it_matters": "",
+  "title": "Tokenized Deposits in 2027: Three Routes to Public Blockchains, and the Limits Banks Must Solve",
+  "slug": "tokenized-deposits-2027-three-routes-public-blockchains-bank-settlement-privacy",
+  "description": "TechFlow author Neira argues that tokenized-deposit growth depends less on headline issuance figures than on settlement design, bank liability rules and privacy at the interbank boundary.",
+  "why_it_matters": "For RWA markets, bank money that can settle against tokenized assets could reduce reliance on stablecoin conversion, but legal transferability, central-bank-money settlement and transaction privacy remain material design constraints.",
   "pubDate": "2026-12-29",
   "category": "news",
+  "reviewCategory": "Tokenized Money",
   "tags": [
-    "Tokenization",
+    "Tokenized Deposits",
+    "Banking",
+    "Public Blockchains",
     "Institutions",
     "News Watch"
   ],
   "keyTakeaways": [
-    "2027 may see an explosion of tokenized deposits—how can bank deposits truly move onto public blockchains?",
-    ""
+    "TechFlow's Neira distinguishes bank deposit claims from freely transferable bearer-style tokens, citing KYC, legal and prudential constraints.",
+    "The analysis says tokenized-deposit issuance totals alone reveal little; velocity and intraday collateral liquidity are more useful measures.",
+    "Neira outlines private-bank ledgers, private ledgers linked to public chains, and whitelisted public-chain transfers among the same bank's customers.",
+    "Cross-bank settlement still requires a neutral settlement asset such as central bank reserves, while public-chain traces may expose interbank flows."
   ],
-  "body": "2027 may see an explosion of tokenized deposits—how can bank deposits truly move onto public blockchains?",
+  "body": "TechFlow contributor Neira argues that 2027 could bring faster adoption of tokenized deposits, but cautions that putting a bank liability on-chain does not make it freely transferable money. In the analysis published on December 29, Neira says a deposit claim that could circulate to non-customers would run into KYC, legal-transfer, set-off and bank-resolution requirements. The article also challenges headline issuance figures: a large tokenized-deposit balance may reflect an internal accounting reclassification or temporary intraday credit rather than a new pool of circulating money. Neira instead points to transaction velocity and intraday collateral liquidity as more meaningful indicators. For cross-bank use, the author says tokenized deposits alone cannot complete settlement; net positions still need a neutral instrument, currently central bank reserves. The piece maps three possible architectures: private ledgers within one bank, private ledgers connected to public chains and wholesale settlement infrastructure, and whitelisted public-chain transfers restricted to that bank’s customers. It identifies metadata leakage at the interbank boundary as a further obstacle. These are the author’s analysis and forecasts, not an announcement of a new bank product or a confirmed 2027 launch.",
   "sources": [
     {
-      "name": "深潮TechFlow",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd3hZNkhmWkdzaTJGMFhjNHlHSFN0bUhvRUxLd3NaQTE4SVp1bVczdUxzSXBURFFqRlVTanU5LXZHa1oweTZaR2RwcXUxbThpc2l3Y0l5RE1DcEpvWnAyaVBfNEFWS3pzcG56VjRFS3JCdXFQRjNKRWVoUzh3dFE4TUtoLTR3bEctSy1sQmFDT3NpbF9qeHNjRzY5QWNWTGhzUnk4d0xRTmM?oc=5"
+      "name": "TechFlow — Neira, tokenized deposits and public blockchains (29 December 2026)",
+      "url": "https://www.techflowpost.com/en-US/article/36464/2027-tokenized-deposits-bank-deposits-public-blockchains"
     }
   ],
   "newsWatch": {
     "score": 8,
     "priority": "watchlist",
-    "sourceTrust": "unknown",
+    "sourceTrust": "original-analysis",
     "discoveredAt": "2026-12-29T10:06:20.581389+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "verified",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-29T10:13:22Z",
+    "sources": [
+      {
+        "url": "https://www.techflowpost.com/en-US/article/36464/2027-tokenized-deposits-bank-deposits-public-blockchains",
+        "publishedAt": "2026-12-29",
+        "checkedAt": "2026-12-29T10:13:22Z",
+        "kind": "primary",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "The author argues that a freely transferable deposit claim would face KYC, legal transfer, set-off and bank-resolution constraints.",
+        "sourceUrl": "https://www.techflowpost.com/en-US/article/36464/2027-tokenized-deposits-bank-deposits-public-blockchains",
+        "anchor": "KYC requirements, restrictions on transferring claims"
+      },
+      {
+        "claim": "The analysis says issuance totals can reflect internal accounting reclassification or temporary intraday credit rather than new circulating money.",
+        "sourceUrl": "https://www.techflowpost.com/en-US/article/36464/2027-tokenized-deposits-bank-deposits-public-blockchains",
+        "anchor": "simple accounting reclassification"
+      },
+      {
+        "claim": "The author identifies transaction velocity and intraday collateral liquidity as more useful indicators of practical value.",
+        "sourceUrl": "https://www.techflowpost.com/en-US/article/36464/2027-tokenized-deposits-bank-deposits-public-blockchains",
+        "anchor": "velocity and the intraday liquidity"
+      },
+      {
+        "claim": "The article describes three architectures, including public-chain transfers whitelisted to verified customers of the same bank.",
+        "sourceUrl": "https://www.techflowpost.com/en-US/article/36464/2027-tokenized-deposits-bank-deposits-public-blockchains",
+        "anchor": "verified customers of the same bank"
+      },
+      {
+        "claim": "The author says interbank net positions still require central bank reserves and public-chain coordination can reveal net flows.",
+        "sourceUrl": "https://www.techflowpost.com/en-US/article/36464/2027-tokenized-deposits-bank-deposits-public-blockchains",
+        "anchor": "central bank reserves"
+      }
+    ]
   }
 }
