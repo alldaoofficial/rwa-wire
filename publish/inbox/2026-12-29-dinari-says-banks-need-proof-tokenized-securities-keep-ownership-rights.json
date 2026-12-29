@@ -38,7 +38,7 @@
     "discoveredAt": "2026-12-29T15:59:27.626002+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
-    "contentStatus": "needs-source-enrichment",
+    "contentStatus": "source-reviewed",
     "discoveryMode": "watchlist-research"
   },
   "sourceReview": {
@@ -90,6 +90,7 @@
         "sourceUrl": "https://dinari.com/us/disclosures",
         "anchor": "official books and records"
       }
-    ]
+    ],
+    "contentSha256": "9f4b2bb0d83ee90a798a7835bba397ca3877fb61b58ee7fe7f29c7032b546bac"
   }
 }
