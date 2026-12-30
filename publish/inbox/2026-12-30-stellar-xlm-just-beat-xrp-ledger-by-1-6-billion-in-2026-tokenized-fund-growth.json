@@ -36,7 +36,7 @@
     "discoveredAt": "2026-12-30T22:56:11.470445+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
-    "contentStatus": "needs-source-enrichment",
+    "contentStatus": "source-reviewed",
     "discoveryMode": "watchlist-research"
   },
   "sourceReview": {
@@ -87,6 +87,7 @@
         "sourceUrl": "https://36crypto.com/stellar-beats-xrp-ledger-by-1-6-billion-in-2026-tokenized-fund-growth/",
         "anchor": "compared with $2.6 billion"
       }
-    ]
+    ],
+    "contentSha256": "aff70645b25b01da7387eb38e28ba97378146919509d3217cced7962087fd904"
   }
 }
