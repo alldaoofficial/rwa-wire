@@ -1,23 +1,29 @@
 {
   "title": "2026 in Review: How Ondo Led the Year of Tokenization",
-  "description": "2026 in Review: How Ondo Led the Year of Tokenization",
-  "why_it_matters": "",
+  "description": "Ondo’s year-end account details growth in tokenized stocks, collateral use, portfolio products and links to established market infrastructure during 2026.",
+  "why_it_matters": "The milestones illustrate a shift from issuing tokenized exposure toward secondary-market utility, collateral workflows and integration with incumbent financial infrastructure.",
   "pubDate": "2026-12-30",
   "category": "news",
   "tags": [
     "Tokenization",
     "Institutions",
+    "Tokenized Equities",
+    "Tokenized Funds",
     "News Watch"
   ],
   "keyTakeaways": [
-    "2026 in Review: How Ondo Led the Year of Tokenization",
-    ""
+    "Ondo says its tokenized stock offering became the first to exceed $1 billion in TVL.",
+    "DTCC Fund/SERV added Ondo as its first tokenization member.",
+    "Selected Ondo Stocks gained 24/7 minting and redemption in June, subject to maintenance and occasional downtime.",
+    "Ondo says tokenized stocks and ETFs became collateral on supported Solana lending platforms by November.",
+    "Ondo Intelligent Portfolios passed $100 million in TVL within ten weeks of launch.",
+    "Ondo and partners completed a cross-border, cross-bank redemption of tokenized U.S. Treasuries in May."
   ],
-  "body": "2026 in Review: How Ondo Led the Year of Tokenization",
+  "body": "Ondo Finance’s December 30 year-end review describes how its tokenized products expanded beyond passive exposure during 2026. The company says Ondo Stocks became the first tokenized stock offering to exceed $1 billion in total value locked, while DTCC Fund/SERV named Ondo its first tokenization member. Selected Ondo Stocks gained 24/7 minting and redemption in June, and the firm says tokenized stocks and ETFs became usable as collateral on supported Solana lending markets by November. Ondo also reports that its Intelligent Portfolios passed $100 million in TVL within ten weeks of their September launch. In a separate institutional workflow, Ondo says it and partners completed a cross-border, cross-bank redemption of tokenized U.S. Treasuries in May; Saturn Credit later moved $63 million onchain with Ondo, reducing daily operations from three hours to two minutes. These are company-reported milestones, not independently audited market-wide adoption figures.",
   "sources": [
     {
-      "name": "Ondo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yMXRoTWlIbTNIZms1Yzg2M2QxSTNFSUxTN1lTWXBNTVh5WGNzcG9Ncnh3bW9od2RPdkwzVk5MUFZFZmdVa1ZrZVk1UHUyeXRBUDVyQXZVRlA?oc=5"
+      "name": "Ondo Finance — 2026 in Review: How Ondo Led the Year of Tokenization",
+      "url": "https://ondo.finance/blog/2026-year-in-review"
     }
   ],
   "newsWatch": {
@@ -29,5 +35,47 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "high-trust-headline"
+  },
+  "sourceReview": {
+    "status": "verified",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-30T18:16:12Z",
+    "sources": [
+      {
+        "url": "https://ondo.finance/blog/2026-year-in-review",
+        "publishedAt": "2026-12-30",
+        "checkedAt": "2026-12-30T18:16:12Z",
+        "kind": "primary",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "Ondo says its tokenized stock offering became the first to exceed one billion dollars in total value locked during 2026.",
+        "sourceUrl": "https://ondo.finance/blog/2026-year-in-review",
+        "anchor": "first tokenized stock offering"
+      },
+      {
+        "claim": "DTCC Fund/SERV added Ondo as its first tokenization member, according to the company’s December year-end review.",
+        "sourceUrl": "https://ondo.finance/blog/2026-year-in-review",
+        "anchor": "first tokenization member"
+      },
+      {
+        "claim": "Selected Ondo Stocks gained 24/7 minting and redemption in June, subject to scheduled maintenance and occasional downtime.",
+        "sourceUrl": "https://ondo.finance/blog/2026-year-in-review",
+        "anchor": "24/7 minting and redemption"
+      },
+      {
+        "claim": "Ondo reports its Intelligent Portfolios passed one hundred million dollars in TVL within ten weeks of their September launch.",
+        "sourceUrl": "https://ondo.finance/blog/2026-year-in-review",
+        "anchor": "$100 million in TVL"
+      },
+      {
+        "claim": "Saturn Credit moved 63 million dollars onchain with Ondo in September, cutting daily operations from three hours to two minutes.",
+        "sourceUrl": "https://ondo.finance/blog/2026-year-in-review",
+        "anchor": "moved $63M onchain"
+      }
+    ]
   }
 }
