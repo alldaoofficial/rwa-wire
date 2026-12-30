@@ -1,23 +1,32 @@
 {
-  "title": "Stellar (XLM) Just Beat XRP Ledger by $1.6 Billion in 2026 Tokenized Fund Growth",
-  "description": "Stellar (XLM) Just Beat XRP Ledger by $1.6 Billion in 2026 Tokenized Fund Growth",
-  "why_it_matters": "",
+  "title": "Stellar Outpaced XRP Ledger in 2026 Tokenized Fund Growth by $1.6 Billion",
+  "description": "A comparison of reported chain-level fund additions, led by Stellar's SAFO exposure, shows how one large euro money-market product shaped the year-end gap.",
+  "why_it_matters": "The figures point to concentration as well as adoption: one large euro-denominated fund accounts for a substantial share of Stellar's reported expansion, while tokenized fund growth differs from broader RWA and commodity activity.",
   "pubDate": "2026-12-30",
   "category": "news",
   "tags": [
     "Tokenization",
-    "Institutions",
-    "News Watch"
+    "Institutional Finance",
+    "Stellar",
+    "XRP Ledger",
+    "Tokenized Funds"
   ],
   "keyTakeaways": [
-    "Stellar (XLM) Just Beat XRP Ledger by $1.6 Billion in 2026 Tokenized Fund Growth",
-    ""
+    "Stellar added $4.2 billion in tokenized fund value during 2026, compared with $2.6 billion on the XRP Ledger.",
+    "BNB Chain recorded $3 billion in tokenized fund growth, placing it between Stellar and the XRP Ledger.",
+    "Spiko and Amundi launched the SAFO euro money-market fund in March with $100 million.",
+    "By late October, SAFO had reached $2.38 billion across networks, including about $2.05 billion in euro shares on Stellar.",
+    "The comparison concerns tokenized funds, not all real-world assets or the market value of the XLM and XRP tokens."
   ],
-  "body": "Stellar (XLM) Just Beat XRP Ledger by $1.6 Billion in 2026 Tokenized Fund Growth",
+  "body": "Stellar recorded the largest increase in tokenized fund value among the three networks compared in year-end reporting, adding $4.2 billion during 2026. The XRP Ledger added $2.6 billion, leaving Stellar with a $1.6 billion lead, while BNB Chain recorded $3 billion, according to Token Terminal figures cited by the RWA Foundation and reported by U.Today and 36Crypto.\\n\\nA major contributor was SAFO, a euro-denominated money-market fund launched in March by French fintech Spiko and asset manager Amundi with an initial $100 million. By late October, the fund had grown to $2.38 billion across networks; reporting put about $2.05 billion of its euro shares on Stellar. The figures therefore show both broader institutional distribution and the influence of a single large product.\\n\\nThe comparison is limited to tokenized funds. It should not be read as a ranking of total RWAs, network usage, or demand for the XLM and XRP tokens. The XRP Ledger also expanded in other asset categories, including tokenized commodities, so fund growth alone does not describe each network's entire tokenization activity.",
   "sources": [
     {
-      "name": "Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yMkxOQzlFRGhQV3Y4clVmdWZXZmVkb0UxaDRGaFlzTDRoTTEzV2FfOU9RaEdyeUpmaTJoSmdqWGdqUTJzaVc4ZmtGUnBjX3RXbWhGcnZuNXN2dw?oc=5"
+      "name": "U.Today",
+      "url": "https://u.today/stellar-xlm-just-beat-xrp-ledger-by-16-billion-in-2026-tokenized-fund-growth"
+    },
+    {
+      "name": "36Crypto",
+      "url": "https://36crypto.com/stellar-beats-xrp-ledger-by-1-6-billion-in-2026-tokenized-fund-growth/"
     }
   ],
   "newsWatch": {
@@ -29,5 +38,55 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "verified",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-30T23:12:43Z",
+    "independentReporting": true,
+    "sources": [
+      {
+        "url": "https://u.today/stellar-xlm-just-beat-xrp-ledger-by-16-billion-in-2026-tokenized-fund-growth",
+        "publishedAt": "2026-12-28",
+        "checkedAt": "2026-12-30T23:12:43Z",
+        "kind": "news",
+        "access": "full-text"
+      },
+      {
+        "url": "https://36crypto.com/stellar-beats-xrp-ledger-by-1-6-billion-in-2026-tokenized-fund-growth/",
+        "publishedAt": "2026-12-28",
+        "checkedAt": "2026-12-30T23:12:43Z",
+        "kind": "news",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "Stellar added $4.2 billion in tokenized funds during 2026, compared with $2.6 billion on the XRP Ledger.",
+        "sourceUrl": "https://u.today/stellar-xlm-just-beat-xrp-ledger-by-16-billion-in-2026-tokenized-fund-growth",
+        "anchor": "Stellar added $4.2 billion"
+      },
+      {
+        "claim": "BNB Chain recorded $3 billion in tokenized fund growth, between Stellar and the XRP Ledger.",
+        "sourceUrl": "https://36crypto.com/stellar-beats-xrp-ledger-by-1-6-billion-in-2026-tokenized-fund-growth/",
+        "anchor": "adding $3 billion in tokenized funds"
+      },
+      {
+        "claim": "Spiko and Amundi launched the SAFO euro money-market fund in March with an initial $100 million.",
+        "sourceUrl": "https://u.today/stellar-xlm-just-beat-xrp-ledger-by-16-billion-in-2026-tokenized-fund-growth",
+        "anchor": "opened it in March with $100 million"
+      },
+      {
+        "claim": "By late October, SAFO had grown to $2.38 billion across networks, with about $2.05 billion in euro shares on Stellar.",
+        "sourceUrl": "https://u.today/stellar-xlm-just-beat-xrp-ledger-by-16-billion-in-2026-tokenized-fund-growth",
+        "anchor": "euro shares on Stellar are worth $2.05 billion"
+      },
+      {
+        "claim": "The XRP Ledger's 2026 tokenized fund additions were reported at $2.6 billion, below Stellar's $4.2 billion.",
+        "sourceUrl": "https://36crypto.com/stellar-beats-xrp-ledger-by-1-6-billion-in-2026-tokenized-fund-growth/",
+        "anchor": "compared with $2.6 billion"
+      }
+    ]
   }
 }
