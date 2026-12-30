@@ -29,5 +29,12 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "held",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-30T00:17:46Z",
+    "reason": "The only supplied source is an unresolved Google News RSS redirect. The redirect could not be opened, and the linked IndyStar publisher page is blocked by robots.txt. No readable full-text primary source or two independent full-text reports supporting this specific story were found. Retry after six hours."
   }
 }
