@@ -34,7 +34,7 @@
     "status": "held",
     "method": "source-enrichment-v1",
     "reviewedBy": "RWA Wire Source Review",
-    "reviewedAt": "2026-12-30T08:14:43Z",
-    "reason": "The six-hour retry interval elapsed and the original source was rechecked. The supplied Google News RSS redirect still returns an inaccessible response, and an exact-title search did not locate a readable IndyStar publisher article or two independent, non-syndicated full-text reports confirming this specific story. No publication date beyond the discovery metadata, three distinct factual claims, or exact source anchors can be responsibly verified. Keep this lead on hold; do not seal or publish."
+    "reviewedAt": "2026-12-30T13:16:35Z",
+    "reason": "The six-hour retry interval elapsed and the original source was rechecked on 2026-12-30. The supplied Google News RSS redirect did not provide the publisher article, and the direct IndyStar domain is blocked by robots.txt in the available web retrieval. An exact-title search did not identify a readable IndyStar full-text article or two independent, non-syndicated full-text reports confirming this specific story. The required publication date, three distinct factual claims, and exact source anchors therefore remain unverified. Keep this lead on hold; do not seal or publish."
   }
 }
