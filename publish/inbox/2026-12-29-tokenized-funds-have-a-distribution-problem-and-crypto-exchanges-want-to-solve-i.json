@@ -34,7 +34,7 @@
     "status": "held",
     "method": "source-enrichment-v1",
     "reviewedBy": "RWA Wire Source Review",
-    "reviewedAt": "2026-12-30T13:16:35Z",
-    "reason": "The six-hour retry interval elapsed and the original source was rechecked on 2026-12-30. The supplied Google News RSS redirect did not provide the publisher article, and the direct IndyStar domain is blocked by robots.txt in the available web retrieval. An exact-title search did not identify a readable IndyStar full-text article or two independent, non-syndicated full-text reports confirming this specific story. The required publication date, three distinct factual claims, and exact source anchors therefore remain unverified. Keep this lead on hold; do not seal or publish."
+    "reviewedAt": "2026-12-30T22:18:47Z",
+    "reason": "The six-hour retry interval elapsed and the lead was rechecked on 2026-12-30. The original discovery link remains a Google News RSS redirect and did not resolve to a readable IndyStar article. Exact-title and topic searches did not locate the full IndyStar report or two independent, non-syndicated full-text reports establishing the event, publication date and three distinct facts. Available reporting on Coinbase's December 16 rollout of 11 BlackRock iShares ETF-linked tokens is a separate, earlier announcement and cannot be substituted for this story. Keep held for another six-hour retry; do not enrich or publish from insufficient evidence."
   }
 }
