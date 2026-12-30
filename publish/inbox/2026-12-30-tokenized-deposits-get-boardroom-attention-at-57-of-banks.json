@@ -1,7 +1,7 @@
 {
-  "title": "Tokenized Deposits Get Boardroom Attention at 57% of Banks",
-  "description": "Tokenized Deposits Get Boardroom Attention at 57% of Banks",
-  "why_it_matters": "",
+  "title": "57% of Banks Have Discussed Tokenized Deposits as Interbank Network Targets 2027",
+  "description": "A new PYMNTS Intelligence report puts tokenized deposits on bank leadership agendas, while The Clearing House prepares shared infrastructure linking on-chain transfers with established U.S. payment rails.",
+  "why_it_matters": "The figures show strategic interest is broader than deployment, while interoperability remains the practical hurdle for corporate money moving across multiple banks. A shared network could connect programmable deposits to existing settlement infrastructure.",
   "pubDate": "2026-12-30",
   "category": "news",
   "tags": [
@@ -10,14 +10,21 @@
     "News Watch"
   ],
   "keyTakeaways": [
-    "Tokenized Deposits Get Boardroom Attention at 57% of Banks",
-    ""
+    "Cornerstone Advisors found that 57% of banks had discussed tokenized deposits at board or executive level.",
+    "KPMG research cited by PYMNTS says 71% of leaders at banks with at least $100 billion in assets prioritize interoperability.",
+    "The Clearing House payment networks clear and settle more than $2 trillion on an average business day.",
+    "The Clearing House selected Quant for interoperability and transaction management in its On-Chain Money Initiative.",
+    "The network is expected to become available to participating institutions in the first half of 2027."
   ],
-  "body": "Tokenized Deposits Get Boardroom Attention at 57% of Banks",
+  "body": "Tokenized deposits are moving from a specialist payments topic into bank leadership discussions, but broad deployment remains a work in progress. A PYMNTS Intelligence report published on December 30 says Cornerstone Advisors found that 57% of banks had discussed tokenized deposits at board or executive level. The same report cites KPMG research showing that 71% of banking leaders at institutions with at least $100 billion in assets prioritize systems that let tokenized deposits and stablecoins work across institutions.\n\nThe infrastructure question is central. The Clearing House says its existing payment networks clear and settle more than $2 trillion on an average business day. Its On-Chain Money Initiative is designed to connect tokenized-deposit transactions between banks with established payment rails, including RTP and CHIPS. The Clearing House selected Quant in September to provide the network’s interoperability and transaction-management layer, and says the service is expected to become available to participating institutions in the first half of 2027.\n\nThe figures measure discussion and priorities, not live adoption. The next test will be whether banks can make programmable deposit money move across institutions without losing the connection to conventional settlement.",
   "sources": [
     {
-      "name": "PYMNTS.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQVVPQzRvSFZCZHZEYjNXWlFJaFc3UGtPbXZUak5yb083dkp4X1VFSGhBSnJ1LXdSRXRUZW9SR0V6bDJsTEVEZTFndDk4ZlZlcEk5bHVEN3Rqb1VEdWF1U1V5YnVWV2ExSTBIQ1B0Ylp2bTBpa240TTBwVzJRSTc4WnZ1cF9NdEZucVNsMXRSRHlfZlFwVi0yei1xN2RpV1JuQ0NxNmI0Y3o0QQ?oc=5"
+      "name": "PYMNTS — Tokenized Deposits Get Boardroom Attention at 57% of Banks",
+      "url": "https://www.pymnts.com/news/banking/2026/tokenized-deposits-get-boardroom-attention-at-57percent-of-banks/"
+    },
+    {
+      "name": "The Clearing House — Partners with Quant to Advance the On-Chain Money Initiative",
+      "url": "https://www.theclearinghouse.org/payment-systems/Articles/2026/09/The-Clearing-House-Partners-with-Quant-to-Advance-the--On-Chain-Money-Initiative"
     }
   ],
   "newsWatch": {
@@ -27,7 +34,56 @@
     "discoveredAt": "2026-12-30T09:57:26.957403+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
-    "contentStatus": "needs-source-enrichment",
+    "contentStatus": "source-reviewed",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "verified",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-30T10:20:21Z",
+    "sources": [
+      {
+        "url": "https://www.pymnts.com/news/banking/2026/tokenized-deposits-get-boardroom-attention-at-57percent-of-banks/",
+        "publishedAt": "2026-12-30",
+        "checkedAt": "2026-12-30T10:20:21Z",
+        "kind": "news",
+        "access": "full-text"
+      },
+      {
+        "url": "https://www.theclearinghouse.org/payment-systems/Articles/2026/09/The-Clearing-House-Partners-with-Quant-to-Advance-the--On-Chain-Money-Initiative",
+        "publishedAt": "2026-09-24",
+        "checkedAt": "2026-12-30T10:20:21Z",
+        "kind": "primary",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "Cornerstone Advisors found that 57% of banks had discussed tokenized deposits at board or executive level.",
+        "sourceUrl": "https://www.pymnts.com/news/banking/2026/tokenized-deposits-get-boardroom-attention-at-57percent-of-banks/",
+        "anchor": "57% of banks"
+      },
+      {
+        "claim": "KPMG research found 71% of leaders at institutions with at least $100 billion prioritize interoperability for tokenized deposits and stablecoins.",
+        "sourceUrl": "https://www.pymnts.com/news/banking/2026/tokenized-deposits-get-boardroom-attention-at-57percent-of-banks/",
+        "anchor": "71% of banking leaders"
+      },
+      {
+        "claim": "The Clearing House says its payment networks clear and settle more than two trillion dollars on an average business day.",
+        "sourceUrl": "https://www.theclearinghouse.org/payment-systems/Articles/2026/09/The-Clearing-House-Partners-with-Quant-to-Advance-the--On-Chain-Money-Initiative",
+        "anchor": "more than $2 trillion"
+      },
+      {
+        "claim": "The Clearing House selected Quant to provide interoperability orchestration and transaction management for the initiative.",
+        "sourceUrl": "https://www.theclearinghouse.org/payment-systems/Articles/2026/09/The-Clearing-House-Partners-with-Quant-to-Advance-the--On-Chain-Money-Initiative",
+        "anchor": "selection of Quant"
+      },
+      {
+        "claim": "The Clearing House expects the network to become available to participating institutions in the first half of 2027.",
+        "sourceUrl": "https://www.theclearinghouse.org/payment-systems/Articles/2026/09/The-Clearing-House-Partners-with-Quant-to-Advance-the--On-Chain-Money-Initiative",
+        "anchor": "first half of 2027"
+      }
+    ]
   }
 }
