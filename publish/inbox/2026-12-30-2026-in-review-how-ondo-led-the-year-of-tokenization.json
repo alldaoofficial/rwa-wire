@@ -33,7 +33,7 @@
     "discoveredAt": "2026-12-30T17:36:10.317894+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
-    "contentStatus": "needs-source-enrichment",
+    "contentStatus": "source-reviewed",
     "discoveryMode": "high-trust-headline"
   },
   "sourceReview": {
@@ -76,6 +76,7 @@
         "sourceUrl": "https://ondo.finance/blog/2026-year-in-review",
         "anchor": "moved $63M onchain"
       }
-    ]
+    ],
+    "contentSha256": "34ce14eb1ad8ed82aeeca220ea1177fce2231ebd279a60d017ea263f139bce1f"
   }
 }
