@@ -34,7 +34,7 @@
     "status": "held",
     "method": "source-enrichment-v1",
     "reviewedBy": "RWA Wire Source Review",
-    "reviewedAt": "2026-12-30T00:17:46Z",
-    "reason": "The only supplied source is an unresolved Google News RSS redirect. The redirect could not be opened, and the linked IndyStar publisher page is blocked by robots.txt. No readable full-text primary source or two independent full-text reports supporting this specific story were found. Retry after six hours."
+    "reviewedAt": "2026-12-30T07:19:56Z",
+    "reason": "Six-hour retry interval elapsed, but the supplied Google News RSS redirect remains inaccessible and the linked IndyStar full-text article could not be retrieved. A direct attempt to open the redirect returned an access error; exact-title searches did not locate a readable publisher copy or two independent full-text reports confirming this specific story. No article facts or source excerpts can therefore be verified. Hold pending accessible original reporting; do not seal or publish."
   }
 }
