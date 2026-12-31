@@ -34,7 +34,7 @@
     "status": "held",
     "method": "source-enrichment-v1",
     "reviewedBy": "RWA Wire Source Review",
-    "reviewedAt": "2026-12-31T02:14:14Z",
-    "reason": "Six-hour retry completed. The complete FinanceFeeds page is an educational explainer, not a report of a newly identified transaction or launch. Freshly checked official BlackRock materials and SEC October 2026 tokenized money-market-fund statistics confirm that tokenized share classes exist, including BlackRock BSTBL/BRSRV, Fidelity FYOXX and Franklin Templeton FOBXX, but they do not substantiate a new event matching this inbox headline or the article's framing of a new multi-issuer development. FinanceFeeds' Spanish and Italian pages and RWA Signal reproduce or summarize the same FinanceFeeds article, not independent reporting. Keep held; do not generate an article from background facts."
+    "reviewedAt": "2026-12-31T08:18:00Z",
+    "reason": "The six-hour retry interval elapsed and the complete FinanceFeeds article dated December 30, 2026 was opened and read. It is an educational explainer describing tokenized Treasury share classes and examples involving BlackRock, Fidelity, Franklin Templeton, Northern Trust and JPMorgan; it does not report a newly identified transaction, launch or other discrete event matching this inbox lead. Its Spanish, Italian and German editions are translations of the same FinanceFeeds article, and RWA Signal explicitly attributes its summary to FinanceFeeds, so they are not independent corroboration. Official SEC/Securitize filings confirm historical Q3 2026 platform metrics, not the claimed new multi-issuer event. The supplied headline overstates an explainer as news. Keep held for another six-hour retry; do not generate an article from general background material."
   }
 }
