@@ -29,5 +29,12 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "held",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2026-12-31T00:12:30Z",
+    "reason": "The original Cointelegraph full-text interview report was accessible, but the additional located reports either attribute their account to Cointelegraph or reproduce the same reporting; no second independent full-text report or direct primary transcript was verified. Retry after six hours."
   }
 }
