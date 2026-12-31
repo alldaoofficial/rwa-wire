@@ -30,7 +30,7 @@
     "discoveredAt": "2026-12-31T00:10:35.167152+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
-    "contentStatus": "needs-source-enrichment",
+    "contentStatus": "source-reviewed",
     "discoveryMode": "watchlist-research"
   },
   "sourceReview": {
@@ -73,6 +73,7 @@
         "sourceUrl": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo",
         "anchor": "second quarter of 2027"
       }
-    ]
+    ],
+    "contentSha256": "41fcf3c0be7697c0ec691aedf33ac252ac7801deab5525221abba8d6a90edb80"
   }
 }
