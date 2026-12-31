@@ -34,7 +34,7 @@
     "status": "held",
     "method": "source-enrichment-v1",
     "reviewedBy": "RWA Wire Source Review",
-    "reviewedAt": "2026-12-31T08:18:00Z",
-    "reason": "The six-hour retry interval elapsed and the complete FinanceFeeds article dated December 30, 2026 was opened and read. It is an educational explainer describing tokenized Treasury share classes and examples involving BlackRock, Fidelity, Franklin Templeton, Northern Trust and JPMorgan; it does not report a newly identified transaction, launch or other discrete event matching this inbox lead. Its Spanish, Italian and German editions are translations of the same FinanceFeeds article, and RWA Signal explicitly attributes its summary to FinanceFeeds, so they are not independent corroboration. Official SEC/Securitize filings confirm historical Q3 2026 platform metrics, not the claimed new multi-issuer event. The supplied headline overstates an explainer as news. Keep held for another six-hour retry; do not generate an article from general background material."
+    "reviewedAt": "2026-12-31T14:18:14Z",
+    "reason": "Retry performed after the six-hour interval. The complete FinanceFeeds article dated 2026-12-30 was read. It is an educational explainer of tokenized Treasury share classes, not a discrete newly announced launch, transaction or other event matching this inbox headline. Its Spanish and Italian editions are translations of the same article, not independent corroboration. The article discusses existing examples including BlackRock DLT Shares, Fidelity OnChain, Franklin Templeton BENJI, Northern Trust and JPMorgan, but does not establish a new event for this lead. Keep held; do not generate a news article from background material."
   }
 }
