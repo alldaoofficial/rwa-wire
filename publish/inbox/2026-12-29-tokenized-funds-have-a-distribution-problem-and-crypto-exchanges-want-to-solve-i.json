@@ -34,7 +34,7 @@
     "status": "held",
     "method": "source-enrichment-v1",
     "reviewedBy": "RWA Wire Source Review",
-    "reviewedAt": "2026-12-31T07:19:00Z",
-    "reason": "Six-hour retry elapsed and the lead was rechecked against the original publisher. The supplied Google News RSS URL still does not identify a readable IndyStar article, and the IndyStar domain blocked direct retrieval. Full-text reporting from CoinDesk (Dec 16), Bitcoin Magazine (Dec 16) and Unchained (Dec 17) independently documents Coinbase's separate launch of 11 tokens referencing BlackRock iShares ETFs on Base, including the custody structure and eligible-jurisdiction limits. Those reports establish that distinct earlier Coinbase announcement, not the specific IndyStar story or any new event implied by this inbox title. They cannot be substituted as evidence for this lead. Keep held for another six-hour retry; do not generate or publish from adjacent coverage."
+    "reviewedAt": "2026-12-31T14:18:14Z",
+    "reason": "Retry performed after the six-hour interval. The supplied Google News URL did not resolve to a readable IndyStar article; direct retrieval of indystar.com was blocked by robots.txt. Full-text coverage of Coinbase's separate 2026-12-16 launch of 11 iShares-linked tokens on Base does not substantiate the specific IndyStar lead or a new event matching this headline. Because the original article cannot be inspected and the adjacent reports concern a different earlier event, the claim remains unverified. Keep held for another six-hour retry; do not substitute unrelated coverage."
   }
 }
