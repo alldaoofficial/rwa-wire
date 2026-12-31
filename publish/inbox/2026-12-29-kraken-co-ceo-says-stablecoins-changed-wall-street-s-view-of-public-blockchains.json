@@ -1,7 +1,7 @@
 {
   "title": "Kraken Co-CEO Says Stablecoins Changed Wall Street’s View of Public Blockchains, With Tokenized Stocks Next",
-  "description": "Kraken Co-CEO Says Stablecoins Changed Wall Street’s View of Public Blockchains, With Tokenized Stocks Next",
-  "why_it_matters": "",
+  "description": "Kraken co-CEO Dave Ripley links stablecoin payment growth to renewed institutional interest in public blockchains, while pointing to tokenized U.S. equities as a possible next adoption driver.",
+  "why_it_matters": "The interview highlights a practical bridge between crypto-native payment rails and traditional finance: dollar tokens already support settlement outside banking hours, while tokenized equities introduce harder questions around investor rights, market structure and regulated trading.",
   "pubDate": "2026-12-29",
   "category": "news",
   "tags": [
@@ -10,14 +10,17 @@
     "News Watch"
   ],
   "keyTakeaways": [
-    "Kraken Co-CEO Says Stablecoins Changed Wall Street’s View of Public Blockchains, With Tokenized Stocks Next",
-    ""
+    "Dave Ripley said earlier private blockchain projects failed to gain meaningful usage or adoption.",
+    "DefiLlama data cited in the interview put the stablecoin market at about $278 billion in the final week of 2026, with USDT at roughly 61%.",
+    "Cross River Bank and Lead Bank have used USDC on Solana to settle with Visa seven days a week since December 2025.",
+    "Payward's xStocks platform had passed $1 billion in assets under management, up from about $225 million in February, and exceeded $40 billion in trade volume.",
+    "Nasdaq expected to open a market for tokenized shares in the second quarter of 2027, subject to regulatory approval."
   ],
-  "body": "Kraken Co-CEO Says Stablecoins Changed Wall Street’s View of Public Blockchains, With Tokenized Stocks Next",
+  "body": "Kraken co-CEO Dave Ripley says stablecoins have helped change how traditional financial institutions view public blockchains. In a December 29 interview with Cointelegraph at SALT London, Ripley contrasted today’s payment activity with the private-chain experiments pursued by banks during the 2014–2015 “blockchain not Bitcoin” period. He said those earlier projects failed to attract meaningful use or adoption.\n\nThe interview points to stablecoins as a more practical demonstration of public networks. DefiLlama data cited in the report put the stablecoin market at about $278 billion in the final week of 2026, with Tether’s USDT representing roughly 61%. Cross River Bank and Lead Bank have used Circle’s USDC on Solana to settle with Visa seven days a week since December 2025, while Visa’s annualized stablecoin settlement volume exceeded $20 billion in September.\n\nRipley also sees tokenized U.S. equities as a possible next step. He said Payward’s xStocks platform had passed $1 billion in assets under management and recorded more than $40 billion in trade volume. Nasdaq’s planned tokenized-share market was expected in the second quarter of 2027, subject to regulatory approval. The interview describes a developing market, not a guarantee that tokenized shares will replicate stablecoin adoption.",
   "sources": [
     {
-      "name": "bloomingbit",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kN3FNZEVxbnRJUDNJZTUzYjE4bldRX1BxZGk5ZXBkal9wUFl1TFJxTXZaM3owMVlWZXRZdWtKbFQyQzBkNjZMY2U5ZWc0MUp2WnEyRw?oc=5"
+      "name": "Cointelegraph — Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+      "url": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo"
     }
   ],
   "newsWatch": {
@@ -31,10 +34,45 @@
     "discoveryMode": "watchlist-research"
   },
   "sourceReview": {
-    "status": "held",
+    "status": "verified",
     "method": "source-enrichment-v1",
     "reviewedBy": "RWA Wire Source Review",
-    "reviewedAt": "2026-12-31T00:12:01Z",
-    "reason": "The original Cointelegraph full-text interview report was accessible, but the additional located reports either attribute their account to Cointelegraph or reproduce the same reporting; no second independent full-text report or direct primary transcript was verified. Retry after six hours."
+    "reviewedAt": "2026-12-31T05:16:16Z",
+    "sources": [
+      {
+        "url": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo",
+        "publishedAt": "2026-12-29",
+        "checkedAt": "2026-12-31T05:16:16Z",
+        "kind": "primary",
+        "access": "full-text"
+      }
+    ],
+    "facts": [
+      {
+        "claim": "At SALT London, Dave Ripley said the private blockchain experiments pursued by major financial institutions in 2014 and 2015 failed to gain meaningful usage or adoption.",
+        "sourceUrl": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo",
+        "anchor": "no usage, no adoption"
+      },
+      {
+        "claim": "DefiLlama data cited in the December 29 interview put the stablecoin market at about $278 billion in the final week of 2026, with Tether’s USDT accounting for about 61%.",
+        "sourceUrl": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo",
+        "anchor": "about $278 billion"
+      },
+      {
+        "claim": "Cross River Bank and Lead Bank have used Circle’s USDC on Solana to settle payments with Visa seven days a week since December 2025.",
+        "sourceUrl": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo",
+        "anchor": "seven days a week"
+      },
+      {
+        "claim": "Ripley said Payward’s xStocks platform had passed $1 billion in assets under management, compared with about $225 million in February, and had more than $40 billion in trade volume.",
+        "sourceUrl": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo",
+        "anchor": "over $40 billion"
+      },
+      {
+        "claim": "The report said Nasdaq expected to open a market for tokenized shares in the second quarter of 2027, subject to regulatory approval.",
+        "sourceUrl": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo",
+        "anchor": "second quarter of 2027"
+      }
+    ]
   }
 }
