@@ -34,7 +34,7 @@
     "status": "held",
     "method": "source-enrichment-v1",
     "reviewedBy": "RWA Wire Source Review",
-    "reviewedAt": "2026-12-31T14:18:14Z",
-    "reason": "Retry performed after the six-hour interval. The supplied Google News URL did not resolve to a readable IndyStar article; direct retrieval of indystar.com was blocked by robots.txt. Full-text coverage of Coinbase's separate 2026-12-16 launch of 11 iShares-linked tokens on Base does not substantiate the specific IndyStar lead or a new event matching this headline. Because the original article cannot be inspected and the adjacent reports concern a different earlier event, the claim remains unverified. Keep held for another six-hour retry; do not substitute unrelated coverage."
+    "reviewedAt": "2026-12-31T19:18:14Z",
+    "reason": "Six-hour retry completed. The supplied Google News URL still does not resolve to a readable IndyStar article, and a fresh direct retrieval/search attempt was blocked by indystar.com robots.txt. Full-text reporting located about Coinbase's 2026-12-16 launch of 11 iShares-linked tokens on Base concerns a different, earlier event and does not substantiate this specific IndyStar lead. The original source remains inaccessible and no two independent full-text reports establishing the stated event were found. Keep held; do not substitute unrelated coverage."
   }
 }
