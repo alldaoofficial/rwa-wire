@@ -34,7 +34,7 @@
     "status": "held",
     "method": "source-enrichment-v1",
     "reviewedBy": "RWA Wire Source Review",
-    "reviewedAt": "2027-01-01T00:19:21Z",
-    "reason": "Six-hour retry completed at 2027-01-01T00:19:21Z. A fresh exact-title search did not surface a direct, readable publisher URL or a distinct primary announcement. The previously reviewed FinanceFeeds explainer remains background coverage of existing share-class structures, not a discrete new launch, transaction, filing or event. Its translated editions are not independent reporting. The required event-specific evidence and three distinct facts therefore remain unavailable. Keep held; do not turn background education into a news item."
+    "reviewedAt": "2027-01-01T07:19:41Z",
+    "reason": "Six-hour retry elapsed and the full FinanceFeeds article was opened directly (published 2026-12-30). It is an educational explainer of tokenized Treasury share-class structures, not a report of a distinct new launch, filing, transaction or other event. It describes general mechanics and examples involving existing products, but does not establish a single new event with three distinct event-specific facts. Exact-title research did not identify a corresponding primary announcement or two independent full-text reports about a discrete event. Keep held; do not convert background education into a news article."
   }
 }
