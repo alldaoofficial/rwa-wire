@@ -34,7 +34,7 @@
     "status": "held",
     "method": "source-enrichment-v1",
     "reviewedBy": "RWA Wire Source Review",
-    "reviewedAt": "2026-12-31T19:18:14Z",
-    "reason": "Six-hour retry completed. The complete FinanceFeeds article published 2026-12-30 was read. It is an educational explainer of tokenized Treasury share classes and describes existing structures and examples, not a discrete newly announced launch, transaction, or event matching this inbox headline. The Spanish and Italian editions are translations of the same article, not independent corroboration. The article discusses BlackRock DLT Shares, Fidelity OnChain, Franklin Templeton BENJI, Northern Trust and JPMorgan, but does not establish a new event for this lead. Keep held; do not generate a news article from background material."
+    "reviewedAt": "2027-01-01T00:19:21Z",
+    "reason": "Six-hour retry completed at 2027-01-01T00:19:21Z. A fresh exact-title search did not surface a direct, readable publisher URL or a distinct primary announcement. The previously reviewed FinanceFeeds explainer remains background coverage of existing share-class structures, not a discrete new launch, transaction, filing or event. Its translated editions are not independent reporting. The required event-specific evidence and three distinct facts therefore remain unavailable. Keep held; do not turn background education into a news item."
   }
 }
