@@ -1,8 +1,8 @@
 {
-  "title": "BlackRock’s 2026 Crypto Divide: IBIT Fell 44.82% as BUIDL Reached $2.7B+",
+  "title": "BlackRock’s 2026 Crypto Divide: IBIT Fell 44.82% as BUIDL Reached $2.69B",
   "slug": "blackrock-2026-crypto-divide-ibit-fell-44-82-buidl-reached-2-7b",
-  "description": "BlackRock closed 2026 with a sharp contrast: its flagship bitcoin ETF posted a negative annual NAV return, while its tokenized Treasury fund expanded across blockchain infrastructure.",
-  "why_it_matters": "The figures show why institutional crypto exposure and tokenized fund adoption should be measured separately, rather than treated as one uniform trend.",
+  "description": "BlackRock’s flagship bitcoin trust ended 2026 with a negative NAV return, while its tokenized Treasury fund showed continued institutional distribution across blockchain networks.",
+  "why_it_matters": "The contrast separates volatile listed crypto exposure from tokenized cash-management infrastructure and shows why institutional adoption cannot be measured with one headline metric.",
   "pubDate": "2026-12-30",
   "category": "news",
   "tags": [
@@ -13,15 +13,15 @@
     "Bitcoin ETF"
   ],
   "keyTakeaways": [
-    "BlackRock’s IBIT recorded a year-to-date NAV total return of -44.82% as of December 30, 2026.",
-    "IBIT reported net assets of $34.62 billion at the December 31, 2026 close.",
-    "RWA.xyz listed $42.39 billion in distributed tokenized asset value and 6,290,189 holders on January 1, 2027.",
-    "RWA.xyz listed BlackRock’s BUIDL at more than $2.7 billion in assets, while Securitize confirmed its December 15 launch on ADI Chain."
+    "BlackRock’s IBIT reported a year-to-date NAV total return of -44.82% as of December 30, 2026.",
+    "IBIT’s net assets stood at $34.62 billion at the December 31, 2026 close.",
+    "RWA.xyz listed BUIDL at $2.69 billion in total asset value on January 1, 2027.",
+    "Securitize announced that BUIDL launched on ADI Chain on December 15, extending its institutional blockchain distribution."
   ],
-  "body": "BlackRock ended 2026 with two very different signals from its digital-asset business. The iShares Bitcoin Trust (IBIT) recorded a year-to-date net asset value total return of -44.82% as of December 30, according to BlackRock’s fund page; its reported net assets stood at $34.62 billion on December 31. At the same time, tokenized cash and Treasury products continued to expand. RWA.xyz’s January 1 market overview showed $42.39 billion in distributed real-world asset value and 6,290,189 asset holders. The same dashboard listed BlackRock’s USD Institutional Digital Liquidity Fund, BUIDL, above $2.7 billion in assets. The expansion was also geographic: Securitize said BUIDL launched on ADI Chain on December 15, extending the fund’s blockchain distribution into Abu Dhabi’s institutional infrastructure. These figures do not make ETF losses and tokenized-fund growth directly comparable, but they show that demand for different forms of onchain exposure can diverge sharply.",
+  "body": "BlackRock ended 2026 with two different signals from its digital-asset business. The iShares Bitcoin Trust (IBIT) recorded a year-to-date net asset value total return of -44.82% as of December 30, according to BlackRock’s fund page. Its net assets stood at $34.62 billion at the December 31 close. Meanwhile, the firm’s tokenized cash and Treasury strategy continued to expand: RWA.xyz listed the USD Institutional Digital Liquidity Fund, BUIDL, at $2.69 billion in total asset value on January 1, 2027, with 104 holders. The fund’s distribution also extended to another institutional network. Securitize said BUIDL launched on ADI Chain on December 15, following a memorandum of understanding between BlackRock and ADI Foundation announced in December 2025. The figures are not directly comparable: IBIT is a listed bitcoin trust exposed to market-price movements, while BUIDL is a tokenized fund investing in cash, U.S. Treasury bills and repurchase agreements. Together, they show how a difficult year for crypto ETF returns coexisted with continued development of tokenized institutional fund infrastructure.",
   "sources": [
     {
-      "name": "Bitcoin.com News — Blackrock 2026 Crypto Recap: ETF Losses vs Tokenization Growth",
+      "name": "Bitcoin.com News — BlackRock 2026 Crypto Recap: ETF Losses vs Tokenization Growth",
       "url": "https://news.bitcoin.com/featured/blackrocks-2026-crypto-review-etf-losses-tokenization-growth/"
     },
     {
@@ -29,8 +29,8 @@
       "url": "https://www.blackrock.com/us/financial-professionals/products/333011/ishares-bitcoin-trust-etf-ibit"
     },
     {
-      "name": "RWA.xyz — Global Market Overview",
-      "url": "https://app.rwa-xyz.com/"
+      "name": "RWA.xyz — BlackRock USD Institutional Digital Liquidity Fund (BUIDL)",
+      "url": "https://app.rwa-xyz.com/assets/BUIDL"
     },
     {
       "name": "Securitize — BUIDL Launches on ADI Chain",
@@ -51,42 +51,42 @@
     "status": "verified",
     "method": "source-enrichment-v1",
     "reviewedBy": "RWA Wire Source Review",
-    "reviewedAt": "2027-01-01T21:16:24Z",
+    "reviewedAt": "2027-01-01T22:12:27Z",
     "sources": [
       {
         "url": "https://news.bitcoin.com/featured/blackrocks-2026-crypto-review-etf-losses-tokenization-growth/",
         "publishedAt": "2026-12-30",
-        "checkedAt": "2027-01-01T21:16:24Z",
+        "checkedAt": "2027-01-01T22:12:27Z",
         "kind": "news",
         "access": "full-text"
       },
       {
         "url": "https://www.blackrock.com/us/financial-professionals/products/333011/ishares-bitcoin-trust-etf-ibit",
         "publishedAt": "2026-12-31",
-        "checkedAt": "2027-01-01T21:16:24Z",
+        "checkedAt": "2027-01-01T22:12:27Z",
         "kind": "primary",
         "access": "full-text"
       },
       {
-        "url": "https://app.rwa-xyz.com/",
+        "url": "https://app.rwa-xyz.com/assets/BUIDL",
         "publishedAt": "2027-01-01",
-        "checkedAt": "2027-01-01T21:16:24Z",
+        "checkedAt": "2027-01-01T22:12:27Z",
         "kind": "primary",
         "access": "full-text"
       },
       {
         "url": "https://securitize.io/press/adi-foundation-announces-launch-of-blackrocks-buidl-on-adi-chain",
         "publishedAt": "2026-12-15",
-        "checkedAt": "2027-01-01T21:16:24Z",
+        "checkedAt": "2027-01-01T22:12:27Z",
         "kind": "primary",
         "access": "full-text"
       }
     ],
     "facts": [
       {
-        "claim": "Bitcoin.com News published its BlackRock crypto year-in-review on December 30, 2026, covering ETF performance and tokenized-fund expansion.",
+        "claim": "Bitcoin.com News published its BlackRock crypto year-in-review on December 30, 2026, and reported approximately 710,296 bitcoin held by IBIT on December 15.",
         "sourceUrl": "https://news.bitcoin.com/featured/blackrocks-2026-crypto-review-etf-losses-tokenization-growth/",
-        "anchor": "Published: Dec 30, 2026"
+        "anchor": "approximately 710,296 BTC"
       },
       {
         "claim": "BlackRock reported an IBIT year-to-date NAV total return of negative 44.82 percent as of December 30, 2026.",
@@ -99,14 +99,9 @@
         "anchor": "Net Assets of Fund"
       },
       {
-        "claim": "RWA.xyz reported 42.39 billion dollars of distributed asset value and 6,290,189 total asset holders on January 1, 2027.",
-        "sourceUrl": "https://app.rwa-xyz.com/",
-        "anchor": "Distributed Asset Value"
-      },
-      {
-        "claim": "RWA.xyz listed BlackRock BUIDL above 2.7 billion dollars in assets in its January 1, 2027 market overview.",
-        "sourceUrl": "https://app.rwa-xyz.com/",
-        "anchor": "$2.7B+"
+        "claim": "RWA.xyz listed the BlackRock USD Institutional Digital Liquidity Fund at 2.69 billion dollars in total asset value on January 1, 2027.",
+        "sourceUrl": "https://app.rwa-xyz.com/assets/BUIDL",
+        "anchor": "Total Asset Value $2.69B"
       },
       {
         "claim": "Securitize announced that BlackRock’s BUIDL launched on ADI Chain on December 15, 2026.",
