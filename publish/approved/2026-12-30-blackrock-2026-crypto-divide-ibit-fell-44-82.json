@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-30-blackrock-2026-crypto-divide-ibit-fell-44-82",
+  "title": "BlackRock’s 2026 Crypto Divide: IBIT Fell 44.82% as BUIDL Reached $2.69B",
+  "category": "NEWS",
+  "why_it_matters": "The contrast separates volatile listed crypto exposure from tokenized cash-management infrastructure and shows why institutional adoption cannot be measured with one headline metric.",
+  "article_url": "https://therwawire.com/news/blackrock-2026-crypto-divide-ibit-fell-44-82-buidl-reached-2-7b/",
+  "image_url": "https://therwawire.com/images/news/blackrock-2026-crypto-divide-ibit-fell-44-82-buidl-reached-2-7b.svg",
+  "caption": "RWA WIRE // NEWS\n\nBlackRock’s 2026 Crypto Divide: IBIT Fell 44.82% as BUIDL Reached $2.69B\n\nBlackRock’s flagship bitcoin trust ended 2026 with a negative NAV return, while its tokenized Treasury fund showed continued institutional distribution across blockchain networks.\n\nFull analysis →\nhttps://therwawire.com/news/blackrock-2026-crypto-divide-ibit-fell-44-82-buidl-reached-2-7b/",
+  "distribution": {
+    "telegram": "RWA WIRE // NEWS\n\nBlackRock’s 2026 Crypto Divide: IBIT Fell 44.82% as BUIDL Reached $2.69B\n\nBlackRock’s flagship bitcoin trust ended 2026 with a negative NAV return, while its tokenized Treasury fund showed continued institutional distribution across blockchain networks.\n\nFull analysis →\nhttps://therwawire.com/news/blackrock-2026-crypto-divide-ibit-fell-44-82-buidl-reached-2-7b/",
+    "x": "BlackRock’s 2026 Crypto Divide: IBIT Fell 44.82% as BUIDL Reached $2.69B\n\nBlackRock’s flagship bitcoin trust ended 2026 with a negative NAV return, while its tokenized Treasury fund showed continued institutional distribution across blockchain networks.\n\nhttps://therwawire.com/news/blackrock-2026-crypto-divide-ibit-fell-44-82-buidl-reached-2-7b/",
+    "breaking": "RWA WIRE // NEWS\n\nBlackRock’s 2026 Crypto Divide: IBIT Fell 44.82% as BUIDL Reached $2.69B\n\nhttps://therwawire.com/news/blackrock-2026-crypto-divide-ibit-fell-44-82-buidl-reached-2-7b/",
+    "summary": "BlackRock’s flagship bitcoin trust ended 2026 with a negative NAV return, while its tokenized Treasury fund showed continued institutional distribution across blockchain networks."
+  },
+  "sources": [
+    {
+      "name": "Bitcoin.com News — BlackRock 2026 Crypto Recap: ETF Losses vs Tokenization Growth",
+      "url": "https://news.bitcoin.com/featured/blackrocks-2026-crypto-review-etf-losses-tokenization-growth/"
+    },
+    {
+      "name": "BlackRock — iShares Bitcoin Trust ETF",
+      "url": "https://www.blackrock.com/us/financial-professionals/products/333011/ishares-bitcoin-trust-etf-ibit"
+    },
+    {
+      "name": "RWA.xyz — BlackRock USD Institutional Digital Liquidity Fund (BUIDL)",
+      "url": "https://app.rwa-xyz.com/assets/BUIDL"
+    },
+    {
+      "name": "Securitize — BUIDL Launches on ADI Chain",
+      "url": "https://securitize.io/press/adi-foundation-announces-launch-of-blackrocks-buidl-on-adi-chain"
+    }
+  ],
+  "automaticApproval": {
+    "method": "verified-rwa-policy-v1",
+    "sourceBrief": "publish/inbox/2026-12-30-blackrock-2026-crypto-recap-etf-losses-vs-tokenization-growth.json",
+    "contentSha256": "88e8104d5bfcd2b1ef7101ed4ac604b2d784549fb5be34b57c9131dcd24f09d2",
+    "approvedAt": "2027-01-01T22:14:24.467805+00:00"
+  }
+}
