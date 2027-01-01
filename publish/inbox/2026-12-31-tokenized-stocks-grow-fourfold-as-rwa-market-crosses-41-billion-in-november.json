@@ -29,5 +29,12 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "held",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2027-01-01T10:20:00Z",
+    "reason": "The full OneBullEx article was opened (published 2026-12-31), and RedStone's full 2026 report plus the RWA.xyz dashboard were checked. The core stock-growth baseline is inconsistent: OneBullEx states $951M to about $3.8B (roughly 4x), while RedStone reports $0.68B to $3.87B (5.6x) for the same November 30 endpoint. RWA.xyz's live dashboard was readable but did not expose the dated historical snapshot needed to reconcile the different baselines. OneBullEx also mixes unrelated NFT claims into the article and is not sufficient as the second independent reputable report. Do not publish the fourfold headline or select a baseline without resolving the discrepancy from a dated primary historical export. Retry after six hours if additional evidence becomes available."
   }
 }
