@@ -1,0 +1,126 @@
+{
+  "version": "2.1",
+  "generatedAt": "2027-01-01T17:12:12Z",
+  "status": "dry_run",
+  "source": "CoinGecko",
+  "sourceFetchedAt": "2027-01-01T17:12:12.282550Z",
+  "assetCount": 10,
+  "basket": {
+    "average24h": 2.047506326097268,
+    "median24h": 2.501138895527968,
+    "up": 8,
+    "down": 2,
+    "flat": 0,
+    "spreadPctPoints": 12.017731736191191
+  },
+  "leader": {
+    "id": "ondo-finance",
+    "symbol": "ONDO",
+    "name": "Ondo",
+    "price": 0.141108,
+    "change24h": 6.569978735589233,
+    "volume24h": 63448758.20579708
+  },
+  "weakest": {
+    "id": "clearpool",
+    "symbol": "CPOOL",
+    "name": "Clearpool",
+    "price": 0.01184835,
+    "change24h": -5.447753000601958,
+    "volume24h": 18909.9245947855
+  },
+  "highestVolume": {
+    "id": "chainlink",
+    "symbol": "LINK",
+    "name": "Chainlink",
+    "price": 7.58,
+    "change24h": 3.047139328106378,
+    "volume24h": 152076273.2439444
+  },
+  "marketRead": "Breadth is strong with 8/10 tracked assets positive. Dispersion is elevated: 12.0 percentage points separate the strongest and weakest tracked assets. LINK has the highest reported 24h volume in the tracked basket at $152.1M.",
+  "xMarketRead": "Broad strength: 8/10 tracked assets are green. Performance spread: 12.0 pts.",
+  "assets": [
+    {
+      "id": "ondo-finance",
+      "symbol": "ONDO",
+      "name": "Ondo",
+      "price": 0.141108,
+      "change24h": 6.569978735589233,
+      "volume24h": 63448758.20579708
+    },
+    {
+      "id": "mantra-dao",
+      "symbol": "OM",
+      "name": "MANTRA",
+      "price": 0.00117107,
+      "change24h": 5.596353979223079,
+      "volume24h": 4867298.373243452
+    },
+    {
+      "id": "plume",
+      "symbol": "PLUME",
+      "name": "Plume",
+      "price": 0.00861032,
+      "change24h": 4.486764012849475,
+      "volume24h": 6400267.594071149
+    },
+    {
+      "id": "maple-finance",
+      "symbol": "SYRUP",
+      "name": "Maple",
+      "price": 0.068921,
+      "change24h": 4.33380573122384,
+      "volume24h": 3501531.646514618
+    },
+    {
+      "id": "chainlink",
+      "symbol": "LINK",
+      "name": "Chainlink",
+      "price": 7.58,
+      "change24h": 3.047139328106378,
+      "volume24h": 152076273.2439444
+    },
+    {
+      "id": "polymesh",
+      "symbol": "POLYX",
+      "name": "Polymesh",
+      "price": 0.02226673,
+      "change24h": 1.9551384629495576,
+      "volume24h": 238749.11994463395
+    },
+    {
+      "id": "zebec-protocol",
+      "symbol": "ZBCN",
+      "name": "Zebec",
+      "price": 0.00132564,
+      "change24h": 1.046161251542439,
+      "volume24h": 7202533.778563533
+    },
+    {
+      "id": "centrifuge",
+      "symbol": "CFG",
+      "name": "Centrifuge",
+      "price": 0.058963,
+      "change24h": 0.11604250442399466,
+      "volume24h": 151997.87106785833
+    },
+    {
+      "id": "goldfinch",
+      "symbol": "GFI",
+      "name": "Goldfinch",
+      "price": 0.00541585,
+      "change24h": -1.2285677443333576,
+      "volume24h": 52501.510383649846
+    },
+    {
+      "id": "clearpool",
+      "symbol": "CPOOL",
+      "name": "Clearpool",
+      "price": 0.01184835,
+      "change24h": -5.447753000601958,
+      "volume24h": 18909.9245947855
+    }
+  ],
+  "telegram": "RWA WIRE // MARKET PULSE\n\nTracked RWA tokens are broadly higher over 24h.\nBreadth: 8 up / 2 down\nBasket: avg +2.0% · median +2.5%\n\nTop movers\n▲ ONDO +6.6% · $0.1411\n▲ OM +5.6% · $0.0012\n▲ PLUME +4.5% · $0.0086\n\nWeakest movers\n▲ CFG +0.1% · $0.0590\n▼ GFI -1.2% · $0.0054\n▼ CPOOL -5.4% · $0.0118\n\nMARKET READ\nBreadth is strong with 8/10 tracked assets positive. Dispersion is elevated: 12.0 percentage points separate the strongest and weakest tracked assets. LINK has the highest reported 24h volume in the tracked basket at $152.1M.\n\nData: CoinGecko · 24h change",
+  "x": "RWA WIRE // MARKET PULSE\n\nRWA basket: +2.0% avg · 8/10 green\nONDO +6.6% | OM +5.6% | PLUME +4.5%\n\nBroad strength: 8/10 tracked assets are green. Performance spread: 12.0 pts.\n\nData: CoinGecko"
+}
