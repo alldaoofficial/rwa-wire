@@ -29,5 +29,12 @@
     "autoPublishEligible": false,
     "contentStatus": "needs-source-enrichment",
     "discoveryMode": "watchlist-research"
+  },
+  "sourceReview": {
+    "status": "held",
+    "method": "source-enrichment-v1",
+    "reviewedBy": "RWA Wire Source Review",
+    "reviewedAt": "2027-01-01T16:12:30Z",
+    "reason": "The discovery resolves to a broad secondary year-in-review rather than a distinct new RWA event. Its ETF performance and withdrawal figures are attributed to BlackRock fund data, but the tokenization claims and several dated product milestones were not independently verified against complete primary records in this review. The only inbox source is an unresolved Google News redirect. Hold for six-hour retry after obtaining direct issuer filings or releases and verifying the event-specific facts; do not generate or publish an article."
   }
 }
