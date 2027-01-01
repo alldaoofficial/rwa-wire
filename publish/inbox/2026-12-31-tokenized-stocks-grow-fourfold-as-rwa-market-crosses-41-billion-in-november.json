@@ -35,7 +35,7 @@
     "discoveredAt": "2027-01-01T09:55:51.656205+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
-    "contentStatus": "needs-source-enrichment",
+    "contentStatus": "source-reviewed",
     "discoveryMode": "watchlist-research"
   },
   "sourceReview": {
@@ -86,6 +86,7 @@
         "sourceUrl": "https://www.stobox.io/reports/state-of-rwa-2026",
         "anchor": "restating its series"
       }
-    ]
+    ],
+    "contentSha256": "0eee6298cf1914fec7708d555af9640104051f454682cf8c98e1d5f500250e6b"
   }
 }
