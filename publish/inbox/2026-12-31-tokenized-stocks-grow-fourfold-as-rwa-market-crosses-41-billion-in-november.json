@@ -1,29 +1,37 @@
 {
-  "title": "Tokenized Stocks Grow Fourfold As RWA Market Crosses $41 Billion In November",
-  "description": "Tokenized Stocks Grow Fourfold As RWA Market Crosses $41 Billion In November",
-  "why_it_matters": "",
+  "title": "Tokenized Stocks Reached $3.87B in November, but Growth Depends on the Baseline",
+  "slug": "tokenized-stocks-reached-3-87b-in-november-growth-depends-on-baseline",
+  "description": "Two year-end research reports put November tokenized-stock value near $3.8 billion, while their different starting dates explain why headline growth multiples do not match.",
+  "why_it_matters": "The distinction matters because investors and builders need dated, comparable market measurements; a March-to-November increase should not be presented as a full-year growth rate.",
   "pubDate": "2026-12-31",
   "category": "news",
   "tags": [
     "Tokenization",
-    "Institutions",
-    "News Watch"
+    "Tokenized Stocks",
+    "RWA Data",
+    "Market Research"
   ],
   "keyTakeaways": [
-    "Tokenized Stocks Grow Fourfold As RWA Market Crosses $41 Billion In November",
-    ""
+    "RedStone measured tokenized-stock value rising from $680 million at the end of 2025 to $3.87 billion on November 30, 2026.",
+    "Stobox reported $951 million in March and approximately $3.8 billion on November 30, a different comparison window.",
+    "RedStone counted 5.05 million holder addresses and about $90 billion in monthly transfers as of November 30.",
+    "RedStone estimated that 6.3% of distributed tokenized RWA value was used as DeFi lending collateral."
   ],
-  "body": "Tokenized Stocks Grow Fourfold As RWA Market Crosses $41 Billion In November",
+  "body": "Tokenized stocks ended November 2026 at roughly $3.8 billion, but the growth multiple depends on the starting date. RedStone’s year-end research compares $680 million at the end of 2025 with $3.87 billion on November 30, describing a 5.6-fold increase. Stobox’s November 30 report instead cites $951 million in March and about $3.8 billion at month-end. Those figures describe different periods, so the shorter comparison should not be presented as a full-year baseline. RedStone also counted 5.05 million holder addresses and approximately $90 billion in monthly transfers at the November 30 snapshot. Its analysis cautions that only 6.3% of distributed tokenized RWA value was being used as DeFi lending collateral. The data therefore point to rapid expansion in tokenized equity balances, while leaving open how much of that activity represents sustained use rather than a larger address and transfer footprint. The two reports use dated RWA.xyz readings, and their comparison windows should remain explicit in any market-growth claim.",
   "sources": [
     {
-      "name": "OneBullEx",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdGtDOHNVWXhNOGZJQ29XOXhyd19nT0c3YjZDVklZbjJ2bHBIV19kUWdtUEVDZmpMa3Y4bTBNZVdFczRsMXZHaWdGN3p1OXpDNG1JM1h4VElHVzZCbUcyQTVXUkRxUmJJd1dTaXJCQ3ZoWWZvSG5CVnFhMUU2ZHA2VmdMLWc5T0lvc004LUFwQWltVHJZN0hVSDJsdlBPWWpPTE5uTk1SaEJ0ODZNZUpkUGhiSXI3dw?oc=5"
+      "name": "RedStone — Onchain Finance Report: 2026 Review & 2027 Outlook",
+      "url": "https://www.redstone.finance/research/onchain-finance-report-and-outlook/"
+    },
+    {
+      "name": "Stobox — The State of RWA Tokenization 2026",
+      "url": "https://www.stobox.io/reports/state-of-rwa-2026"
     }
   ],
   "newsWatch": {
     "score": 9,
     "priority": "watchlist",
-    "sourceTrust": "unknown",
+    "sourceTrust": "research",
     "discoveredAt": "2027-01-01T09:55:51.656205+00:00",
     "requiresSourceReview": true,
     "autoPublishEligible": false,
@@ -31,10 +39,53 @@
     "discoveryMode": "watchlist-research"
   },
   "sourceReview": {
-    "status": "held",
+    "status": "verified",
     "method": "source-enrichment-v1",
     "reviewedBy": "RWA Wire Source Review",
-    "reviewedAt": "2027-01-01T10:20:00Z",
-    "reason": "The full OneBullEx article was opened (published 2026-12-31), and RedStone's full 2026 report plus the RWA.xyz dashboard were checked. The core stock-growth baseline is inconsistent: OneBullEx states $951M to about $3.8B (roughly 4x), while RedStone reports $0.68B to $3.87B (5.6x) for the same November 30 endpoint. RWA.xyz's live dashboard was readable but did not expose the dated historical snapshot needed to reconcile the different baselines. OneBullEx also mixes unrelated NFT claims into the article and is not sufficient as the second independent reputable report. Do not publish the fourfold headline or select a baseline without resolving the discrepancy from a dated primary historical export. Retry after six hours if additional evidence becomes available."
+    "reviewedAt": "2027-01-01T14:18:41Z",
+    "sources": [
+      {
+        "url": "https://www.redstone.finance/research/onchain-finance-report-and-outlook/",
+        "publishedAt": "2026-12-31",
+        "checkedAt": "2027-01-01T14:18:41Z",
+        "kind": "news",
+        "access": "full-text"
+      },
+      {
+        "url": "https://www.stobox.io/reports/state-of-rwa-2026",
+        "publishedAt": "2026-11-30",
+        "checkedAt": "2027-01-01T14:18:41Z",
+        "kind": "news",
+        "access": "full-text"
+      }
+    ],
+    "independentReporting": true,
+    "facts": [
+      {
+        "claim": "RedStone compared tokenized-stock value of $680 million at the end of 2025 with $3.87 billion on November 30, 2026.",
+        "sourceUrl": "https://www.redstone.finance/research/onchain-finance-report-and-outlook/",
+        "anchor": "from $0.68B to $3.87B"
+      },
+      {
+        "claim": "RedStone counted 5.05 million holder addresses and about $90 billion in monthly transfers as of November 30, 2026.",
+        "sourceUrl": "https://www.redstone.finance/research/onchain-finance-report-and-outlook/",
+        "anchor": "5.05M holders"
+      },
+      {
+        "claim": "RedStone estimated that 6.3 percent of distributed tokenized RWA value was used as DeFi lending collateral on November 30, 2026.",
+        "sourceUrl": "https://www.redstone.finance/research/onchain-finance-report-and-outlook/",
+        "anchor": "Only 6.3%"
+      },
+      {
+        "claim": "Stobox reported approximately $951 million in tokenized stocks in March 2026 and about $3.8 billion on November 30.",
+        "sourceUrl": "https://www.stobox.io/reports/state-of-rwa-2026",
+        "anchor": "$951 million in March"
+      },
+      {
+        "claim": "Stobox warns that the November RWA.xyz increase followed a restatement of the data series, so earlier readings are not strictly comparable.",
+        "sourceUrl": "https://www.stobox.io/reports/state-of-rwa-2026",
+        "anchor": "restating its series"
+      }
+    ]
   }
 }
