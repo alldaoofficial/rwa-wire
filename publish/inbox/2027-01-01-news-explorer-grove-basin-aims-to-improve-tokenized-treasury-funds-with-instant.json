@@ -34,7 +34,7 @@
     "status": "held",
     "method": "source-enrichment-v1",
     "reviewedBy": "RWA Wire Source Review",
-    "reviewedAt": "2027-01-02T03:12:09Z",
-    "reason": "The inbox contains only an unresolved Google News redirect to a Decrypt headline, not a readable full-text report. Grove's own full-text documentation and December 15, 2026 year-in-review confirm that Basin was already launched earlier in 2026 and describe its existing liquidity design and 2027 roadmap; they do not substantiate a distinct January 1, 2027 launch, transaction, integration, or other new event matching this headline. No three event-specific facts or short source anchors for a new event can be verified. Hold for a six-hour retry after source access or a discrete new announcement can be established; do not turn existing product background into a new news story."
+    "reviewedAt": "2027-01-02T09:17:02Z",
+    "reason": "The six-hour retry window has elapsed, but the original Decrypt full-text report still cannot be resolved from the inbox's Google News redirect. Grove's readable primary materials (including its May 14, 2026 Basin announcement, current technical documentation, and December 2026 year-in-review) describe an existing product, its issuer-controlled timelock design, approved-transaction stablecoin liquidity, and a 2027 Basin V2 roadmap. They do not establish a distinct January 1, 2027 launch, transaction, integration, or other new event matching this lead. The three event-specific facts and source anchors required for verification therefore remain unavailable. Hold for a further six-hour retry; do not convert background product documentation into a new-news article."
   }
 }
